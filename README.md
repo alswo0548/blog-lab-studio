@@ -1,68 +1,96 @@
+<div align="center">
+
 # BLOG LAB STUDIO
 
-![대표 이미지](https://raw.githubusercontent.com/alswo0548/minjae-portfolio/8deba7e8d1b3bddadf56f59fc2f3e2dbb926efbf/studio-portfolio/cover.webp)
+**실제 경험 기반 AI 콘텐츠 제작·재사용 워크스테이션**
 
-## 프로젝트 개요
-직접 블로그를 운영하며 반복되는 제작 과정의 비효율을 발견하고, 질문지 기반 제작 방식으로 개선한 뒤 이를 반자동화한 Windows 로컬 제작 도구입니다. 사용자의 실제 경험과 이야기를 중심으로 원고를 만들고, 하나의 게시물에서 재사용 블로그 글·쇼츠·인스타툰·스레드로 확장합니다. 이민재가 요구사항 정의, 서비스 설계, 구현 및 검수를 담당한 1인 개인 프로젝트입니다.
+직접 블로그를 운영하며 발견한 반복 작업을 질의응답 기반으로 반자동화하고, **하나의 블로그 게시물을 재사용 글·쇼츠·인스타툰·스레드로 확장**하는 Windows 로컬 제작 도구입니다.
 
-## 어느 단계에서 자동화할 것인가
-질문지와 원본 미디어를 작업 단위로 묶고, 회차별 원고와 썸네일 후보를 생성한다. 게시 후에는 원고와 답변을 다시 입력하는 대신 게시 완료 작업의 스냅샷을 선택한다. 지역 맛집 TOP5, 오전·오후 추천, 비 오는 날 추천, 해외여행 주의사항, 여행지 꿀팁의 다섯 유형으로 재구성할 수 있다. 파생 추천에서는 사용자가 고른 소재만 보관함에 등록한다.
+[실제 기능 화면](https://alswo0548.github.io/minjae-portfolio/blog-lab-studio.html) · [기획·설계·개발 과정 (Notion)](https://app.notion.com/p/423070614e0081088990f7b4bb8a5b31) · [핵심 구현](TECHNICAL.md)
 
-## AI 요청의 경계
-FastAPI가 요청을 받고 Python 서비스가 문서의 앞부분, 답이 있는 질문, 미디어 이름·메모를 예산에 맞춰 선별한다. 스레드 제작 경로는 첨부 발췌에 전체 3,000자와 문서별 1,500자 한도를 지정한다. 파일 추출 결과는 캐시에 두고 읽을 수 없는 자료는 이유를 남긴다. CLI 결과 파일의 존재와 JSON 형식, 작업별 수정 범위를 확인한다. 실제 토큰 절감률은 측정하지 않았다.
+</div>
 
-## 한 페이지 수정이 전체 재생성이 되지 않게
-툰을 페이지 ID와 레이어로 나누고 공식 에셋을 키로 참조한다. 수정 요청의 범위 밖 페이지는 버린다. 페이지 JSON, 사용 에셋 해시, 글꼴, 렌더러 판으로 서명을 구성해 부모 버전과 비교한다. 서명이 같으면 기존 PNG를 복사하고, 변경된 페이지만 렌더링한다. 새 그림의 작업 사용 승인과 공식 에셋 등록도 분리한다.
+## 주요 화면
 
-## 장면과 원본 영상 연결
-일차·장소가 확인된 미디어를 고르고 실제 사용 구간에서 인물 신호를 검사한다. 검수에서 미확인 영상이 다른 장소에 쓰이는 문제가 재현돼 장소 확인을 렌더 전 조건으로 두었다. 여행 AI가 같은 장소의 실제 영상을 사진으로 바꾸자고 제안한 경우에도 기존 영상 선택을 보호한다. 작은 얼굴과 인파의 자동 판정에는 오차가 있어 사용자의 검토가 필요하다.
+| 경험 및 자료 입력 | 블로그 원고·썸네일 |
+|:---:|:---:|
+| ![카테고리별 질의응답](https://raw.githubusercontent.com/alswo0548/minjae-portfolio/main/studio-062/form.webp) | ![원고와 제작 결과](https://raw.githubusercontent.com/alswo0548/minjae-portfolio/main/studio-062/result.webp) |
+| **게시물 재사용·파생 소재 추천** | **인스타툰 제작·부분 편집** |
+| ![게시물 파생 소재 추천](https://raw.githubusercontent.com/alswo0548/minjae-portfolio/main/studio-portfolio/derive.webp) | ![인스타툰 편집기](https://raw.githubusercontent.com/alswo0548/minjae-portfolio/main/studio-portfolio/toon.webp) |
 
-## 버전과 복구
-SQLite에는 작업, 소재, 플랫폼별 결과와 버전 참조를 두고 결과 파일은 버전 폴더에 둔다. 게시한 버전과 최신 편집 버전을 따로 가리킨다. DB 변경 전에는 백업 사본의 무결성과 표별 행 수를 확인한다. 스키마 변경과 DB 버전 갱신은 한 트랜잭션에서 처리한다.
+쇼츠·스레드·작업보관함 화면과 실제 구현 코드는 [**웹 포트폴리오**](https://alswo0548.github.io/minjae-portfolio/blog-lab-studio.html)에서 확인할 수 있습니다.
 
-## 검증 결과
-회귀 테스트 753개가 모두 통과했다. 실제 원고와 첨부 자료가 파생 소재 추천에 반영되는지 확인하고, 기존 초안에서도 최신 미디어 사용 용도를 적용했다. 인스타툰과 스레드는 테스트 프로세스 재시작 후 판본과 편집 내용을 복구했으며 내보낸 파일 8개의 SHA-256이 일치했다. 인물 노출 자동 검사는 의심 구간을 선별하는 용도로 사용하며 사용자가 결과를 검토한다.
+## 주요 기능
 
-## 시스템 구조
-![아키텍처](03_Architecture/architecture.svg)
+| 기능 | 설명 |
+|---|---|
+| **질의응답·자료 관리** | 카테고리별 실제 경험 수집 및 사진·영상·문서 연결 |
+| **블로그 제작** | 자료 선별, AI 실행, 원고·썸네일 후보 생성 및 검증 |
+| **게시물 재사용** | 게시 원본의 스냅샷을 활용한 재사용 글 5종 제작 및 파생 소재 추천 |
+| **쇼츠** | 맛집·여행 자료 기반 장면 구성, 자막·캐릭터 합성, 영상 렌더링 |
+| **인스타툰** | 캐릭터 에셋 재사용 및 변경된 페이지만 재렌더링 |
+| **스레드** | 소재 기반 글 제작과 선택한 문단의 부분 수정 |
+| **작업보관함** | 작업 상태·판본 관리, 복구 및 결과물 내보내기 |
 
-```mermaid
-erDiagram
- jobs ||--o{ media : "FK job_id"
- jobs ||--o{ drafts : "FK job_id"
- jobs |o..o{ derive_runs : "논리 job_id"
- jobs |o..o{ materials : "논리 job_id"
- materials |o..o{ contents : "논리 material_id"
- contents ||..o{ content_versions : "논리 content_id"
-```
+## 콘텐츠 제작 파이프라인
 
-## 제작 흐름
 ```mermaid
 flowchart TD
- A["카테고리·답변·미디어"]
- B["회차별 기준으로 패키지 구성"]
- C["필수 선택 완료?"]
- D["대표·썸네일·일차 보완"]
- E["원고와 후보 이미지 제작"]
- F["검토 후 버전 저장·내보내기"]
- A --> B
- B --> C
- C -->|보완| D
- C -->|완료| E
- E --> F
- D --> A
+    A["실제 경험 · 질의응답 · 사진/영상/문서"] --> B["자료 선별 · 작업 패키지 구성"]
+    B --> C["외부 AI 실행 · 결과 검증"]
+    C --> D["원고·썸네일 / 사용자 검토·게시"]
+    D --> E["게시 원본 스냅샷"]
+    E --> F["재사용 블로그 글"]
+    E --> G["파생 소재 추천 · 사용자 선택"]
+    G --> H["쇼츠"]
+    G --> I["인스타툰"]
+    G --> J["스레드"]
 ```
 
-[기능별 Workflow](04_Workflow) · [전체 ERD와 DDL](05_ERD) · [UI 흐름과 스토리보드](06_UI_Flow)
+사용자의 실제 경험과 최종 선택을 유지하는 **반자동화** 방식입니다. 작업 상태와 편집 판본은 SQLite에, 결과물은 로컬 파일에 저장합니다.
 
-## 실행과 테스트
+## 기술 구성
 
-이 저장소는 검토를 거친 소스 스냅샷과 기술 설계 문서를 제공합니다. 기존 운영 데이터, 개인 미디어, 비공개 캐릭터 에셋과 참고 원고, 로컬 개발 이력은 포함하지 않습니다.
-Windows에서 의존성을 준비한 프로그램 폴더의 `start.bat`를 실행하고 http://127.0.0.1:8765 를 연다. 수동 실행은 가상환경에서 `python run.py`. 테스트는 격리한 BLOGLAB_DATA에서 `python -m pytest -q`. AI 제작에는 구독 인증된 실행 환경이 필요하다. 사진 합성과 DB는 로컬에서 처리하며 별도 유료 API를 사용하지 않는 구성이다.
+- **Backend·데이터:** Python · FastAPI · Uvicorn · SQLite
+- **Frontend:** JavaScript · HTML · CSS
+- **AI 연동:** Codex CLI · JSON 기반 작업 요청 및 결과 검증
+- **미디어 처리:** Pillow · OpenCV · NumPy · FFmpeg
+- **문서·테스트:** openpyxl · pytest
 
-공개용 패키지는 비공개 글꼴·캐릭터 에셋·참고 자료를 제외했습니다. 질문지 입력, 작업 패키지 제작, 결과 편집과 보관 기능은 사용할 수 있지만, AI 제작에는 인증된 Codex 실행 환경이, 영상·이미지 렌더링에는 해당 에셋과 FFmpeg 등 의존성이 필요합니다. 공개용 스냅샷 검수 당시 비공개 참고 자료에 의존하는 테스트 3건은 실패하고 23건은 건너뛰었습니다. 전체 운영 소스의 회귀 검증 결과와 공개용 패키지 테스트 결과는 구분합니다.
+[시스템 아키텍처](03_Architecture/architecture.svg) · [기능별 Workflow](04_Workflow/) · [ERD 및 DB 설계](05_ERD/) · [UI 흐름](06_UI_Flow/)
 
-## 소스 탐색
-`web/js/views` 화면, `app/main.py` API, `app/production` 원고·재사용, `app/toon` 그림과 버전, `app/shortform` 영상, `app/threads.py` 스레드, `app/db.py` 저장·마이그레이션, `tests` 회귀 시험.
+## 담당 역할
 
-[기술 구현 노트](TECHNICAL.md) · [Notion 기획·개발 과정](https://app.notion.com/p/423070614e0081088990f7b4bb8a5b31) · [웹 포트폴리오](https://alswo0548.github.io/minjae-portfolio/blog-lab-studio.html)
+**이민재 · [@alswo0548](https://github.com/alswo0548) · 1인 개인 프로젝트**
+
+요구사항 정의 / 시스템 설계 / Frontend·Backend 구현 / AI 실행 연동 / 데이터 관리 및 검수
+
+## 로컬 실행
+
+Windows에서 의존성 설치 후 실행합니다.
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe run.py
+```
+
+브라우저에서 `http://127.0.0.1:8765` 접속.
+
+공개용 소스는 운영 데이터·개인 미디어·비공개 글꼴·캐릭터 에셋·참고 원고를 제외했습니다. AI 제작에는 구독 인증된 Codex 환경이, 영상·이미지 렌더링에는 FFmpeg와 해당 에셋 등 추가 환경이 필요합니다. 제외한 참고 자료에 의존하는 일부 테스트는 실패하거나 건너뜁니다.
+
+[의존성](requirements.txt) · [설정 예시](settings.example.json) · [실행 환경](실행환경_예시.md)
+
+```text
+app/production/   블로그 제작 및 원본 재사용
+app/derive.py      파생 소재 추천·선택
+app/shortform/     쇼츠 제작·렌더링
+app/toon/          인스타툰·에셋·부분 렌더링
+app/threads.py     스레드 제작·편집
+app/main.py        FastAPI 및 작업 관리
+app/db.py          SQLite 및 데이터 보호
+web/               웹 UI
+tests/             자동화 테스트
+```
+
+상세 기술 구현과 설계 근거는 [**TECHNICAL.md**](TECHNICAL.md)와 [**Notion 프로젝트 문서**](https://app.notion.com/p/423070614e0081088990f7b4bb8a5b31)에 정리했습니다.
