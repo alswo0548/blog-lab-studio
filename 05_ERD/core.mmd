@@ -1,0 +1,7 @@
+erDiagram
+ jobs ||--o{ media : "FK job_id"
+ jobs ||--o{ drafts : "FK job_id"
+ jobs |o..o{ derive_runs : "논리 job_id"
+ jobs |o..o{ materials : "논리 job_id"
+ materials |o..o{ contents : "논리 material_id"
+ contents ||..o{ content_versions : "논리 content_id"

@@ -1,0 +1,318 @@
+erDiagram
+  jobs {
+    INTEGER id PK
+    TEXT category_id
+    TEXT title
+    TEXT status
+    TEXT publish_status
+    TEXT answers
+    TEXT extra
+    INTEGER is_test
+    TEXT gen_state
+    TEXT created_at
+    TEXT updated_at
+    TEXT uid
+    TEXT mode
+    TEXT published_at
+  }
+  media {
+    INTEGER id PK
+    INTEGER job_id FK
+    TEXT original_name
+    TEXT rel_path
+    TEXT stored_name
+    TEXT kind
+    INTEGER size
+    INTEGER width
+    INTEGER height
+    INTEGER sort
+    INTEGER thumb_candidate
+    INTEGER excluded
+    INTEGER part
+    TEXT group_name
+    TEXT note
+    TEXT source
+    TEXT created_at
+    TEXT src_path
+    TEXT fingerprint
+    INTEGER full_quality
+    TEXT thumb_slot
+    INTEGER thumb_part
+  }
+  drafts {
+    INTEGER id PK
+    INTEGER job_id FK
+    INTEGER part
+    INTEGER version
+    TEXT source
+    TEXT manuscript
+    TEXT memo
+    TEXT thumb_text
+    TEXT created_at
+  }
+  thumbnails {
+    INTEGER id PK
+    INTEGER job_id FK
+    INTEGER part
+    TEXT params
+    TEXT file
+    TEXT created_at
+    TEXT source
+    TEXT name
+  }
+  result_files {
+    INTEGER id PK
+    INTEGER job_id FK
+    INTEGER part
+    TEXT kind
+    TEXT name
+    TEXT path
+    TEXT source
+    TEXT created_at
+  }
+  music {
+    INTEGER id PK
+    TEXT title
+    TEXT artist
+    TEXT url
+    TEXT variant
+    TEXT norm_key
+    TEXT note
+    TEXT created_at
+    TEXT updated_at
+    TEXT scope
+    TEXT manual_state
+    TEXT manual_at
+    TEXT extra
+    INTEGER manual_seq
+  }
+  music_uses {
+    INTEGER id PK
+    INTEGER music_id FK
+    INTEGER job_id
+    INTEGER part
+    TEXT pick
+    TEXT state
+    TEXT post_title
+    TEXT post_url
+    TEXT published_at
+    TEXT verify
+    TEXT created_at
+    TEXT updated_at
+    INTEGER post_id
+  }
+  blog_posts {
+    INTEGER id PK
+    TEXT blog_id
+    TEXT log_no
+    TEXT url
+    TEXT title
+    TEXT category_no
+    TEXT category_name
+    TEXT published_at
+    TEXT date_source
+    INTEGER job_id
+    INTEGER part
+    TEXT link_state
+    TEXT folder_path
+    TEXT source
+    TEXT music_state
+    TEXT music_line
+    TEXT music_url
+    TEXT music_checked_at
+    TEXT note
+    TEXT created_at
+    TEXT updated_at
+  }
+  folder_links {
+    INTEGER id PK
+    INTEGER job_id
+    INTEGER post_id
+    TEXT path
+    TEXT state
+    TEXT note
+    TEXT created_at
+    TEXT updated_at
+  }
+  folder_log {
+    INTEGER id PK
+    INTEGER link_id
+    INTEGER job_id
+    TEXT action
+    TEXT src
+    TEXT dst
+    INTEGER files
+    INTEGER bytes
+    TEXT state
+    TEXT message
+    TEXT detail
+    TEXT created_at
+  }
+  revisions {
+    INTEGER id PK
+    INTEGER job_id FK
+    TEXT run
+    TEXT mode
+    TEXT state
+    TEXT request
+    TEXT targets
+    TEXT refs
+    TEXT base
+    TEXT items
+    TEXT message
+    TEXT created_at
+    TEXT updated_at
+  }
+  materials {
+    INTEGER id PK
+    TEXT title
+    TEXT ctype
+    TEXT direction
+    INTEGER job_id
+    TEXT post_url
+    TEXT source
+    INTEGER favorite
+    TEXT state
+    TEXT memo
+    TEXT results
+    TEXT norm_key
+    TEXT ext_key
+    TEXT created_at
+    TEXT updated_at
+    TEXT body
+    TEXT targets
+    TEXT attachments
+    TEXT source_ref
+    TEXT fact_mode
+    TEXT plat_state
+    INTEGER archived
+  }
+  contents {
+    INTEGER id PK
+    TEXT ctype
+    TEXT title
+    INTEGER material_id
+    INTEGER job_id
+    TEXT state
+    TEXT options
+    TEXT platforms
+    TEXT results
+    TEXT note
+    TEXT created_at
+    TEXT updated_at
+    INTEGER current_version
+    INTEGER published_version
+    TEXT post_url
+    TEXT published_at
+  }
+  shortforms {
+    INTEGER job_id PK
+    TEXT state
+    INTEGER current_version
+    TEXT last_task
+    TEXT platforms
+    TEXT media_dir
+    TEXT created_at
+    TEXT updated_at
+  }
+  shortform_versions {
+    INTEGER id PK
+    INTEGER job_id
+    INTEGER version
+    INTEGER parent
+    TEXT kind
+    TEXT dir
+    TEXT recommended
+    TEXT selected
+    TEXT standard_id
+    TEXT prompt_version
+    TEXT request
+    TEXT changes
+    TEXT verification
+    TEXT created_at
+  }
+  shortform_log {
+    INTEGER id PK
+    INTEGER job_id
+    TEXT task
+    TEXT kind
+    TEXT state
+    TEXT message
+    TEXT detail
+    TEXT created_at
+  }
+  weekly_runs {
+    INTEGER id PK
+    TEXT category
+    TEXT week_id
+    TEXT state
+    INTEGER job_id
+    TEXT run_id
+    TEXT lease_until
+    TEXT heartbeat_at
+    INTEGER attempts
+    TEXT message
+    TEXT history
+    TEXT created_at
+    TEXT updated_at
+  }
+  travel_units {
+    INTEGER id PK
+    INTEGER job_id
+    TEXT unit_key
+    TEXT days
+    TEXT state
+    INTEGER current_version
+    TEXT plan
+    TEXT last_task
+    TEXT platforms
+    TEXT created_at
+    TEXT updated_at
+  }
+  travel_versions {
+    INTEGER id PK
+    INTEGER unit_id
+    INTEGER version
+    INTEGER parent
+    TEXT kind
+    TEXT dir
+    TEXT recommended
+    TEXT selected
+    TEXT standard_id
+    TEXT changes
+    TEXT verification
+    TEXT created_at
+  }
+  derive_runs {
+    INTEGER id PK
+    INTEGER job_id
+    TEXT fingerprint
+    TEXT source_revision
+    TEXT prompt_version
+    TEXT trigger
+    TEXT state
+    TEXT items
+    TEXT message
+    TEXT usage
+    TEXT source
+    TEXT created_at
+    TEXT updated_at
+  }
+  content_versions {
+    INTEGER id PK
+    INTEGER content_id
+    INTEGER version
+    INTEGER parent
+    TEXT kind
+    TEXT dir
+    TEXT state
+    TEXT changed
+    TEXT note
+    TEXT created_at
+  }
+  jobs ||--o{ media : "job_id"
+  jobs ||--o{ drafts : "job_id"
+  jobs ||--o{ thumbnails : "job_id"
+  jobs ||--o{ result_files : "job_id"
+  music ||--o{ music_uses : "music_id"
+  jobs ||--o{ revisions : "job_id"

@@ -1,0 +1,16 @@
+# 실제 저장소에 합칠 후보. 기존 추적 파일 및 커밋 이력은 별도 검토.
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+data_test/
+backup/
+dist/
+*.db
+*.db-*
+*.sqlite*
+*.pem
+*.key

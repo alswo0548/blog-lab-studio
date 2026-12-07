@@ -1,0 +1,17 @@
+flowchart TB
+ FS["파일 저장소 · 회차별 결과 · 판본 · 내보내기"]
+ RE["로컬 렌더러 · Pillow · OpenCV · 영상 인코딩"]
+ AI["Codex CLI · 작업별 실행 폴더 · 결과 JSON"]
+ SV["제작 서비스 · 원본 발췌 · 장면 조립 · 검증"]
+ AS["ARAETOON · 공식 인덱스 · 승인한 에셋"]
+ DB["SQLite · 작업 · 소재 · 버전 포인터"]
+ API["FastAPI · 요청 검증 · 작업 조회"]
+ UI["작업 화면 · 질문지 · 미디어 · 결과 비교"]
+ UI -->|"요청"| API
+ API -->|"조회·기록"| DB
+ API -->|"제작 요청"| SV
+ AS -->|"키·PNG"| SV
+ SV -->|"실행 입력"| AI
+ AI -->|"결과"| SV
+ SV -->|"검증된 장면"| RE
+ RE -->|"PNG·MP4"| FS
