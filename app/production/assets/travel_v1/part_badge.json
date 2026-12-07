@@ -1,0 +1,33 @@
+{
+ "version": "travel-part-badge-v1",
+ "source": "references/002_해외여행/여행 블로그글 썸네일 예시.png",
+ "source_size": 1254,
+ "scale": 1.22488,
+ "size": [
+  146,
+  50
+ ],
+ "pos": [
+  904,
+  867
+ ],
+ "gap_from_subtitle_right": 10,
+ "text_box": [
+  20,
+  3,
+  97,
+  42
+ ],
+ "text_color": "#F2F7F8",
+ "angle_deg": 1.77,
+ "approved_text": "1일차",
+ "font": {
+  "set": "nanum_pen",
+  "file": "NanumPenScript-Regular.ttf",
+  "size_ref": "1",
+  "ref_height": 38,
+  "stroke_em": 0,
+  "stroke_ref_px": 5
+ },
+ "note": "테이프는 승인 예시 화소 그대로(글자만 메움). 글자 ‘N편’은 나눔손글씨 펜(fonts/nanum_pen, OFL)으로 그림 — 크기는 글자 ‘1’ 높이가 승인 ‘1일차’의 ‘1’ 높이(ref_height 38px)와 같아지는 크기, 이때 획 두께가 승인 글자와 같아(가로·세로 획 길이 중앙값 5px) 굵기 보정 없음(stroke_em 0). 승인 글자의 원본 글꼴은 없어 같은 글꼴이라고 보장하지 않음(사용자 비교 승인 항목)."
+}

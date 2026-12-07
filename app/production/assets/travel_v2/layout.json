@@ -1,0 +1,133 @@
+{
+ "version": "travel-layout-v2-jeju",
+ "size": 1536,
+ "overlay": {
+  "file": "overlay.png",
+  "from": "travel_v1/overlay.png",
+  "changed": "부제 아래 회색 테이프 색만(모양·질감·투명도 그대로)",
+  "tape_pixels": 16824,
+  "tape_box": [
+   575,
+   845,
+   970,
+   945
+  ],
+  "grey_median": 196.7,
+  "cream": [
+   240,
+   229,
+   211
+  ],
+  "cream_pixels": 24678,
+  "basis": "제주 2편 부제 주변 크림 화소 중앙값(사용자 결정 2026-12-06: 제주편 기준 크림색으로 통일)"
+ },
+ "photo_slots": {
+  "top_left": [
+   0,
+   0,
+   768,
+   820
+  ],
+  "top_right": [
+   768,
+   0,
+   1536,
+   820
+  ],
+  "bottom": [
+   0,
+   820,
+   1536,
+   1536
+  ]
+ },
+ "head_line": {
+  "x0": 255,
+  "y0": 68,
+  "x1_max": 1296,
+  "profile_vs_gray": [
+   0.0,
+   0.0,
+   3.0,
+   -12.0,
+   83.0,
+   136.0,
+   92.0,
+   -11.0,
+   2.0,
+   0.0,
+   0.0
+  ]
+ },
+ "region_label": {
+  "right": 1471,
+  "baseline": 84,
+  "approved_text": "MOKPO"
+ },
+ "model": {
+  "what": "제주 2편 썸네일(사용자 지정 최종 모범 답안, 2026-12-06)",
+  "sha256": "a977aca787bc7990fc2b21509f6fdaa1463b16747a253c14c24ffb5b48e2ee82",
+  "source_size": 1254,
+  "measure": "1536 LANCZOS 확대 후 지역명 = 흰 화소(RGB>238) 글자 덩어리, 부제 = 검은 화소(RGB<80) 글자 덩어리의 상자"
+ },
+ "lettering": {
+  "region": {
+   "glyph_box": [
+    497,
+    525,
+    513,
+    274
+   ],
+   "text": "제주",
+   "max_w": 980,
+   "color": "#FFFFFF",
+   "shadow": {
+    "color": "#000000",
+    "offset_em": [
+     0.0109,
+     0.0438
+    ],
+    "blur_em": 0.0365,
+    "opacity": 0.511,
+    "fit": {
+     "source": "제주 2편 — 지역명 아래 크림 붓 띠 화소(글자 41px 이내, 같은 줄 먼 크림 대비 어두워진 정도)",
+     "glyph_height_px": 274,
+     "offset_px": [
+      3,
+      12
+     ],
+     "blur_px": 10,
+     "pixels": 9355,
+     "relative_error": 0.317
+    },
+    "reference_mokpo": {
+     "offset_em": [
+      0.0288,
+      0.0321
+     ],
+     "blur_em": 0.016,
+     "opacity": 0.272,
+     "relative_error": 0.153,
+     "note": "승인 레터링 지역명_목포.png 의 그림자 — 제주편보다 옅고 짧음(사용하지 않음, 비교 기록)"
+    }
+   },
+   "area_per_char": 70281,
+   "rule": "제주 중심에 놓고, 글자 크기는 ① 진한 획 높이 ≤ 제주 높이 ② 진한 획 상자 넓이 ≤ 글자 수 × 제주 한 글자 넓이(AI가 글자를 넓게 그려도 제주보다 커 보이지 않게) ③ 너비 ≤ max_w(980, 긴 지역명) 중 가장 작은 배율(비율 유지)."
+  },
+  "subtitle": {
+   "glyph_box": [
+    579,
+    817,
+    330,
+    101
+   ],
+   "text": "3박 4일",
+   "max_w": 620,
+   "color": "#000000",
+   "shadow": null,
+   "rule": "진한 획 높이를 제주 높이에 맞추고 제주 중심에 놓음. 너비가 max_w(620)를 넘으면 줄임."
+  }
+ },
+ "normalize": "AI 레터링의 그림자·번짐은 쓰지 않음: 지역명은 흰 성분(알파×밝기)만, 부제는 검은 성분(알파×어둡기)만 글자로 남기고 지정 색으로 다시 칠한 뒤 지역명에만 표준 그림자를 더함 — 레터링마다 그림자가 달라지지 않게.",
+ "part_badge": "travel-part-badge-v2-jeju"
+}

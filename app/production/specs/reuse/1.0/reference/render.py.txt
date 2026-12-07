@@ -1,0 +1,93 @@
+"""Reference renderer. Demo JSON allowed only for review; final app must verify sources on disk/DB and require user approval. Stdlib only."""
+from pathlib import Path
+import json,re,html,sys
+from urllib.parse import urlparse
+ROOT=Path(__file__).resolve().parents[1]
+F=json.loads((ROOT/'01_design/fragments.json').read_text())
+TYPES={'01_food_top5':'지역 맛집 TOP 5','02_time':'오전·오후에 가볼 만한 곳','03_rain':'비 오는 날 가볼 만한 곳','04_caution':'해외여행 주의사항 5가지','05_tips':'여행지 꿀팁 5가지'}
+COLS={'01_food_top5':('추천 맛집','추천 포인트','F O O D  P I C K'),'02_time':('추천 장소','추천 포인트','T I M E  P I C K'),'03_rain':('추천 장소','우천 시 추천 포인트','R A I N Y  D A Y'),'04_caution':('주의사항','예방 포인트','T R A V E L  C A U T I O N'),'05_tips':('꿀팁','활용 포인트','T R A V E L  T I P')}
+def esc(x):return html.escape(str(x),quote=True)
+def fill(key,**vals):return re.sub(r'\{\{(\w+)\}\}',lambda m:vals[m[1]],F[key])
+def line(t):return fill('line',text=esc(t))
+def lines(ts):return '<br/>'.join(map(line,ts))
+def h(label,title,rule=True):return fill('label',text=esc(label))+fill('heading',text=esc(title))+(F['rule'] if rule else '')
+def ins(role,name):return fill('insert',text=esc(f'[삽입 · {role}: {name}]'))
+def kc(s,k):return re.sub(r'\s+','',s).casefold().count(re.sub(r'\s+','',k).casefold())
+def require(cond,msg):
+ if not cond:raise ValueError(msg)
+def validate_block(b):
+ require(1<=len(b['lines'])<=6,'story line count 1–6')
+ x=b['highlight'];require(bool(x.strip()) and sum(t.count(x) for t in b['lines'])==1 and len(x)<len(''.join(b['lines'])),'highlight must occur once')
+def valid_url(u):
+ a=urlparse(u);return a.scheme=='https' and a.netloc.lower() in ('blog.naver.com','m.blog.naver.com') and bool(re.fullmatch(r'/[^/]+/\d+/?',a.path))
+def validate(d):
+ t=d['type'];require(t in TYPES,'unknown type');k=d['main_keyword'];require(bool(k.strip()),'keyword required');require(d['main_keyword_source'] in (('demo',) if d['is_demo'] else ('user','ai_delegated')),'keyword source')
+ require(kc(d['title'],k)>=1 and kc(' '.join(d['intro']),k)==1,'title or intro keyword');require(len(d['greeting'])==2 and '아래입니다' in d['greeting'][1],'greeting two lines')
+ c=d['title_candidates'];require(len(c)==5 and len({a['title'] for a in c})==5 and all(a['reason'] and kc(a['title'],k)>=1 for a in c) and d['title'] in [a['title'] for a in c],'title candidates')
+ its=d['items'];require(bool(its) and len(its)==d['target_count'],'target count');require(len({x['id'] for x in its})==len(its) and len({x['name'] for x in its})==len(its),'duplicate candidates')
+ if t in ('01_food_top5','04_caution','05_tips') and len(its)!=5:require(d['count_change_approved'],'5 items or approved reduced count')
+ if t=='02_time':
+  require(d['period'] in ('오전','오후'),'time selection')
+  period=d['period'];other='오후' if period=='오전' else '오전'
+  require(all(period in x and other not in x for x in [d['title'],d['thumbnail_subtitle']]+[a['title'] for a in c]),'time title/subtitle mismatch')
+  require(all(x['facts'].get('추천 시간대')==period for x in its),'time item mismatch')
+ if t=='01_food_top5':
+  require('ranking_approved' not in d,'ranking field forbidden')
+  require(not any(re.search(r'\d+\s*위|[일이삼사오]위|최고 순위|추천 순위',x) for x in [d['title']]+[a['title'] for a in c]+[v for b in its for v in [b['name'],b['summary'],*b['lines']]]),'rank wording forbidden')
+ for m in [d['hero_media']]+[m for b in its+[d['closing']] for m in b.get('media',[])]:
+  require(m.get('kind') in ('real','ai_explanation'),'media kind')
+  if m['kind']=='ai_explanation':
+   require(t in ('04_caution','05_tips'),'AI image not allowed')
+   require(m.get('source_id') is None and m.get('caption')=='※ 이 이미지는 AI로 제작되었습니다.' and m.get('generation_prompt') and m.get('filename') and m.get('role')=='AI 설명 이미지','AI image metadata')
+ require(d['hero_media']['filename']==d['hero_filename'],'hero media mismatch')
+ require(1<=kc(' '.join(y for x in its+[d['closing']] for y in x['lines']),k)<=2,'story keyword 1–2')
+ for b in its+[d['closing']]:validate_block(b)
+ require(all(x['media'] for x in its),'item media required');require(bool(d['hero_filename'] and d['thumbnail_filename']),'asset choice');require(bool(d['music']['track'] and d['music']['reason']),'music');require(d['tags'] and all(v.startswith('#') and ' ' not in v for v in d['tags']),'tags')
+ if not d['is_demo']:
+  require(d['candidate_review_approved'],'candidate review');posts=d['source_posts'];require(posts and all(p['status']=='published' for p in posts),'posted sources only');require(len({p['id'] for p in posts})==len(posts),'duplicate source IDs');by_id={p['id']:p for p in posts};used=set()
+  for m in [d['hero_media']]+d['closing'].get('media',[]):
+   if m['kind']=='real':require(m['source_id'] in by_id and m['filename'] in by_id[m['source_id']]['media_files'],'unknown source media')
+  for b in its:
+   require(b['basis'] in ('experience','verified','mixed'),'basis');require(b['source_ids'] and set(b['source_ids'])<=set(by_id),'source IDs');require(b['evidence'],'evidence missing')
+   for e in b['evidence']:
+    require(e['claim'] and e['basis'] in ('experience','verified','user_confirmed'),'evidence basis');require(e['basis']!='verified' or (e.get('url','').startswith('https://') and e.get('checked_at')),'external evidence URL/date')
+   for m in b['media']:
+    if m['kind']=='ai_explanation':
+     key=('generated',m['filename']);require(key not in used,'repeated item media');used.add(key);continue
+    require(m['source_id'] in by_id and m['filename'] in by_id[m['source_id']]['media_files'],'unknown source media');key=(m['source_id'],m['filename']);require(key not in used,'repeated item media');used.add(key)
+   for l in b['source_links']:
+    require(l['source_id'] in by_id and valid_url(l['url']) and l['url']==by_id[l['source_id']].get('url'),'unverified source link')
+   if t=='01_food_top5':require(b['basis'] in ('experience','mixed') and any(e['basis'] in ('experience','user_confirmed') for e in b['evidence']),'actual visit evidence required')
+   if t=='03_rain':require(b['facts'].get('실제 우천 방문 여부') in ('예','아니오','모름'),'rain experience required')
+ require(not any(v is None for v in (d['hero_filename'],d['thumbnail_filename'])),'missing assets')
+def story(b):
+ out=[];hl=b['highlight']
+ for s in b['lines']:
+  if hl in s:
+   a,z=s.split(hl,1);out.append((line(a) if a else '')+fill('highlight',text=esc(hl))+(line(z) if z else ''))
+  else:out.append(line(s))
+ return fill('story',lines='<br/>'.join(out))
+def media_html(m,hero=False):
+ role=('사용자 지정 실제 가로 대표사진' if hero else m['role']) if m['kind']=='real' else ('AI 설명 이미지 · 가로 대표 이미지' if hero else 'AI 설명 이미지')
+ return ins(role,m['filename'])+(fill('note',text=esc(m['caption'])) if m['kind']=='ai_explanation' else '')
+def render(d):
+ validate(d);t=d['type'];a,b,label=COLS[t];p=[]
+ if d['is_demo']:p.append(fill('note',text='※ 가상 원고 · 디자인 및 복사 테스트 전용 · 실제 게시 금지'))
+ p += [fill('greeting',lines=lines(d['greeting'])),fill('intro',lines=lines(d['intro'])),media_html(d['hero_media'],True),h("A R A E ' S  P I C K",'아래의 한눈에 보기',False)]
+ if t=='01_food_top5':
+  count={1:'한',2:'두',3:'세',4:'네',5:'다섯'}.get(len(d['items']),str(len(d['items'])))
+  p.append(fill('note',text=esc(f'이번 TOP{len(d["items"])}는 실제 순위가 아닌, 제가 직접 방문했던 맛집 중 개인적으로 맛있었던 {count} 곳을 선정한 리스트입니다. 소개 순서와 추천 순위는 무관합니다.')))
+ table=F['menu_table'].replace('>메뉴</span>','>'+esc(a)+'</span>').replace('>가격</span>','>'+esc(b)+'</span>').replace('width="65%"','width="45%"').replace('width="35%"','width="55%"')
+ row=F['menu_row'].replace('align="right"','align="center"').replace('text-align:right','text-align:center')
+ p.append(table.replace('{{rows}}',''.join(row.replace('{{name}}',esc(x['name'])).replace('{{price}}',esc(x['summary'])) for i,x in enumerate(d['items']))))
+ for i,x in enumerate(d['items'],1):
+  p.append(h(label,x['name']) if t=='01_food_top5' else h(f'{label}  {i:02d}',f'{i:02d}. {x["name"]}'))
+  for k,v in x.get('facts',{}).items():p.append(fill('fact',label=esc(k),value=esc(v)))
+  p += [media_html(m) for m in x['media']]+[story(x)]
+  for l in x['source_links']:
+   p.append(fill('note',text=f'<a style="color:#544638;font-size:11px" href="{esc(l["url"])}">{esc(l.get("label","관련 방문 후기 바로가기"))}</a>'))
+  if d['is_demo'] and i==1:p.append(fill('note',text='[관련 기존 게시물 링크 · 실제 확인된 링크가 있을 때만 삽입]'))
+ p.append(h('W R A P  U P','마무리하며'));p.extend(media_html(m) for m in d['closing'].get('media',[]));p.append(story(d['closing']))
+ p += [h("A R A E ' S  R E V I E W",'아래의 한줄평',False),F['quote'],fill('verdict',lines='<b>'+lines(d['verdict'])+'</b>'),F['signature'],ins('재사용 콘텐츠 썸네일 · 1:1 · 네이버 대표사진 지정',d['thumbnail_filename']),h("A R A E ' S  M U S I C",'🎧 오늘의 아래 PICK',False),fill('music',lines='<b>'+line(d['music']['track'])+'</b><br/>'+line(d['music']['reason'])),fill('tags',text=esc(' '.join(d['tags']))) ]
+ shell=(ROOT/'01_design/article_shell.html').read_text();return re.sub(r'\{\{(TITLE|BODY)\}\}',lambda m:esc(d['title']) if m[1]=='TITLE' else '\n'.join(p),shell)
+if __name__=='__main__':Path(sys.argv[2]).write_text(render(json.loads(Path(sys.argv[1]).read_text())))

@@ -1,0 +1,61 @@
+{
+  "version": "platforms-v1.0.0",
+  "updated": "2026-12-03",
+  "note": "플랫폼별 브랜드·고정 해시태그·블로그 연결 문구·글자 수 제한. 브랜드나 문구가 바뀌면 이 파일만 고친다(영상 기준과 무관). 글자 수·해시태그 한도는 2026-12 기준 보수적으로 잡은 값이며 플랫폼 정책이 바뀌면 여기서 조정한다.",
+  "blog_url": "https://blog.naver.com/imin_96",
+  "emoji_allowed": ["📍"],
+  "place_pin": "📍",
+  "info_labels": ["장소명", "주소", "영업시간", "전화번호", "주차", "가격", "입장료", "예약·방문 참고"],
+  "volatile_labels": ["영업시간", "가격", "입장료", "전화번호"],
+  "markdown_forbidden": ["**", "__", "##", "```", "](", "* ", "- [", "> "],
+  "platforms": {
+    "naver_clip": {
+      "label": "네이버 클립",
+      "file": "네이버클립_업로드정보.txt",
+      "brand": "아래",
+      "linked_brand": "아래 BLOG",
+      "fixed_hashtags": ["#아래", "#아래BLOG"],
+      "content": "실제 경험 기반 맛집·여행·카페·숙소 숏폼",
+      "purpose": "블로그 연계 및 신규 방문자 유입",
+      "forbidden_words": ["아래툰", "ARAETOON", "ARAE TOON", "아래로그", "ARAELOG", "ARAE LOG"],
+      "cta": "자세한 방문 후기는 아래 BLOG에서 만나보세요.",
+      "link_mode": "content_link",
+      "link_guide": "네이버 클립 업로드 화면의 ‘콘텐츠 링크’에서 아래 블로그 게시글을 연결하세요(소개글에는 주소를 넣지 않습니다).",
+      "body_max": 1000,
+      "hashtag_max": 10,
+      "tone": "담백한 존댓말, 실제 방문 경험 위주, 블로그로 이어지도록"
+    },
+    "youtube": {
+      "label": "유튜브 쇼츠",
+      "file": "유튜브쇼츠_업로드정보.txt",
+      "brand": "아래로그 ARAE LOG",
+      "handle": "@araelog",
+      "alt_handle": "@arae_log",
+      "fixed_hashtags": ["#아래로그", "#ARAELOG"],
+      "content": "먹방·맛집·여행 기록(인스타툰 연재 채널이 아닌 실제 경험 중심 숏폼 채널)",
+      "forbidden_words": ["아래툰", "ARAETOON", "ARAE TOON"],
+      "cta": "자세한 방문 후기는 채널 프로필의 아래 BLOG에서 만나보세요.",
+      "link_mode": "profile",
+      "link_guide": "쇼츠 설명란·댓글의 외부 링크는 누를 수 없으므로 채널 프로필 링크(아래 BLOG)로 안내합니다.",
+      "title_max": 100,
+      "body_max": 5000,
+      "hashtag_max": 8,
+      "studio_tags_max_chars": 500,
+      "tone": "기록하듯 담백한 존댓말, 과장·낚시성 제목 없이"
+    },
+    "instagram": {
+      "label": "인스타그램 릴스",
+      "file": "인스타그램릴스_업로드정보.txt",
+      "brand": "아래툰 ARAE TOON",
+      "fixed_hashtags": ["#아래툰", "#ARAETOON"],
+      "content": "실제 경험 기반 릴스 및 인스타툰",
+      "forbidden_words": [],
+      "cta": "자세한 방문 후기는 프로필 링크의 아래 BLOG에서 만나보세요.",
+      "link_mode": "profile",
+      "link_guide": "캡션의 링크는 누를 수 없으므로 프로필 링크(아래 BLOG)로 안내합니다.",
+      "body_max": 2200,
+      "hashtag_max": 5,
+      "tone": "아래툰 캐릭터 브랜드에 어울리는 친근한 문체(지나치게 유아틱하지 않게)"
+    }
+  }
+}

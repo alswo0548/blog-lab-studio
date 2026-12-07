@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+
+<html lang="ko"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>아래 BLOG — 국내여행 A안 v1.0 확정 디자인</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f0eb;color:#382b22;font-family:'Nanum Gothic','나눔고딕','Malgun Gothic',sans-serif}main{max-width:790px;margin:24px auto;padding:14px}.controls{background:#fff;border:1px solid #e9e2da;padding:20px;border-radius:10px;margin-bottom:18px;font-size:14px;line-height:1.7}.controls h1{font-size:20px;margin:0 0 8px}.controls h2{font-size:15px}.controls button{font:inherit;border:1px solid #544638;background:#544638;color:white;padding:10px 14px;border-radius:5px;cursor:pointer;margin:4px 4px 4px 0}.controls button.alt{color:#544638;background:white}.controls input{accent-color:#544638}.controls label{display:block;margin:5px 0}#status{min-height:1.5em;color:#544638}#sample{background:#fff;padding:28px 22px;border:1px solid #e9e2da;overflow-wrap:anywhere}#sample p{max-width:100%}@media(max-width:480px){main{padding:8px;margin:0 auto}.controls{padding:15px}#sample{padding:22px 10px}}@media print{.controls{display:none}body{background:white}#sample{border:0}}
+</style></head><body><main>
+<section class="controls"><h1>아래 BLOG · 국내여행 A안 v1.0</h1><p>A안 확정 디자인 · 제작 원고. 삽입 표시를 실제 파일로 교체한 뒤 삭제하세요.</p>
+<p>제목 입력란에는 아래 제목만 따로 복사하세요.</p><p id="post-title" style="font-weight:bold">{{TITLE}}</p>
+<button class="alt" id="copytitle">제목 복사</button><button id="copy">본문 서식 포함 복사</button><button class="alt" id="select">본문 선택 (Ctrl+C)</button>
+<label>글자 크기 복사 방식: <select id="size-mode"><option selected="selected" value="px">A · 16px / 13px / 11px (기본)</option></select></label><p aria-live="polite" id="status" role="status"></p>
+<p>제목과 본문은 각각 복사하세요. 네이버 기본 설정: 나눔고딕 13, 행간 180%, 가운데 정렬. 삽입 표시를 실제 파일와 교체하고 삭제한 뒤 임시저장 및 모바일 확인.</p></section>
+<article data-font-size="13" id="sample" style="font-family:'나눔고딕','Nanum Gothic','Malgun Gothic',sans-serif;font-size:13px;color:#332F2B;line-height:180%;text-align:center;">{{BODY}}</article></main><script>
+const sample=document.getElementById('sample'),status=document.getElementById('status'),sizeMode=document.getElementById('size-mode');
+function selectNode(node){const r=document.createRange();r.selectNodeContents(node);const s=window.getSelection();s.removeAllRanges();s.addRange(r)}
+sizeMode.addEventListener('change',()=>{sample.querySelectorAll('[data-font-size]').forEach(el=>el.style.fontSize=el.dataset.fontSize+sizeMode.value);sample.style.fontSize='13'+sizeMode.value;status.textContent='글자 크기 '+sizeMode.value+' 방식으로 변경했습니다. 다시 복사하세요.'});
+document.getElementById('select').onclick=()=>{selectNode(sample);status.textContent='본문 선택 완료. Ctrl+C 후 네이버 본문에 Ctrl+V 하세요.'};
+document.getElementById('copytitle').onclick=async()=>{const title=document.getElementById('post-title');try{await navigator.clipboard.writeText(title.textContent);status.textContent='제목 복사 완료.'}catch(e){selectNode(title);status.textContent='제목을 선택했습니다. Ctrl+C를 누르세요.'}};
+document.getElementById('copy').onclick=async()=>{try{const html='<html><body><!--StartFragment-->'+sample.innerHTML+'<!--EndFragment--></body></html>';await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([sample.innerText],{type:'text/plain'})})]);status.textContent='본문 HTML 및 일반 텍스트 복사 완료. 네이버 본문에 Ctrl+V 하세요.'}catch(e){selectNode(sample);status.textContent='자동 복사가 허용되지 않았습니다. 선택된 본문을 Ctrl+C로 복사하세요.'}};
+</script></body></html>

@@ -1,0 +1,15 @@
+{
+  "demo": true,
+  "diary_text": "디자인 검수용: 사진에 테이블, 잔, 꽃, 위스키 두 병이 보임. 실제 경험 미제공.",
+  "diary_date": "2026-11-27",
+  "keyword_mode": "manual",
+  "keyword": "일상 기록",
+  "media_files": [
+    "KakaoTalk_20261127_213447899_03.webp"
+  ],
+  "representative": "KakaoTalk_20261127_213447899_03.webp",
+  "thumbnail_photo": "KakaoTalk_20261127_213447899_03.webp",
+  "optional_media_notes": {
+    "KakaoTalk_20261127_213447899_03.webp": "실제 제공 사진; 날짜는 파일명에서 추정한 검수용 값"
+  }
+}

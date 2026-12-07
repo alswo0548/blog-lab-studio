@@ -1,0 +1,19 @@
+PASS: v0.3 본문과 v1.0 비교 — 서명만 변경. 원본 보존.
+PASS: 승인 예시 및 JSON 렌더 예시 각각 스토리 강조 6개, Q&A 단일 p, 메뉴 4행, 서명 색상, A 기본, 미치환 토큰 없음, JavaScript node --check.
+PASS: JSON 참조 renderer 실행.
+사용자 보고: A 방식 네이버 복사 정상. 반쪽 형광펜 미적용.
+미검증: v1.0 실제 브라우저/네이버 재복사, 모바일, 임시저장 재열기, 실제 방문 자료, 앱 통합 및 회귀 테스트.
+
+PASS v1.1: 사용자 원본 TXT/XLSX 바이트 동일, 기존 56문항 ID와 필수 8개 유지, 신규 57/58 선택, 총 58문항 JSON 검사, XLSX ZIP 무결성 및 renderer 실행. 실제 앱 통합은 미검증.
+
+PASS v1.2: 승인 예시 및 참조 렌더러에서 추천곡 제목 바로 아래 hr 제거, 참조 렌더러 실행. 사용자 최신 삭제 지시 반영, 실제 네이버 재검수 미실행.
+
+[SEO 개정 검수]
+가상 예시 렌더링 성공. 메인 키워드 누락, 도입 누락, 제목 누락, 후보 수 부족, 본문 누락 및 과다 반복 거부 확인.
+main keyword required
+intro keyword: exactly one
+title missing main keyword
+five title candidates required
+story keyword: expected 1-2, got 0
+story keyword: expected 1-2, got 4
+기존 HTML 고정 조각 및 복사 shell 바이트 동일. 기존 reference 원본 파일 바이트 동일. XLSX 시트별 병합 셀/수식 개수 유지. 제목·도입의 실제 경험 및 문장 자연스러움, 검색 노출, 프로그램 통합은 별도 검수.

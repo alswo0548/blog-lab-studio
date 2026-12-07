@@ -1,0 +1,313 @@
+{
+  "id": "food-tempo-18s-v1",
+  "standard_version": "1.1.0",
+  "name": "아래툰 맛집 숏폼 18초(TEMPO)",
+  "approval": {
+    "status": "approved",
+    "approved_by": "사용자",
+    "approved_on": "2026-12-03",
+    "basis": "사용자 인수인계 ‘ARAETOON 맛집 숏폼 자동 제작 기능 정식 구현’ — ARAETOON_001_TEMPO 최종 영상을 직접 확인하고 공식 제작 기준으로 승인",
+    "reference_video": "04_숏폼_제작/ARAETOON_001_TEMPO/review/ARAETOON_001_TEMPO.mp4",
+    "reference_video_sha256": "f06e44edbaebdc66ec3c76d089304280a97d8f5959a756d4443f3f44ffcabdad",
+    "note": "ARAETOON 원본 standard/layout.json(2.6-tempo-candidate, approved:false)·tempo.json(status:candidate)은 수정하지 않았다. 승인 상태는 이 프로그램 기준 파일에만 기록한다."
+  },
+  "sources": {
+    "priority": ["사용자 인수인계(신규 기능·운영 요구)", "승인 TEMPO 영상과 같은 버전의 실제 렌더 설정(source/render_v2.py·timeline.json)", "TEMPO 제작 문서(standard/*)", "REMASTER 공용 기능(07_source/render.py의 crop·still·animation·actor·overlay·label, designs.py 표지)"],
+    "tempo": "04_숏폼_제작/ARAETOON_001_TEMPO/standard/tempo.json",
+    "layout": "04_숏폼_제작/ARAETOON_001_TEMPO/standard/layout.json",
+    "balloon": "04_숏폼_제작/ARAETOON_001_TEMPO/assets/balloon.py",
+    "renderer": "04_숏폼_제작/ARAETOON_001_TEMPO/source/render_v2.py",
+    "check": "04_숏폼_제작/ARAETOON_001_TEMPO/source/check.py",
+    "intro_overlay": "04_숏폼_제작/ARAETOON_001_REMASTER/07_source/render.py (overlay, layout=full) · 05_standard/layout.json(brand·title·subtitle 좌표)",
+    "covers": "04_숏폼_제작/ARAETOON_001_REMASTER/07_source/designs.py (covers)",
+    "excluded": "V1(35초)·REMASTER 프레임형 패널·배민 주아체 말풍선·승인 전 중간 수정본은 쓰지 않는다"
+  },
+  "video": {
+    "canvas": [1080, 1920],
+    "fps": 30,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "quality_profile": "hq-v1",
+    "quality_note": "2026-12-03 사용자 요청(게시 후 화질 저하): 파일 용량보다 화질 우선. 디자인·장면·대사·캐릭터·글꼴·말풍선·효과음·길이·템포는 그대로, 인코딩·크기 조정 품질만 올림. CRF는 001 비교(CRF 15·16·17, 평균 12·16·20Mbps)로 16 선택 — 같은 용량에서 평균 비트레이트 지정보다 장면 SSIM이 높음(CRF 16 10.25Mbps 최소 SSIM 0.972 > 평균 16Mbps 지정 14.78Mbps 0.966). 사진·정지 장면이 많으면 평균이 12Mbps보다 낮을 수 있음.",
+    "crf": 16,
+    "preset": "slow",
+    "profile": "high",
+    "level": "4.2",
+    "maxrate": "24M",
+    "bufsize": "48M",
+    "gop": 60,
+    "color": {
+      "matrix": "bt709",
+      "primaries": "bt709",
+      "trc": "bt709",
+      "range": "tv"
+    },
+    "sws_flags": "lanczos+accurate_rnd+full_chroma_int+full_chroma_inp",
+    "photo_resample": "lanczos",
+    "previous": {
+      "crf": 18,
+      "preset": "veryfast",
+      "photo_resample": "bilinear",
+      "note": "승인 ARAETOON_001_TEMPO.mp4(평균 약 5.74Mbps) 제작 설정"
+    },
+    "quality_check": {
+      "min_avg_mbps_warn": 8.0,
+      "max_avg_mbps_warn": 30.0,
+      "min_scene_psnr_db": 36.0,
+      "min_scene_ssim": 0.96,
+      "max_upscale": 1.05,
+      "min_source_video_mbps": 6.0,
+      "note": "경고 기준(등록을 막지 않음) — 규격(해상도·fps·코덱·프로파일·faststart) 불일치는 실패. 장면 기준(PSNR 36dB·SSIM 0.96)은 001 비교로 정함: 기존 5.74Mbps 영상은 9장면 중 5장면이 걸리고 고화질(CRF 16·17, slow)은 모두 통과"
+    },
+    "audio_codec": "aac",
+    "audio_rate": 48000,
+    "audio_bitrate": "160k",
+    "samples_per_frame": 1600,
+    "faststart": true
+  },
+  "tempo": {
+    "id": "food-tempo-18s-v1",
+    "reference_frames": [45, 60, 81, 30, 69, 78, 63, 84, 30],
+    "roles": ["질문", "위치", "조리 경험", "음식 단독", "첫 조합", "나의 선택", "동행의 선택", "방문 경험", "인사"],
+    "types": ["HOOK", "INTRO", "FOOD", "FOOD", "FOOD", "FOOD", "FOOD", "EXPERIENCE", "ENDING"],
+    "target_frames": 540,
+    "allowed_frames": [450, 600],
+    "scene_count": [7, 10],
+    "scene_frames": {
+      "HOOK": [36, 60],
+      "INTRO": [45, 75],
+      "FOOD": [24, 105],
+      "EXPERIENCE": [45, 105],
+      "ENDING": [24, 45]
+    },
+    "intro_types": ["HOOK", "INTRO"],
+    "intro_end_frame_default": 105
+  },
+  "layout": {
+    "safe": [80, 215, 875, 1490],
+    "colors": {
+      "cream": "#FFF8ED",
+      "beige": "#F0DEC4",
+      "brown": "#594333"
+    },
+    "intro_overlay": {
+      "gradient_height": 620,
+      "gradient_rgb": [30, 20, 14],
+      "gradient_alpha": 160,
+      "brand_text": "ARAE TOON",
+      "brand_xy": [88, 239],
+      "brand_px": 30,
+      "title_xy": [88, 316],
+      "title_px": 77,
+      "label_xy": [88, 440],
+      "label_px": 42,
+      "label_radius": 19,
+      "max_width": 775
+    },
+    "dialogue": {
+      "px": 43,
+      "line_step": 50,
+      "tracking_px": 2,
+      "padding_x": 58,
+      "padding_y": 36,
+      "max_lines": 2,
+      "max_line_px": 640,
+      "outline_shadow_rgba": [64, 44, 34, 145],
+      "outline_shadow_width": 5,
+      "outline_width": 3,
+      "text_shadow_rgba": [65, 43, 32, 180],
+      "text_shadow_stroke_rgba": [65, 43, 32, 170],
+      "show_from_sec": 0.1,
+      "hide_before_end_sec": 0.06
+    },
+    "actor": {
+      "native_size": [600, 500],
+      "fade_sec": 0.1,
+      "width_range": [220, 340]
+    },
+    "still_zoom": [1.0, 1.036],
+    "video_zoom": [1.0, 1.0],
+    "max_chars_per_sec": 7.0
+  },
+  "positions": {
+    "intro_left": {
+      "xy": [110, 1180],
+      "width": 330,
+      "balloon": [220, 1080],
+      "dot": -1,
+      "approved": true,
+      "note": "001 S02 가게 소개"
+    },
+    "bottom_left_large": {
+      "xy": [75, 1160],
+      "width": 305,
+      "balloon": [393, 1080],
+      "dot": -1,
+      "approved": true,
+      "note": "001 S03 조리 경험"
+    },
+    "bottom_left": {
+      "xy": [62, 1205],
+      "width": 248,
+      "balloon": [352, 1172],
+      "dot": -1,
+      "approved": true,
+      "note": "001 S04b·S05·S05b 음식 정보"
+    },
+    "mid_right": {
+      "xy": [500, 1125],
+      "width": 285,
+      "balloon": [525, 1040],
+      "dot": 1,
+      "approved": true,
+      "note": "001 S06 방문 경험"
+    },
+    "ending_left": {
+      "xy": [110, 1170],
+      "width": 290,
+      "balloon": [380, 1090],
+      "dot": -1,
+      "approved": true,
+      "note": "001 S07 인사(대사 없음)"
+    },
+    "bottom_right": {
+      "xy": [560, 1205],
+      "width": 248,
+      "balloon": [450, 1172],
+      "dot": 1,
+      "approved": false,
+      "note": "bottom_left 좌우 대칭(오른쪽 플랫폼 UI 영역 x>875 제외)"
+    },
+    "center_low": {
+      "xy": [416, 1190],
+      "width": 248,
+      "balloon": [540, 1100],
+      "dot": -1,
+      "approved": false,
+      "note": "중하단 가운데(요구서 ‘중앙 부근 허용’)"
+    }
+  },
+  "fonts": {
+    "title": {
+      "path": "02_공용_제작_자산/Fonts/Cafe24Ohsquare-v2.0.ttf",
+      "size": 1733404,
+      "sha256": "873eda89c8b36e3b35fa21f16c20579ed61494eb75aadb7eb1929dac60454780",
+      "label": "제목(카페24 아네모네 일반 — ARAETOON 출처.md가 이 파일을 지정, 글꼴 내부 이름 ‘Cafe24 Ohsquare’)",
+      "used_for": "ARAE TOON·도입 제목·썸네일 제목"
+    },
+    "sub": {
+      "path": "04_숏폼_제작/ARAETOON_001_REMASTER/06_assets/Pretendard.ttf",
+      "size": 2671468,
+      "sha256": "5e1c548732af70873103066c16e1369b9a8a871f0b38c321a1d5bc73e43cea2d",
+      "label": "Pretendard SemiBold",
+      "used_for": "도입 크림 라벨·썸네일 가게 라벨"
+    },
+    "dialogue": {
+      "path": "04_숏폼_제작/ARAETOON_001_TEMPO/assets/Pretendard-SemiBold.ttf",
+      "size": 2671468,
+      "sha256": "5e1c548732af70873103066c16e1369b9a8a871f0b38c321a1d5bc73e43cea2d",
+      "label": "Pretendard SemiBold",
+      "used_for": "캐릭터 대사"
+    }
+  },
+  "assets": {
+    "character_index": "03_캐릭터_검색시스템/asset_catalog.json",
+    "character_index_sha256_at_approval": "a3c09afda0016565441f1906ca9f4ee14c60542e1ce410fab43d779d20a5d8ba",
+    "sfx_dir": "04_숏폼_제작/ARAETOON_001_REMASTER/06_assets",
+    "sfx_index": "04_숏폼_제작/ARAETOON_001_REMASTER/06_assets/SFX_index.json",
+    "reference_images": ["04_숏폼_제작/ARAETOON_001_TEMPO/review/layouts.jpg"],
+    "core_actors": ["arae_extend", "arae_pointer", "arae_nod", "arae_explain", "arae_wave", "geurae_smile", "geurae_nod", "geurae_clap", "yorae_peek_in", "yorae_grin", "yorae_hop", "mollae_munch", "mollae_cheeks", "mollae_hug_food", "mollae_full", "end_wave"]
+  },
+  "sfx": {
+    "gain": 0.59,
+    "offset_sec": 0.18,
+    "max_per_video": 4,
+    "files": {
+      "enter": {
+        "size": 26076,
+        "sha256": "c58b2b29a8af0a365059402e5e4ea1ef91a7c874af386b6ff36bab9ed61d125a",
+        "role": "등장"
+      },
+      "talk": {
+        "size": 4392,
+        "sha256": "21a4177f26b850ba593f2ddc87a8b66f6bccb43dc6b00004674e18f7c53c362b",
+        "role": "말풍선"
+      },
+      "discover": {
+        "size": 23618,
+        "sha256": "0341a80377bcf55c9e2c4dbc0de493fe185aaf7d0318c5126d30daac70d5599b",
+        "role": "발견"
+      },
+      "happy": {
+        "size": 18440,
+        "sha256": "acd25b505034acb578bc24913fc3f6f2938feec632e484476a184d18c173f34a",
+        "role": "행복"
+      },
+      "jump": {
+        "size": 32510,
+        "sha256": "19733a685fd0b60c1829577797b0c428f7df9ecd676c5104bf4146b28cabf62d",
+        "role": "점프"
+      },
+      "surprise": {
+        "size": 41800,
+        "sha256": "f59e4de190fb92a8ad8ce842d2a57190cfb9557d5be3137509fc5d5c268d3b63",
+        "role": "놀람"
+      },
+      "bite": {
+        "size": 19562,
+        "sha256": "7b8e57a4aaf5ee13a6ee02d79d751ce5cd9d67a52ba093349aa5634f506e092e",
+        "role": "먹방"
+      },
+      "sweep": {
+        "size": 9716,
+        "sha256": "ef01b15ea63471e57c81278d47275913b85da278496243e58eec20701eb6680d",
+        "role": "강조"
+      },
+      "info": {
+        "size": 8288,
+        "sha256": "ce283030632c394817b169fe883640dceb3196858df6ce785acf3e4c315308d0",
+        "role": "안내"
+      },
+      "ending": {
+        "size": 23334,
+        "sha256": "c9a9badb0b0aa685d18fb41f686c34b705faaaffdf7b5b0653764253ac41a7e8",
+        "role": "엔딩"
+      }
+    }
+  },
+  "audio": {
+    "bgm": false,
+    "tts": false,
+    "narration": false,
+    "ambient_filter": "highpass=f=3800,lowpass=f=9800,afftdn=nf=-42",
+    "ambient_gain_max": 0.6,
+    "ambient_fade_in": 0.04,
+    "ambient_fade_out": 0.06
+  },
+  "thumbnails": {
+    "count": 6,
+    "keys": ["A", "B", "C", "D", "E", "F"],
+    "modes": ["bleed", "paper", "postcard", "duo", "brown"],
+    "brand_xy": [91, 229],
+    "brand_px": 33,
+    "line1_xy": [85, 425],
+    "line1_px": 87,
+    "line2_xy": [85, 535],
+    "line2_px": 94,
+    "actor_y": 1185,
+    "actor_t": 0.7,
+    "actor_x": [60, 600],
+    "actor_width": [300, 460],
+    "label_xy": [100, 1500],
+    "label_px": 37,
+    "max_title_chars": 9,
+    "min_distinct_photos": 4,
+    "min_distinct_modes": 4,
+    "min_distinct_actors": 4
+  },
+  "captions": {
+    "platforms": ["naver_clip", "instagram", "youtube"],
+    "hashtag_max": 8,
+    "must_tag": "#아래툰"
+  }
+}

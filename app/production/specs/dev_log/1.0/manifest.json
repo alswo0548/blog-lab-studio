@@ -1,0 +1,205 @@
+{
+ "category": "dev_log",
+ "version": "1.0",
+ "zip": "ARAE_PROJECT_10_v1.0_Claude_전달용.zip",
+ "zip_sha256": "ad3d89a4dc4d6bb80b0aa544b7055c1181e98a23efdb53a26069b18f219c401c",
+ "inner": "",
+ "files": [
+  {
+   "source": "01_design/A_copy.js",
+   "path": "01_design/A_copy.js",
+   "kind": "text",
+   "sha256": "81851c26cf40b44c12a0691505fc58a28c535a3c1d01c78ab25a414d22a44e4c",
+   "bytes": 1634
+  },
+  {
+   "source": "01_design/article_shell.html",
+   "path": "01_design/article_shell.html",
+   "kind": "text",
+   "sha256": "8e79559f352b35593cdcfcb1fc2119b0c90a4db111d360e71425ccde118661cb",
+   "bytes": 4001
+  },
+  {
+   "source": "01_design/fragments.json",
+   "path": "01_design/fragments.json",
+   "kind": "text",
+   "sha256": "e791cbe97bf740ef8d522d70b28230d157b2b7302454ba062517064b4dd9b35e",
+   "bytes": 6788
+  },
+  {
+   "source": "01_design/서식복사_검수안.html",
+   "path": "01_design/서식복사_검수안.html",
+   "kind": "text",
+   "sha256": "4b728a4cedbc5af964c6943b056ebdaf0134d8cb7c441a6b79b4167e7b1b5e24",
+   "bytes": 14115
+  },
+  {
+   "source": "02_prompt/input_and_data_spec.md",
+   "path": "02_prompt/input_and_data_spec.md",
+   "kind": "text",
+   "sha256": "a8224c710f5c1624ea7a28637d2bb78218180e1d21c76bf59de51d184ca80e52",
+   "bytes": 908
+  },
+  {
+   "source": "02_prompt/production_prompt.txt",
+   "path": "02_prompt/production_prompt.txt",
+   "kind": "text",
+   "sha256": "a0a891ef950e2b42370bdeaeb3f548a934493c85e6c6a0745079765dc4e4c13c",
+   "bytes": 6210
+  },
+  {
+   "source": "02_prompt/전체_10개_카테고리_공통_실제원고_제작기준.txt",
+   "path": "02_prompt/전체_10개_카테고리_공통_실제원고_제작기준.txt",
+   "kind": "text",
+   "sha256": "6a4eae6e63a35a4b52150585f6a3895118738e174826cfd47fc080703ed3ec93",
+   "bytes": 1606
+  },
+  {
+   "source": "03_data/example_demo.json",
+   "path": "03_data/example_demo.json",
+   "kind": "text",
+   "sha256": "9a19c8d0c1c4780d0a844cacf386eb80527c6400ff6a87634a624f85fcd11620",
+   "bytes": 2092
+  },
+  {
+   "source": "03_data/input_demo.json",
+   "path": "03_data/input_demo.json",
+   "kind": "text",
+   "sha256": "66d288b6e3e23ccb75fa6845b08422e4392c2529c14d69fe875da0df12d8032e",
+   "bytes": 179
+  },
+  {
+   "source": "03_data/render.py",
+   "path": "reference/render.py.txt",
+   "kind": "reference_code",
+   "sha256": "0d81fb50148fc87a90ac6d4d2cbb0639688bb96b4ae9c03234b6c7d14f03055a",
+   "bytes": 4190
+  },
+  {
+   "source": "03_data/rendered_demo.html",
+   "path": "03_data/rendered_demo.html",
+   "kind": "text",
+   "sha256": "4b728a4cedbc5af964c6943b056ebdaf0134d8cb7c441a6b79b4167e7b1b5e24",
+   "bytes": 14115
+  },
+  {
+   "source": "03_data/rendered_demo.txt",
+   "path": "03_data/rendered_demo.txt",
+   "kind": "text",
+   "sha256": "7fc42fbf3c7c2a66642b0a1846b78fdf5196d7933e2ee69ad93295c5638bdc23",
+   "bytes": 858
+  },
+  {
+   "source": "04_reference/O5/00.png",
+   "path": "04_reference/O5/00.png",
+   "kind": "asset",
+   "sha256": "2ae4894f678a2a46aff1b8c9f4f2cc68a37604ff23e6e8266dd06c59fe99ea4d",
+   "bytes": 1769731
+  },
+  {
+   "source": "04_reference/O5/01.png",
+   "path": "04_reference/O5/01.png",
+   "kind": "asset",
+   "sha256": "2e43d3caaaa08c3303fca9f8f7b06902e486535dfc20e7e3e0854d9dd8cfaa51",
+   "bytes": 566113
+  },
+  {
+   "source": "04_reference/O5/02.png",
+   "path": "04_reference/O5/02.png",
+   "kind": "asset",
+   "sha256": "5b3dfd63f8974f9a2a6f94bd028174ca8fd620209ab7beba3feb18af509c1cfa",
+   "bytes": 64206
+  },
+  {
+   "source": "04_reference/O5/03.png",
+   "path": "04_reference/O5/03.png",
+   "kind": "asset",
+   "sha256": "2470d0749b9edc1cf2048ff44719a0a217804ffe58f7ebf4a9da61d441aa3a17",
+   "bytes": 519794
+  },
+  {
+   "source": "04_reference/O5/04.png",
+   "path": "04_reference/O5/04.png",
+   "kind": "asset",
+   "sha256": "9ac2fb4ad0852fc82c8009e39ab072ecbcca66b790e615b0d54a038ae72bec20",
+   "bytes": 46430
+  },
+  {
+   "source": "04_reference/O5/05.png",
+   "path": "04_reference/O5/05.png",
+   "kind": "asset",
+   "sha256": "0d29d1e8c6385edc48bcf696263e3cd85795f75201db6e0fd1acbc538973494c",
+   "bytes": 31118
+  },
+  {
+   "source": "04_reference/O5/06.png",
+   "path": "04_reference/O5/06.png",
+   "kind": "asset",
+   "sha256": "adfa0f8a741f9c1280fb223017470dfed7d2d2980e244253d4df47963d36fd47",
+   "bytes": 32333
+  },
+  {
+   "source": "04_reference/O5/07.png",
+   "path": "04_reference/O5/07.png",
+   "kind": "asset",
+   "sha256": "63eb9e5c1b2f5dd6e73f2953e32658fa77d8c41a0195660f09012c8fcb54f946",
+   "bytes": 543187
+  },
+  {
+   "source": "04_reference/O5/미리보기.html",
+   "path": "04_reference/O5/미리보기.html",
+   "kind": "text",
+   "sha256": "b057222b1570c28bc590af4201dca32f489104bef79d369ae05eae541cdeb775",
+   "bytes": 5376
+  },
+  {
+   "source": "04_reference/O5/삽입표시_원고.txt",
+   "path": "04_reference/O5/삽입표시_원고.txt",
+   "kind": "text",
+   "sha256": "1d37ab5336e9ed78ebd623b0b8544c980c0657180826849f0d7dd1a9128f543c",
+   "bytes": 4006
+  },
+  {
+   "source": "04_reference/O5/이미지_배치.txt",
+   "path": "04_reference/O5/이미지_배치.txt",
+   "kind": "text",
+   "sha256": "433f536ed57efe1a07f87682cc1fe1ccb99e6715cb45d06184dec4e0ff649a45",
+   "bytes": 573
+  },
+  {
+   "source": "04_reference/썸네일_재사용_명세.md",
+   "path": "04_reference/썸네일_재사용_명세.md",
+   "kind": "text",
+   "sha256": "d34a8d24aac0bbbb0d171bbb9384de4a268f4871f6cff7e505d018eed9a1ea80",
+   "bytes": 764
+  },
+  {
+   "source": "05_validation/Notion_기록용.md",
+   "path": "05_validation/Notion_기록용.md",
+   "kind": "text",
+   "sha256": "d387c4b51ae4aba2f0f17b9dccdfcb90f27ce285b5a949a0beaa8afe46beefc3",
+   "bytes": 350
+  },
+  {
+   "source": "05_validation/QA_and_integration.md",
+   "path": "05_validation/QA_and_integration.md",
+   "kind": "text",
+   "sha256": "2434d936ca69c4acf0cc846e00fa222cfdc9687ce2644908d966b2a2a95e3427",
+   "bytes": 1171
+  },
+  {
+   "source": "05_validation/test_results.txt",
+   "path": "05_validation/test_results.txt",
+   "kind": "text",
+   "sha256": "3862ad6fc81fc1a66b112e3405c2d3da9cf94f6e439c895b38e530355981c31c",
+   "bytes": 386
+  },
+  {
+   "source": "README.md",
+   "path": "README.md",
+   "kind": "text",
+   "sha256": "031c56b5013d50dad8877204869e62dceeb81bb51a73d8af8dacde7a223e5928",
+   "bytes": 741
+  }
+ ]
+}

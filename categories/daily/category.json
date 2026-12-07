@@ -1,0 +1,62 @@
+{
+  "name": "일상",
+  "order": 7,
+  "icon": "📔",
+  "color": "#b64639",
+  "description": "일상 기록 · 손글씨 스케치북 썸네일",
+  "references": {
+    "dir": "spec_assets/daily/1.0/04_reference",
+    "thumbnail_example": "승인_썸네일_B.png"
+  },
+  "title_format": "실제 하루를 담은 제목(키워드 포함)",
+  "multi_part": false,
+  "engine": "spec_only",
+  "review": {
+    "greeting_lines": 2,
+    "pick_heading": "🎧 오늘의 아래 PICK",
+    "bottom_tags_last": true,
+    "require_bold": false,
+    "max_line_chars": null,
+    "media_markers": [
+      "사진",
+      "GIF",
+      "영상"
+    ]
+  },
+  "thumbnail": {
+    "template": "daily",
+    "slots": [
+      {
+        "key": "photo",
+        "label": "썸네일 사진"
+      }
+    ],
+    "fields": [
+      {
+        "key": "date",
+        "label": "날짜",
+        "hint": "YYYY. MM. DD.",
+        "max": 13
+      },
+      {
+        "key": "title",
+        "label": "제목",
+        "hint": "한 줄",
+        "max": 14
+      },
+      {
+        "key": "subtitle",
+        "label": "부제",
+        "hint": "한 줄",
+        "max": 18
+      }
+    ]
+  },
+  "id": "daily",
+  "status": "active",
+  "files": {
+    "questions": "questions.json",
+    "prompt": "prompt.txt",
+    "example": "example.txt"
+  }
+}

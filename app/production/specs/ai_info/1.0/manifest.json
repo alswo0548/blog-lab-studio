@@ -1,0 +1,142 @@
+{
+ "category": "ai_info",
+ "version": "1.0",
+ "zip": "ARAE_AI_NEWS_09_v1.0_Claude_전달용.zip",
+ "zip_sha256": "d8147e8072d9988c6e70217aee4354f0128f20d0925e6863d1de99f0380d9fa1",
+ "inner": "",
+ "files": [
+  {
+   "source": "01_design/A_copy.js",
+   "path": "01_design/A_copy.js",
+   "kind": "text",
+   "sha256": "81851c26cf40b44c12a0691505fc58a28c535a3c1d01c78ab25a414d22a44e4c",
+   "bytes": 1634
+  },
+  {
+   "source": "01_design/article_shell.html",
+   "path": "01_design/article_shell.html",
+   "kind": "text",
+   "sha256": "a8ce466744a1f3b4e9bc3813119fa39fab627d7a8b7434f754051edc934b6c88",
+   "bytes": 3981
+  },
+  {
+   "source": "01_design/fragments.json",
+   "path": "01_design/fragments.json",
+   "kind": "text",
+   "sha256": "e791cbe97bf740ef8d522d70b28230d157b2b7302454ba062517064b4dd9b35e",
+   "bytes": 6788
+  },
+  {
+   "source": "01_design/서식복사_검수안.html",
+   "path": "01_design/서식복사_검수안.html",
+   "kind": "text",
+   "sha256": "46aa9ccf8c2a782685ede7b51d940372819c9a688882c830aa9b33eeab85b443",
+   "bytes": 14019
+  },
+  {
+   "source": "02_prompt/input_and_data_spec.md",
+   "path": "02_prompt/input_and_data_spec.md",
+   "kind": "text",
+   "sha256": "c5a12a90413dda3c1a5d018f8680c5cfea473102c0154dd54458ab722eeef4ad",
+   "bytes": 2364
+  },
+  {
+   "source": "02_prompt/production_prompt.txt",
+   "path": "02_prompt/production_prompt.txt",
+   "kind": "text",
+   "sha256": "b72455e87da93cdb26f2b52cef9e3a80a4b460ed7bf0c5fda21bdbb4af279467",
+   "bytes": 6098
+  },
+  {
+   "source": "02_prompt/전체_10개_카테고리_공통_실제원고_제작기준.txt",
+   "path": "02_prompt/전체_10개_카테고리_공통_실제원고_제작기준.txt",
+   "kind": "text",
+   "sha256": "6a4eae6e63a35a4b52150585f6a3895118738e174826cfd47fc080703ed3ec93",
+   "bytes": 1606
+  },
+  {
+   "source": "03_data/example_demo.json",
+   "path": "03_data/example_demo.json",
+   "kind": "text",
+   "sha256": "e6c18466623fb3959e64c0d4eff20b665f4997bc26a9d3fa0b46417e4b617ee3",
+   "bytes": 2098
+  },
+  {
+   "source": "03_data/input_demo.json",
+   "path": "03_data/input_demo.json",
+   "kind": "text",
+   "sha256": "2058638ebbe918e5a500f28e3dae4361b87342a9648c02d87da5ca115fcf8e64",
+   "bytes": 179
+  },
+  {
+   "source": "03_data/render.py",
+   "path": "reference/render.py.txt",
+   "kind": "reference_code",
+   "sha256": "0d81fb50148fc87a90ac6d4d2cbb0639688bb96b4ae9c03234b6c7d14f03055a",
+   "bytes": 4190
+  },
+  {
+   "source": "03_data/rendered_demo.html",
+   "path": "03_data/rendered_demo.html",
+   "kind": "text",
+   "sha256": "46aa9ccf8c2a782685ede7b51d940372819c9a688882c830aa9b33eeab85b443",
+   "bytes": 14019
+  },
+  {
+   "source": "03_data/rendered_demo.txt",
+   "path": "03_data/rendered_demo.txt",
+   "kind": "text",
+   "sha256": "ad0bf08ec646f1fdbca9540443412fbfa7c5bfd2eac58e8a35ab5a1ed68e9cab",
+   "bytes": 874
+  },
+  {
+   "source": "03_data/weekly_gate.py",
+   "path": "reference/weekly_gate.py.txt",
+   "kind": "reference_code",
+   "sha256": "1f90fbb85848e321161f5955353a7937091bfe5483274d67d36c90f61d38e3f0",
+   "bytes": 614
+  },
+  {
+   "source": "04_reference/기존_썸네일_확보_필수.md",
+   "path": "04_reference/기존_썸네일_확보_필수.md",
+   "kind": "text",
+   "sha256": "0fc31159bfe81141da1853cc404438f389bac87b378d84df4d46d49f08b11356",
+   "bytes": 562
+  },
+  {
+   "source": "05_validation/Notion_기록용.md",
+   "path": "05_validation/Notion_기록용.md",
+   "kind": "text",
+   "sha256": "815337e952e8cb51b7f808ae3b25fc4de45b3c1e78cb48104177c1b2d0818f21",
+   "bytes": 337
+  },
+  {
+   "source": "05_validation/QA_and_integration.md",
+   "path": "05_validation/QA_and_integration.md",
+   "kind": "text",
+   "sha256": "2434d936ca69c4acf0cc846e00fa222cfdc9687ce2644908d966b2a2a95e3427",
+   "bytes": 1171
+  },
+  {
+   "source": "05_validation/test_results.txt",
+   "path": "05_validation/test_results.txt",
+   "kind": "text",
+   "sha256": "c419fc9c0c23b1715db5934c3439df2bfcb2a6b6ada5e632652af2508bbe78f1",
+   "bytes": 470
+  },
+  {
+   "source": "05_validation/weekly_integration.md",
+   "path": "05_validation/weekly_integration.md",
+   "kind": "text",
+   "sha256": "da0ffe8751d090bda8d57091b5de2a85a9b3e10b45b1dd3d99da2731ed5d957b",
+   "bytes": 1469
+  },
+  {
+   "source": "README.md",
+   "path": "README.md",
+   "kind": "text",
+   "sha256": "d2d5417c1c69107d5ae4063293cc9e7638ff06b708ebf130e683b2054a4c9c45",
+   "bytes": 777
+  }
+ ]
+}

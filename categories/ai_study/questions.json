@@ -1,0 +1,87 @@
+{
+ "source_xlsx": null,
+ "guide": [
+  "AI·개발 공부일지 — 정형 질문지 없이 자유 입력(스펙 v1.0 input_and_data_spec.md)"
+ ],
+ "sheets": [
+  {
+   "name": "기록",
+   "title": "AI·개발 공부일지",
+   "repeat_group": null,
+   "repeat_index": null,
+   "blocks": [
+    {
+     "type": "note",
+     "text": "학습·개발 자료(문서·코드·캡처)는 ‘사진·영상’ 단계나 자료 폴더로 넣습니다. 자유 메모와 실제 자료의 출처는 구분해 기록됩니다."
+    },
+    {
+     "type": "question",
+     "cell": "C3",
+     "no": "1",
+     "kind": "선택",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "시리즈(또는 프로젝트) 이름은 무엇인가요?",
+     "help": "같은 시리즈·프로젝트의 썸네일·제목 체계를 이어 씁니다."
+    },
+    {
+     "type": "question",
+     "cell": "C4",
+     "no": "2",
+     "kind": "필수",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "이번 글의 자료는 무엇인가요?",
+     "help": "읽은 문서·강의·코드·커밋 등(파일명 또는 설명). 실제로 읽은 자료만."
+    },
+    {
+     "type": "question",
+     "cell": "C5",
+     "no": "3",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "자유 메모",
+     "help": "배운 점·막힌 점·해결 과정·느낀 점. 원문은 그대로 보존합니다."
+    },
+    {
+     "type": "question",
+     "cell": "C6",
+     "no": "4",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "다룰 주제를 직접 정할까요?",
+     "help": "비우면 자료에서 아직 쓰지 않은 핵심 주제를 골라 제안합니다(기존 게시물과 겹치지 않게)."
+    },
+    {
+     "type": "question",
+     "cell": "C7",
+     "no": "5",
+     "kind": "선택",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "메인 검색 키워드가 있나요?",
+     "help": "게시물당 1개. 비우면 추천합니다."
+    },
+    {
+     "type": "question",
+     "cell": "C8",
+     "no": "6",
+     "kind": "선택",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "오늘의 아래 PICK에 넣을 음악은 무엇인가요?",
+     "help": "가수 – 곡명과 이유, 추천받기 또는 직접 정하기"
+    }
+   ]
+  }
+ ],
+ "spec_id": "ai_study@1.0",
+ "compat": {
+  "base": null,
+  "missing": [],
+  "changed": [],
+  "added": []
+ }
+}

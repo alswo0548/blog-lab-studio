@@ -1,0 +1,51 @@
+{
+  "name": "프로젝트 개발기록",
+  "order": 10,
+  "icon": "🛠️",
+  "color": "#1d4fa0",
+  "description": "프로젝트 개발 과정 연재 · 고정 썸네일 + 회차 부제",
+  "references": {
+    "dir": "spec_assets/dev_log/1.0/04_reference/O5",
+    "thumbnail_example": "00.png"
+  },
+  "title_format": "프로젝트명 개발기록｜메인 키워드, 핵심 질문",
+  "multi_part": false,
+  "engine": "spec_only",
+  "review": {
+    "greeting_lines": 2,
+    "pick_heading": "🎧 오늘의 아래 PICK",
+    "bottom_tags_last": true,
+    "require_bold": false,
+    "max_line_chars": null,
+    "media_markers": [
+      "사진",
+      "GIF",
+      "영상"
+    ]
+  },
+  "thumbnail": {
+    "template": "dev_log",
+    "slots": [],
+    "fields": [
+      {
+        "key": "project",
+        "label": "고정 제목(프로젝트명)",
+        "hint": "기존 연재 그대로",
+        "max": 8
+      },
+      {
+        "key": "subtitle",
+        "label": "회차 부제",
+        "hint": "좌하단 반투명 상자",
+        "max": 16
+      }
+    ]
+  },
+  "id": "dev_log",
+  "status": "active",
+  "files": {
+    "questions": "questions.json",
+    "prompt": "prompt.txt",
+    "example": "example.txt"
+  }
+}

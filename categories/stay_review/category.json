@@ -1,0 +1,66 @@
+{
+  "name": "숙소 리뷰",
+  "order": 5,
+  "icon": "🏠",
+  "color": "#8c6f52",
+  "description": "숙소 후기 · 외관/객실 사선 썸네일",
+  "references": {
+    "dir": "spec_assets/stay_review/1.0/04_reference",
+    "thumbnail_example": "ARAE_STAY_05_승인_썸네일.webp"
+  },
+  "title_format": "[지역 숙소] 숙소명 – 실제 경험",
+  "multi_part": false,
+  "engine": "spec_only",
+  "review": {
+    "greeting_lines": 2,
+    "pick_heading": "🎧 오늘의 아래 PICK",
+    "bottom_tags_last": true,
+    "require_bold": false,
+    "max_line_chars": null,
+    "media_markers": [
+      "사진",
+      "GIF",
+      "영상"
+    ]
+  },
+  "thumbnail": {
+    "template": "stay_review",
+    "slots": [
+      {
+        "key": "top",
+        "label": "상단 (숙소 외관)"
+      },
+      {
+        "key": "bottom",
+        "label": "하단 (객실)"
+      }
+    ],
+    "fields": [
+      {
+        "key": "one_line",
+        "label": "크림 띠 한줄 문구",
+        "hint": "실제 경험에서",
+        "max": 18
+      },
+      {
+        "key": "name",
+        "label": "숙소명",
+        "hint": "",
+        "max": 16
+      },
+      {
+        "key": "address",
+        "label": "주소(짧게)",
+        "hint": "",
+        "max": 24
+      }
+    ]
+  },
+  "id": "stay_review",
+  "status": "active",
+  "files": {
+    "questions": "questions.json",
+    "prompt": "prompt.txt",
+    "example": "example.txt"
+  }
+}

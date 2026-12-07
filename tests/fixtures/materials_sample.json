@@ -1,0 +1,14 @@
+{
+  "format": "bloglab.materials",
+  "version": 1,
+  "items": [
+    {"key": "sample-001", "title": "[테스트] 비 오는 날 여행 준비물 실수", "type": "instatoon", "direction": "4컷 · 준비물 챙기다 생긴 일", "memo": "테스트 자료(실제 게시물 아님)"},
+    {"key": "sample-002", "title": "[테스트] 줄 서는 맛집에서 생긴 일", "type": "thread", "direction": "짧은 글 3개 연결"},
+    {"key": "sample-003", "title": "[테스트] 등산 첫날 근육통", "type": "shorts"},
+    {"key": "sample-001", "title": "[테스트] 키가 겹치는 항목", "type": "instatoon"},
+    {"key": "sample-004", "title": "[테스트] 비 오는 날 여행 준비물 실수", "type": "thread"},
+    {"key": "sample-005", "title": "", "type": "instatoon"},
+    {"key": "sample-006", "title": "[테스트] 알 수 없는 종류", "type": "podcast"},
+    {"key": "sample-007", "title": "[테스트] 잘못된 주소", "type": "thread", "post_url": "blog.naver.com/x"}
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "is_demo": true,
+  "title": "[맛집] 테스트 피자집 – 기다린 보람이 있었던 치즈피자",
+  "title_candidates": [
+    {
+      "title": "[맛집] 테스트 피자집 – 기다린 보람이 있었던 치즈피자",
+      "reason": "가상 원고 핵심 경험과 검색 의도 결합",
+      "keywords": [
+        "테스트 피자집"
+      ]
+    },
+    {
+      "title": "[맛집] 테스트 피자집 – 치즈피자와 기다린 시간",
+      "reason": "실제 동선·메뉴 중심",
+      "keywords": [
+        "테스트 피자집"
+      ]
+    },
+    {
+      "title": "[맛집] 테스트 피자집 치즈피자·파스타 후기",
+      "reason": "주요 경험을 구체화",
+      "keywords": [
+        "테스트 피자집"
+      ]
+    },
+    {
+      "title": "[맛집] 테스트 피자집 – 두 사람이 먹은 메뉴",
+      "reason": "핵심 장면 강조",
+      "keywords": [
+        "테스트 피자집"
+      ]
+    },
+    {
+      "title": "[맛집] 테스트 피자집 – 첫 방문 메뉴와 대기",
+      "reason": "실용 정보 중심",
+      "keywords": [
+        "테스트 피자집"
+      ]
+    }
+  ],
+  "greeting": [
+    "맛있는 하루를 기록하는",
+    "안녕하세요, 아래입니다."
+  ],
+  "intro": [
+    "오늘은 친구와 함께 다녀온",
+    "테스트 피자집 이야기예요.",
+    "치즈가 듬뿍 들어간 피자가",
+    "궁금해서 찾아간 곳인데요."
+  ],
+  "hero_filename": "01_대표_치즈피자.jpg",
+  "facts": [
+    {
+      "label": "상호",
+      "value": "테스트 피자집",
+      "basis": "demo",
+      "source": null,
+      "checked_at": null
+    },
+    {
+      "label": "위치",
+      "value": "부산 광안리 인근 (가상)",
+      "basis": "demo",
+      "source": null,
+      "checked_at": null
+    },
+    {
+      "label": "영업시간",
+      "value": "11:00 ~ 21:00",
+      "basis": "demo",
+      "source": null,
+      "checked_at": null
+    },
+    {
+      "label": "주차",
+      "value": "인근 공영주차장",
+      "basis": "demo",
+      "source": null,
+      "checked_at": null
+    },
+    {
+      "label": "웨이팅",
+      "value": "방문 당시 약 30분",
+      "basis": "demo",
+      "source": null,
+      "checked_at": null
+    },
+    {
+      "label": "방문",
+      "value": "2026.11.21 저녁 (가상)",
+      "basis": "demo",
+      "source": null,
+      "checked_at": null
+    }
+  ],
+  "map_name": "테스트 피자집 (가상 · 실제 지도 없음)",
+  "map_url": null,
+  "menu": [
+    {
+      "name": "시그니처 치즈피자",
+      "price": "29,000원",
+      "basis": "demo",
+      "source": null,
+      "checked_at": null,
+      "ordered": null
+    },
+    {
+      "name": "페퍼로니 피자",
+      "price": "27,000원",
+      "basis": "demo",
+      "source": null,
+      "checked_at": null,
+      "ordered": null
+    },
+    {
+      "name": "치즈 오븐 파스타",
+      "price": "9,000원",
+      "basis": "demo",
+      "source": null,
+      "checked_at": null,
+      "ordered": null
+    },
+    {
+      "name": "탄산음료",
+      "price": "2,000원",
+      "basis": "demo",
+      "source": null,
+      "checked_at": null,
+      "ordered": null
+    }
+  ],
+  "menu_note": "※ 방문 당시 가격 예시 · 모두 가상 데이터입니다.",
+  "recommendation": {
+    "name": "시그니처 치즈피자",
+    "lines": [
+      "처음 방문하시는 분이라면",
+      "가장 먼저 추천하고 싶은 메뉴예요."
+    ]
+  },
+  "stories": [
+    {
+      "heading": "친구와 함께 찾아간 피자집",
+      "media": [
+        {
+          "role": "외관",
+          "filename": "02_가게외관.jpg"
+        }
+      ],
+      "lines": [
+        "테스트 피자집에 도착했어요.",
+        "평소에도 피자를 좋아하는데",
+        "이날은 치즈피자가 궁금했어요.",
+        "가게 앞에서 잠깐 기다리다가",
+        "드디어 안으로 들어갔습니다."
+      ],
+      "highlight": "이날은 치즈피자가 궁금했어요."
+    },
+    {
+      "heading": "생각보다 편안했던 매장",
+      "media": [
+        {
+          "role": "내부",
+          "filename": "03_매장내부.jpg"
+        }
+      ],
+      "lines": [
+        "가게 안은 따뜻한 분위기였어요.",
+        "친구와 편하게 이야기하기 좋았고",
+        "조명도 은은해서 마음에 들었어요.",
+        "메뉴판을 한참 들여다보다가",
+        "치즈피자를 주문했습니다."
+      ],
+      "highlight": "친구와 편하게 이야기하기 좋았고"
+    },
+    {
+      "heading": "기다린 보람이 있었던 첫 한입",
+      "media": [
+        {
+          "role": "음식",
+          "filename": "04_치즈피자.jpg"
+        }
+      ],
+      "lines": [
+        "드디어 기다리던 피자가 나왔어요.",
+        "치즈가 정말 아낌없이 들어가서",
+        "한입마다 고소한 맛이 가득했어요.",
+        "친구도 한 조각 더 가져가더라고요.",
+        "기다린 보람이 있었어요 ㅋㅋ"
+      ],
+      "highlight": "한입마다 고소한 맛이 가득했어요."
+    },
+    {
+      "heading": "쭉 늘어나는 치즈",
+      "media": [
+        {
+          "role": "GIF",
+          "filename": "05_치즈늘어남.gif"
+        }
+      ],
+      "lines": [
+        "치즈가 늘어나는 모습이 궁금해서",
+        "영상으로도 한번 남겨봤어요.",
+        "따뜻할 때 먹으니 더 맛있더라고요.",
+        "사진 찍는 동안 식을까 봐",
+        "얼른 한입 더 먹었습니다 ㅋㅋ"
+      ],
+      "highlight": "따뜻할 때 먹으니 더 맛있더라고요."
+    },
+    {
+      "heading": "함께 주문한 오븐 파스타",
+      "media": [
+        {
+          "role": "음식",
+          "filename": "06_오븐파스타.jpg"
+        }
+      ],
+      "lines": [
+        "피자만 먹기에는 조금 아쉬워서",
+        "오븐 파스타도 함께 주문했어요.",
+        "개인적으로는 간이 조금 셌어요.",
+        "그래도 피자와 번갈아 먹으니",
+        "둘이 먹기에 양은 충분했습니다."
+      ],
+      "highlight": "개인적으로는 간이 조금 셌어요."
+    },
+    {
+      "heading": "다음에도 생각날 한 조각",
+      "media": [
+        {
+          "role": "마무리 사진",
+          "filename": "07_식사마무리.jpg"
+        }
+      ],
+      "lines": [
+        "오랜만에 친구와 실컷 먹고",
+        "이야기도 많이 나눴던 저녁이에요.",
+        "다음에도 치즈피자는 주문할 듯해요.",
+        "다만 주말에는 대기 시간을",
+        "조금 넉넉히 잡으면 좋겠습니다."
+      ],
+      "highlight": "다음에도 치즈피자는 주문할 듯해요."
+    }
+  ],
+  "faq": [
+    {
+      "question": "예약 없이 방문해도 되나요?",
+      "answer": "예시 방문에서는 예약하지 않았어요. 실제 예약 가능 여부는 확인이 필요합니다.",
+      "basis": "demo",
+      "source": null,
+      "checked_at": null
+    },
+    {
+      "question": "둘이 방문하면 양이 어느 정도인가요?",
+      "answer": "예시로 피자 한 판과 파스타를 주문했을 때 둘이 먹기에 충분했어요.",
+      "basis": "demo",
+      "source": null,
+      "checked_at": null
+    },
+    {
+      "question": "주말 웨이팅은 항상 30분인가요?",
+      "answer": "아니요. 예시의 방문 당시 대기 시간이며 다른 시간대에는 달라질 수 있어요.",
+      "basis": "demo",
+      "source": null,
+      "checked_at": null
+    }
+  ],
+  "verdict": [
+    "기다린 시간마저",
+    "아깝지 않았던 피자 한 조각."
+  ],
+  "thumbnail_filename": "08_기존맛집썸네일.png",
+  "music": {
+    "track": "추천곡 입력 위치",
+    "reason": "실제 제작 시 곡명과 가수 확인 후 기재합니다."
+  },
+  "tags": [
+    "#맛집",
+    "#피자",
+    "#치즈피자",
+    "#광안리맛집"
+  ],
+  "editor_notes": [
+    "가상 데이터 — 실제 발행 금지"
+  ],
+  "main_keyword": "테스트 피자집",
+  "main_keyword_source": "demo",
+  "title_extra": ""
+}

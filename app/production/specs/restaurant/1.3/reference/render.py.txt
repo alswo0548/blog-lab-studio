@@ -1,0 +1,72 @@
+"""Reference renderer (stdlib only). Run: python 03_data/render.py 03_data/example_demo.json output.html"""
+import json, html, re, sys
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+F=json.loads((ROOT/'01_design/fragments.json').read_text(encoding='utf-8'))
+def esc(x): return html.escape(str(x),quote=True)
+def fill(key,**values): return re.sub(r'\{\{(\w+)\}\}',lambda m:values[m[1]],F[key])
+def line(t): return fill('line',text=esc(t))
+def lines(xs): return '<br/>'.join(line(t) for t in xs)
+def heading(label,title,rule=True): return fill('label',text=esc(label))+fill('heading',text=esc(title))+(F['rule'] if rule else '')
+def insert(role,name): return fill('insert',text=esc(f'[삽입 · {role}: {name}]'))
+def keyword_count(text, keyword):
+ return re.sub(r"\s+", "", text).casefold().count(re.sub(r"\s+", "", keyword).casefold())
+def validate_seo(d):
+ k=d.get("main_keyword","").strip()
+ assert k and re.sub(r"\s+", "", k), "main keyword required"
+ assert d.get("main_keyword_source") in (("demo",) if d["is_demo"] else ("user","ai_delegated")), "keyword source"
+ assert keyword_count(d["title"],k)>=1, "title missing main keyword"
+ assert keyword_count(" ".join(d["intro"]),k)==1, "intro keyword: exactly one"
+ stories=d["stories"] if "stories" in d else [s for day in d["days"] for s in day["stories"]]
+ n=sum(keyword_count(" ".join(s["lines"]),k) for s in stories)
+ assert 1<=n<=2, f"story keyword: expected 1-2, got {n}"
+ candidates=d["title_candidates"]
+ assert len(candidates)==5, "five title candidates required"
+ assert all(c.get("reason") and keyword_count(c["title"],k)>=1 for c in candidates), "candidate keyword/reason"
+ assert d["title"] in [c["title"] for c in candidates], "selected title must be candidate"
+
+def validate(d):
+ validate_seo(d)
+ assert len(d['greeting'])==2 and '아래입니다' in d['greeting'][1], '2-line greeting'
+ assert d['hero_filename'] and d['thumbnail_filename'] and d['stories'], 'Required assets/story'
+ for i,b in enumerate(d['stories'],1):
+  assert b['heading'] and b['media'] and 1<=len(b['lines'])<=6, f'Story {i}: media/lines'
+  h=b['highlight']; assert h.strip() and sum(t.count(h) for t in b['lines'])==1, f'Story {i}: exactly one matching highlight'
+  assert len(h)<len(''.join(b['lines'])),f'Story {i}: entire block highlighted'
+  assert all(m['filename'] for m in b['media']),f'Story {i}: missing filename'
+ if not d['is_demo']:
+  assert 3<=len(d['title_candidates'])<=7, 'title candidates'
+  for v in d['facts']+d['menu']+d['faq']:
+   assert v['basis'] in ('visit','verified','editorial'), 'basis'
+   if v['basis']=='verified': assert v['source'] and v['checked_at'], 'source/date required'
+  assert d['music']['track'] and d['music']['reason'], 'music'
+ assert d['tags'] and all(t.startswith('#') and ' ' not in t for t in d['tags']), 'tags'
+def render(d):
+ validate(d); p=[]
+ if d['is_demo']: p.append(fill('note',text='※ 가상 원고 · 서식 테스트 전용 · 실제 게시 금지'))
+ p.extend([fill('greeting',lines=lines(d['greeting'])),fill('intro',lines=lines(d['intro'])),insert('실제 대표사진 · 가로',d['hero_filename']),heading("A R A E ' S   G U I D E",'아래의 한눈에 보기')])
+ for v in d['facts']: p.append(fill('fact',label=esc(v['label']),value=esc(v['value'])))
+ if d.get('map_name'): p.append(insert('네이버 지도',d['map_name']))
+ if d['menu']:
+  p.append(heading('S I G N A T U R E   M E N U','대표 메뉴 및 가격'))
+  p.append(fill('menu_table',rows=''.join(fill('menu_row',name=esc(v['name']),price=esc(v['price'] or '미확인')) for v in d['menu'])))
+ if d.get('menu_note'): p.append(fill('note',text=esc(d['menu_note'])))
+ if d.get('recommendation'):
+  p.extend([heading("A R A E ' S   P I C K",'아래의 추천 메뉴'),fill('pick_name',text=esc(d['recommendation']['name'])),fill('pick_reason',lines=lines(d['recommendation']['lines'])),F['rule']])
+ for i,b in enumerate(d['stories'],1):
+  p.append(heading(f'S T O R Y   {i:02d}',b['heading']))
+  p.extend(insert(m['role'],m['filename']) for m in b['media'])
+  h=b['highlight']; ll=[]
+  for t in b['lines']:
+   if h in t:
+    before,after=t.split(h,1); ll.append((line(before) if before else '')+fill('highlight',text=esc(h))+(line(after) if after else ''))
+   else: ll.append(line(t))
+  p.append(fill('story',lines='<br/>'.join(ll)))
+ if d['faq']:
+  p.append(heading('Q U E S T I O N   &   A N S W E R','방문 전 궁금한 이야기'))
+  p.append(fill('faq',items='<br/><br/>'.join(fill('question',text=esc('Q. '+v['question']))+'<br/>'+line('A. '+v['answer']) for v in d['faq'])))
+ p.extend([heading("A R A E ' S   R E V I E W",'🍽️ 아래의 한줄평',False),F['quote'],fill('verdict',lines='<b>'+lines(d['verdict'])+'</b>'),F['signature'],insert('기존 브랜드 썸네일 · 1:1 · 네이버 대표사진 지정',d['thumbnail_filename']),heading("A R A E ' S   M U S I C",'🎧 오늘의 아래 PICK',False),fill('music',lines='<b>'+line(d['music']['track'])+'</b><br/>'+line(d['music']['reason'])),fill('tags',text=esc(' '.join(d['tags'])))])
+ shell=(ROOT/'01_design/article_shell.html').read_text(encoding='utf-8')
+ return re.sub(r'\{\{(TITLE|BODY)\}\}',lambda m:esc(d['title']) if m[1]=='TITLE' else '\n'.join(p),shell)
+if __name__=='__main__':
+ d=json.loads(Path(sys.argv[1]).read_text(encoding='utf-8')); Path(sys.argv[2]).write_text(render(d),encoding='utf-8')

@@ -1,0 +1,35 @@
+실행 검사 33개 통과
+PASS 원본 보존 03_data/example_demo.json
+PASS 원본 보존 02_prompt/question_schema_26.json
+PASS 원본 보존 02_prompt/BLOG_LAB_제품리뷰_질의응답_v0.1.xlsx
+PASS 원본 보존 02_prompt/제품리뷰_제작프롬프트_v0.1.txt
+PASS 원본 보존 01_design/ARAE_PRODUCT_06_v0.1_서식복사_테스트.html
+PASS 원본 보존 01_design/fragments.json
+PASS 원본 보존 01_design/article_shell.html
+PASS 원본 보존 04_reference/KakaoTalk_20261007_000254856_04(1).webp
+PASS 원본 보존 04_reference/ARAE_PRODUCT_06_빈_레이아웃.svg
+PASS 원본 보존 04_reference/ARAE_PRODUCT_06_승인_썸네일.webp
+PASS 승인 이미지 일치
+PASS 8행 표
+PASS 강조 3개
+PASS Q&A 단일
+PASS 복사 JS 동일
+PASS JS 문법
+PASS 26문항
+PASS 필수9
+PASS 공통6 제품20
+PASS XLSX 무결성
+PASS SVG XML
+PASS 복수 제품 렌더
+PASS 분량 고정 상한 없음
+PASS 빈 Q&A 생략
+PASS 제목 후보 부족 거부
+PASS 도입 키워드 누락 거부
+PASS 본문 키워드 누락 거부
+PASS 파일 오류 거부
+PASS 강조 오류 거부
+PASS 7줄 오류 거부
+PASS 별점 오류 거부
+PASS 중복 제품 ID 거부
+PASS 미확인 이해관계 실사용 거부
+미검증: 실제 네이버 클립보드/모바일/재열기, 실제 제품별 폰트 합성, 실제 원고 품질, 앱 통합, 검색 성과.

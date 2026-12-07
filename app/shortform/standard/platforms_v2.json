@@ -1,0 +1,115 @@
+{
+  "version": "platforms-v2.0.0",
+  "updated": "2026-12-05",
+  "note": "v0.9.0 SHORT-03·04. platforms_v1.json(v0.8.x 결과)은 그대로 두고 새 버전부터 이 파일을 쓴다. 해시태그 한도는 확인된 값만: 네이버 클립 5개(사용자가 직접 확인), 인스타그램 5개(2025-12부터 게시물·릴스 플랫폼 강제 한도), 유튜브 60개(공식 도움말 — 60개를 넘으면 모든 해시태그 무시). 고정 해시태그도 한도에 포함한다. 네이버 클립은 고정 태그 없이 관련성 높은 5개만(2026-12-05 사용자 결정 — #아래·#아래BLOG를 필수 고정 태그로 쓰지 않음). 플랫폼 정책이 바뀌면 이 파일만 고친다.",
+  "blog_url": "https://blog.naver.com/imin_96",
+  "emoji_allowed": [
+    "📍"
+  ],
+  "place_pin": "📍",
+  "info_labels": [
+    "장소명",
+    "주소",
+    "영업시간",
+    "전화번호",
+    "주차",
+    "가격",
+    "입장료",
+    "예약·방문 참고"
+  ],
+  "volatile_labels": [
+    "영업시간",
+    "가격",
+    "입장료",
+    "전화번호"
+  ],
+  "markdown_forbidden": [
+    "**",
+    "__",
+    "##",
+    "```",
+    "](",
+    "* ",
+    "- [",
+    "> "
+  ],
+  "platforms": {
+    "naver_clip": {
+      "label": "네이버 클립",
+      "file": "네이버클립_업로드정보.txt",
+      "brand": "아래",
+      "linked_brand": "아래 BLOG",
+      "fixed_hashtags": [],
+      "content": "실제 경험 기반 맛집·여행·카페·숙소 숏폼",
+      "purpose": "블로그 연계 및 신규 방문자 유입",
+      "forbidden_words": [
+        "아래툰",
+        "ARAETOON",
+        "ARAE TOON",
+        "아래로그",
+        "ARAELOG",
+        "ARAE LOG"
+      ],
+      "cta": "자세한 방문 후기는 아래 BLOG에서 만나보세요.",
+      "link_mode": "content_link",
+      "link_guide": "네이버 클립 업로드 화면의 ‘콘텐츠 링크’에서 아래 블로그 게시글을 연결하세요(소개글에는 주소를 넣지 않습니다).",
+      "body_max": 1000,
+      "hashtag_max": 5,
+      "tone": "담백한 존댓말, 실제 방문 경험 위주, 블로그로 이어지도록",
+      "hashtag_rule": "고정 태그 없음 — 지역명·장소명·대표 메뉴·콘텐츠 주제 중 검색·콘텐츠 관련성이 가장 높은 5개(관련성 높은 순, 최대 5개, 초과 생성 금지)"
+    },
+    "youtube": {
+      "label": "유튜브 쇼츠",
+      "file": "유튜브쇼츠_업로드정보.txt",
+      "brand": "아래로그 ARAE LOG",
+      "handle": "@araelog",
+      "alt_handle": "@arae_log",
+      "fixed_hashtags": [
+        "#아래로그",
+        "#ARAELOG"
+      ],
+      "content": "먹방·맛집·여행 기록(인스타툰 연재 채널이 아닌 실제 경험 중심 숏폼 채널)",
+      "forbidden_words": [
+        "아래툰",
+        "ARAETOON",
+        "ARAE TOON"
+      ],
+      "cta": "자세한 방문 후기는 채널 프로필의 아래 BLOG에서 만나보세요!",
+      "link_mode": "profile",
+      "link_guide": "쇼츠 설명란·댓글의 외부 링크는 누를 수 없으므로 채널 프로필 링크(아래 BLOG)로 안내합니다. 플랫폼에서 링크가 눌리지 않을 수 있어 프로필 안내 문구를 함께 둡니다.",
+      "title_max": 100,
+      "body_max": 5000,
+      "hashtag_max": 60,
+      "studio_tags_max_chars": 500,
+      "tone": "기록하듯 담백한 존댓말, 과장·낚시성 제목 없이",
+      "hashtag_rule": "관련 있는 태그만 충분히(지역명·장소명·대표 메뉴·여행지·콘텐츠 주제) — 개수를 채우려고 무관한 인기 태그를 넣지 않음, 가장 중요한 3개를 앞에(설명란 앞 3개가 제목 위에 표시), 같은 태그 반복 금지",
+      "detail_link": true,
+      "detail_line": "{place} 상세 후기"
+    },
+    "instagram": {
+      "label": "인스타그램 릴스",
+      "file": "인스타그램릴스_업로드정보.txt",
+      "brand": "아래툰 ARAE TOON",
+      "fixed_hashtags": [
+        "#아래툰",
+        "#ARAETOON"
+      ],
+      "content": "실제 경험 기반 릴스 및 인스타툰",
+      "forbidden_words": [],
+      "cta": "자세한 방문 후기는 프로필의 아래 BLOG에서 만나보세요!",
+      "link_mode": "profile",
+      "link_guide": "캡션의 링크는 누를 수 없으므로 프로필 링크(아래 BLOG)로 안내합니다. 플랫폼에서 링크가 눌리지 않을 수 있어 프로필 안내 문구를 함께 둡니다.",
+      "body_max": 2200,
+      "hashtag_max": 5,
+      "tone": "아래툰 캐릭터 브랜드에 어울리는 친근한 문체(지나치게 유아틱하지 않게)",
+      "hashtag_rule": "플랫폼 한도 5개(고정 태그 포함) — 장소명·지역·대표 메뉴 중 관련성 높은 순",
+      "detail_link": true,
+      "detail_line": "{place} 상세 후기"
+    }
+  },
+  "limits_source": {
+    "naver_clip": "사용자 직접 확인(2026-12 작업지시 SHORT-03) — 해시태그 5개 제한",
+    "instagram": "Instagram 게시물·릴스 해시태그 5개 제한(2025-12 적용, 공개 보도 다수 — 2026-12-05 확인)",
+    "youtube": "YouTube 고객센터 ‘해시태그 사용’(support.google.com/youtube/answer/6390658) — 60개 초과 시 모든 해시태그 무시, 설명란 앞 3개가 제목 위 표시"
+  }
+}

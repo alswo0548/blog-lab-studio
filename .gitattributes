@@ -1,0 +1,2 @@
+# v0.9.0: 제작 기준 스펙 팩은 전달 ZIP 원본 바이트 그대로 보존(manifest.json SHA-256 검증) — 줄바꿈 자동 변환 금지
+app/production/specs/** -text

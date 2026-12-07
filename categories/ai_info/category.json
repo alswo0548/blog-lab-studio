@@ -1,0 +1,52 @@
+{
+  "name": "AI 관련정보",
+  "order": 9,
+  "icon": "📰",
+  "color": "#1f2f5a",
+  "description": "주간 AI 뉴스 · 토요일 09:00(한국 시간)부터 이번 주차 제작",
+  "references": {
+    "dir": "spec_assets/ai_info/1.0/04_reference/주간_썸네일",
+    "thumbnail_example": "2026-11-28_썸네일.png"
+  },
+  "title_format": "YYYY년 MM월 N주차 AI 뉴스｜핵심 소식",
+  "multi_part": false,
+  "engine": "spec_only",
+  "review": {
+    "greeting_lines": 2,
+    "pick_heading": "🎧 오늘의 아래 PICK",
+    "bottom_tags_last": true,
+    "require_bold": false,
+    "max_line_chars": null,
+    "media_markers": [
+      "사진",
+      "GIF",
+      "영상"
+    ]
+  },
+  "thumbnail": {
+    "template": "ai_info",
+    "slots": [],
+    "fields": [
+      {
+        "key": "week",
+        "label": "주차",
+        "hint": "YYYY년 MM월 N주차(앱이 정함)",
+        "max": 14
+      },
+      {
+        "key": "fixed",
+        "label": "고정 문구",
+        "hint": "AI 관련 정보",
+        "max": 8
+      }
+    ]
+  },
+  "id": "ai_info",
+  "status": "active",
+  "weekly": true,
+  "files": {
+    "questions": "questions.json",
+    "prompt": "prompt.txt",
+    "example": "example.txt"
+  }
+}

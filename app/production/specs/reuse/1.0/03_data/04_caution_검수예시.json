@@ -1,0 +1,220 @@
+{
+  "is_demo": true,
+  "type": "04_caution",
+  "title": "태국 여행 주의사항 5가지 · 출발 전 확인할 것",
+  "main_keyword": "태국 여행",
+  "main_keyword_source": "demo",
+  "source_posts": [],
+  "target_count": 5,
+  "count_change_approved": false,
+  "candidate_review_approved": false,
+  "period": null,
+  "greeting": [
+    "안녕하세요!",
+    "아래입니다."
+  ],
+  "intro": [
+    "태국 여행 관련 기록을 바탕으로",
+    "이번에는 목적에 맞는 내용을",
+    "한눈에 비교할 수 있게 정리해요."
+  ],
+  "hero_filename": "[대표사진 선택 예정]",
+  "thumbnail_filename": "[재사용 썸네일 선택 예정]",
+  "title_candidates": [
+    {
+      "title": "태국 여행 주의사항 5가지 · 출발 전 확인할 것",
+      "reason": "추천 목록의 핵심을 쉽게 전달"
+    },
+    {
+      "title": "태국 여행 해외여행 주의사항 · 놓치기 아쉬운 포인트",
+      "reason": "실제 추천 이유 중심"
+    },
+    {
+      "title": "태국 여행 해외여행 주의사항 · 방문 전에 보는 정리",
+      "reason": "방문 전 검색 의도"
+    },
+    {
+      "title": "태국 여행 해외여행 주의사항 · 기록으로 정리한 추천",
+      "reason": "원본 방문 기록 연결"
+    },
+    {
+      "title": "태국 여행 해외여행 주의사항 · 알아두면 좋은 정보",
+      "reason": "실용 정보 중심"
+    }
+  ],
+  "items": [
+    {
+      "id": "item_1",
+      "name": "교통 이용 전 확인",
+      "summary": "탑승 전 조건 확인",
+      "basis": "demo",
+      "source_ids": [],
+      "evidence": [],
+      "media": [
+        {
+          "role": "실제 사진",
+          "filename": "[항목 1 사진 선택 예정]",
+          "source_id": null,
+          "kind": "real"
+        }
+      ],
+      "lines": [
+        "태국 여행 전 확인할 내용을 정리해요.",
+        "탑승 전 조건 확인이 필요한 이유와",
+        "예방 방법을 확인해요.",
+        "직접 겪은 일과 일반 안내는",
+        "서로 구분해 작성하는 자리예요."
+      ],
+      "highlight": "탑승 전 조건 확인",
+      "source_links": [],
+      "facts": {
+        "근거 구분": "확인 예정"
+      }
+    },
+    {
+      "id": "item_2",
+      "name": "결제 금액 확인",
+      "summary": "금액과 통화 확인",
+      "basis": "demo",
+      "source_ids": [],
+      "evidence": [],
+      "media": [
+        {
+          "kind": "ai_explanation",
+          "role": "AI 설명 이미지",
+          "filename": "AI_설명이미지_02.png",
+          "source_id": null,
+          "caption": "※ 이 이미지는 AI로 제작되었습니다.",
+          "generation_prompt": "결제 금액 확인을 설명하는 정보형 일러스트. 실제 방문 사진이나 사건 증거처럼 표현하지 않음. (검수용 생성 계획, 실제 이미지 미제작)"
+        }
+      ],
+      "lines": [
+        "결제 관련 내용을 살펴봐요.",
+        "금액과 통화 확인이 필요한 이유와",
+        "예방 방법을 확인해요.",
+        "직접 겪은 일과 일반 안내는",
+        "서로 구분해 작성하는 자리예요."
+      ],
+      "highlight": "금액과 통화 확인",
+      "source_links": [],
+      "facts": {
+        "근거 구분": "확인 예정"
+      }
+    },
+    {
+      "id": "item_3",
+      "name": "예약 조건 확인",
+      "summary": "변경·취소 조건 확인",
+      "basis": "demo",
+      "source_ids": [],
+      "evidence": [],
+      "media": [
+        {
+          "role": "실제 사진",
+          "filename": "[항목 3 사진 선택 예정]",
+          "source_id": null,
+          "kind": "real"
+        }
+      ],
+      "lines": [
+        "예약 관련 내용을 살펴봐요.",
+        "변경·취소 조건 확인이 필요한 이유와",
+        "예방 방법을 확인해요.",
+        "직접 겪은 일과 일반 안내는",
+        "서로 구분해 작성하는 자리예요."
+      ],
+      "highlight": "변경·취소 조건 확인",
+      "source_links": [],
+      "facts": {
+        "근거 구분": "확인 예정"
+      }
+    },
+    {
+      "id": "item_4",
+      "name": "현지 규정 확인",
+      "summary": "공식 안내 확인",
+      "basis": "demo",
+      "source_ids": [],
+      "evidence": [],
+      "media": [
+        {
+          "kind": "ai_explanation",
+          "role": "AI 설명 이미지",
+          "filename": "AI_설명이미지_04.png",
+          "source_id": null,
+          "caption": "※ 이 이미지는 AI로 제작되었습니다.",
+          "generation_prompt": "현지 규정 확인을 설명하는 정보형 일러스트. 실제 방문 사진이나 사건 증거처럼 표현하지 않음. (검수용 생성 계획, 실제 이미지 미제작)"
+        }
+      ],
+      "lines": [
+        "현지 규정 관련 내용을 살펴봐요.",
+        "공식 안내 확인이 필요한 이유와",
+        "예방 방법을 확인해요.",
+        "직접 겪은 일과 일반 안내는",
+        "서로 구분해 작성하는 자리예요."
+      ],
+      "highlight": "공식 안내 확인",
+      "source_links": [],
+      "facts": {
+        "근거 구분": "확인 예정"
+      }
+    },
+    {
+      "id": "item_5",
+      "name": "긴급 연락처 확인",
+      "summary": "연락처 미리 확인",
+      "basis": "demo",
+      "source_ids": [],
+      "evidence": [],
+      "media": [
+        {
+          "role": "실제 사진",
+          "filename": "[항목 5 사진 선택 예정]",
+          "source_id": null,
+          "kind": "real"
+        }
+      ],
+      "lines": [
+        "긴급 상황 관련 내용을 살펴봐요.",
+        "연락처 미리 확인이 필요한 이유와",
+        "예방 방법을 확인해요.",
+        "직접 겪은 일과 일반 안내는",
+        "서로 구분해 작성하는 자리예요."
+      ],
+      "highlight": "연락처 미리 확인",
+      "source_links": [],
+      "facts": {
+        "근거 구분": "확인 예정"
+      }
+    }
+  ],
+  "closing": {
+    "lines": [
+      "추천 기준에 맞는 경험을 모아",
+      "한 번 더 정리해 보는 글이에요.",
+      "원본 후기에서 자세한 내용을",
+      "확인할 수 있도록 연결해요.",
+      "다음 일정에 도움이 되길 바라요."
+    ],
+    "highlight": "추천 기준에 맞는 경험",
+    "media": []
+  },
+  "verdict": [
+    "실제 경험을 모아 전하는 추천."
+  ],
+  "music": {
+    "track": "[실제 추천곡 선택 예정]",
+    "reason": "원고와 어울리는 곡을 고른 뒤 입력"
+  },
+  "tags": [
+    "#태국여행",
+    "#아래BLOG",
+    "#추천정보"
+  ],
+  "hero_media": {
+    "kind": "real",
+    "role": "실제 사진",
+    "filename": "[대표사진 선택 예정]",
+    "source_id": null
+  }
+}

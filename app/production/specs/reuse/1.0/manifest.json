@@ -1,0 +1,310 @@
+{
+ "category": "reuse",
+ "version": "1.0",
+ "zip": "ARAE_CONTENT_REUSE_v1.0_Claude_전달용.zip",
+ "zip_sha256": "55f4b43951c5abccf3ccbc6dee71979f62bd0ba408ca16001cc5bb6178f77cca",
+ "inner": "",
+ "files": [
+  {
+   "source": "01_design/01_food_top5_검수예시.html",
+   "path": "01_design/01_food_top5_검수예시.html",
+   "kind": "text",
+   "sha256": "52715b3789084593791fce8cf5e7db8ba1a0c79572ae96edbd99de97be97c03b",
+   "bytes": 39631
+  },
+  {
+   "source": "01_design/02_time_검수예시.html",
+   "path": "01_design/02_time_검수예시.html",
+   "kind": "text",
+   "sha256": "f262e714c384f8c46f7bdad342d12062125010621dbf89e0320b7e821493bcc7",
+   "bytes": 29571
+  },
+  {
+   "source": "01_design/03_rain_검수예시.html",
+   "path": "01_design/03_rain_검수예시.html",
+   "kind": "text",
+   "sha256": "02854fa75a84ecab4072fe6a272e7f50b0bf09f150df297f67d2580762de730d",
+   "bytes": 29621
+  },
+  {
+   "source": "01_design/04_caution_검수예시.html",
+   "path": "01_design/04_caution_검수예시.html",
+   "kind": "text",
+   "sha256": "fae5c426cb7003683dd137dfaf595a5dcf7a63206ac95e4bc5b6f7616cb0daa2",
+   "bytes": 36725
+  },
+  {
+   "source": "01_design/05_tips_검수예시.html",
+   "path": "01_design/05_tips_검수예시.html",
+   "kind": "text",
+   "sha256": "191445fae1868c0396fd1e16488cc39ffe7189c85d5bdd6c60023151e800bd7c",
+   "bytes": 36684
+  },
+  {
+   "source": "01_design/article_shell.html",
+   "path": "01_design/article_shell.html",
+   "kind": "text",
+   "sha256": "5a5af532ed916a36bd39fe78f00b2a84eafe788de5dd3c0f14f4dafa933ec709",
+   "bytes": 4090
+  },
+  {
+   "source": "01_design/fragments.json",
+   "path": "01_design/fragments.json",
+   "kind": "text",
+   "sha256": "d3407d53661b178cbab9909369c714615feb256a962749630caab57a5c2ad330",
+   "bytes": 8480
+  },
+  {
+   "source": "01_design/맛집_TOP5_빈_레이아웃.png",
+   "path": "01_design/맛집_TOP5_빈_레이아웃.png",
+   "kind": "asset",
+   "sha256": "d261737ed32c4f4e2985d0674419e3accdbfa07beb7d6343b0baf274c4bde49e",
+   "bytes": 76326
+  },
+  {
+   "source": "01_design/맛집_TOP5_빈_레이아웃.svg",
+   "path": "01_design/맛집_TOP5_빈_레이아웃.svg",
+   "kind": "text",
+   "sha256": "659e1c1ec04032fd4fb77a66515da1b76a3dd11140244d1ecf40f6dbc796a4a7",
+   "bytes": 2069
+  },
+  {
+   "source": "01_design/썸네일_제작명세.md",
+   "path": "01_design/썸네일_제작명세.md",
+   "kind": "text",
+   "sha256": "0e0ed68add3b3d007adde0c646a9365c690e20c036897e73b0d2cc745a650177",
+   "bytes": 2845
+  },
+  {
+   "source": "01_design/여행_공용_빈_레이아웃.png",
+   "path": "01_design/여행_공용_빈_레이아웃.png",
+   "kind": "asset",
+   "sha256": "630b6ef6de7e929c8f00031ccdb0bcef9d3fa674723ec2ba298f28309a79eba0",
+   "bytes": 41130
+  },
+  {
+   "source": "01_design/여행_공용_빈_레이아웃.svg",
+   "path": "01_design/여행_공용_빈_레이아웃.svg",
+   "kind": "text",
+   "sha256": "cf1b295ff109205edeaf68722b25ea67e6bbb7b4ecd5ac300910e3022ed98422",
+   "bytes": 1673
+  },
+  {
+   "source": "02_prompt/01_food_top5_제작프롬프트.txt",
+   "path": "02_prompt/01_food_top5_제작프롬프트.txt",
+   "kind": "text",
+   "sha256": "dd7001e693d0a9d46b5fea8fd2093ae759baef7faaae6da896e08eddd4f3a20f",
+   "bytes": 5810
+  },
+  {
+   "source": "02_prompt/02_time_제작프롬프트.txt",
+   "path": "02_prompt/02_time_제작프롬프트.txt",
+   "kind": "text",
+   "sha256": "a8f01653a1c90b5766e6c25e07d47e179413ad3d4b546cd28d7fdf43955be3a7",
+   "bytes": 5819
+  },
+  {
+   "source": "02_prompt/03_rain_제작프롬프트.txt",
+   "path": "02_prompt/03_rain_제작프롬프트.txt",
+   "kind": "text",
+   "sha256": "2a092af3130b335f7008ad1567a5df83a87c2f0b5ab53a09731c76d2c2489e26",
+   "bytes": 5770
+  },
+  {
+   "source": "02_prompt/04_caution_제작프롬프트.txt",
+   "path": "02_prompt/04_caution_제작프롬프트.txt",
+   "kind": "text",
+   "sha256": "0224fd389193afc54da7e1837866c2a8fe1dc654f0a4eccd8c6819c42c3a7801",
+   "bytes": 5756
+  },
+  {
+   "source": "02_prompt/05_tips_제작프롬프트.txt",
+   "path": "02_prompt/05_tips_제작프롬프트.txt",
+   "kind": "text",
+   "sha256": "1f5f4fa1fe742ee55f15491cdf2821c41b3be1ce518220c7ee300ac3dd72fc0d",
+   "bytes": 5698
+  },
+  {
+   "source": "02_prompt/공통_제작프롬프트.txt",
+   "path": "02_prompt/공통_제작프롬프트.txt",
+   "kind": "text",
+   "sha256": "3aa2ba2b3c1deb313ce6f0960dc5eaaf1d772a2e170aa5759bdd941dafbd1f72",
+   "bytes": 4983
+  },
+  {
+   "source": "02_prompt/동적_질의응답.json",
+   "path": "02_prompt/동적_질의응답.json",
+   "kind": "text",
+   "sha256": "ac442aea1ffe89373d87b08eafd584b6cf19438e8e3e68acb187bf5c1b0445b7",
+   "bytes": 7818
+  },
+  {
+   "source": "02_prompt/동적_질의응답_검수.md",
+   "path": "02_prompt/동적_질의응답_검수.md",
+   "kind": "text",
+   "sha256": "f6340e823cc23b5c650eccee0aca8960fbfb774ef7165d211c705bdb784d5303",
+   "bytes": 4506
+  },
+  {
+   "source": "02_prompt/입출력_및_통합명세.md",
+   "path": "02_prompt/입출력_및_통합명세.md",
+   "kind": "text",
+   "sha256": "5bdd6d0965ccdf7303858fe0ef2fc1739db60ce08b0691daf6189f5fd2d28dd9",
+   "bytes": 7491
+  },
+  {
+   "source": "03_data/01_food_top5_검수예시.json",
+   "path": "03_data/01_food_top5_검수예시.json",
+   "kind": "text",
+   "sha256": "002f2cf597c46ad044dc3e3bce39f2f593772307bc5e726e62948b7788a7aa74",
+   "bytes": 6491
+  },
+  {
+   "source": "03_data/02_time_검수예시.json",
+   "path": "03_data/02_time_검수예시.json",
+   "kind": "text",
+   "sha256": "4c415bd7962cb7532335a408079764b6df877ac372f69c1c943f1daff072b11b",
+   "bytes": 4922
+  },
+  {
+   "source": "03_data/03_rain_검수예시.json",
+   "path": "03_data/03_rain_검수예시.json",
+   "kind": "text",
+   "sha256": "be911733832198079862994b16d06cb94fe10ba696ea627a8201343d63c70a00",
+   "bytes": 4926
+  },
+  {
+   "source": "03_data/04_caution_검수예시.json",
+   "path": "03_data/04_caution_검수예시.json",
+   "kind": "text",
+   "sha256": "9b4a0da517d192e44334eda203f0fc7fb011d94d1f4a7ed1dd3fc30beee6477c",
+   "bytes": 6849
+  },
+  {
+   "source": "03_data/05_tips_검수예시.json",
+   "path": "03_data/05_tips_검수예시.json",
+   "kind": "text",
+   "sha256": "c1943a088938fb0a58301fc9c565daba92e3c7b1bc82b0fd8d597e584cd7bfec",
+   "bytes": 6828
+  },
+  {
+   "source": "03_data/render.py",
+   "path": "reference/render.py.txt",
+   "kind": "reference_code",
+   "sha256": "d6e4ebe6ed13cb00e6159c1a840f076f82dae90ddcd64df91d4bab31f8c9d6c2",
+   "bytes": 9736
+  },
+  {
+   "source": "04_reference/기존_맛집_레이아웃.webp",
+   "path": "04_reference/기존_맛집_레이아웃.webp",
+   "kind": "asset",
+   "sha256": "55a75ad130bfc90fc2e734a5c06d7b6a0fc9c97412a99d15af2726a2deb3f695",
+   "bytes": 66402
+  },
+  {
+   "source": "04_reference/기존_여행_레이아웃.webp",
+   "path": "04_reference/기존_여행_레이아웃.webp",
+   "kind": "asset",
+   "sha256": "d0c6094b79068e913a57e535d9d2dfc37c5b30e3742f6990ce71965ba407c6b5",
+   "bytes": 21992
+  },
+  {
+   "source": "04_reference/기존_여행_예시.webp",
+   "path": "04_reference/기존_여행_예시.webp",
+   "kind": "asset",
+   "sha256": "9448fa973fc1854af37840b61405fac18a4243792e9ddafff08efb5542716258",
+   "bytes": 230086
+  },
+  {
+   "source": "04_reference/맛집_TOP5_승인_시안.png",
+   "path": "04_reference/맛집_TOP5_승인_시안.png",
+   "kind": "asset",
+   "sha256": "70f1a69f4ab335e9b6d82d60f849236792772a1d87b4a0ce54b4239b992d376d",
+   "bytes": 2851879
+  },
+  {
+   "source": "04_reference/사용자_제공_실제사진/고기 만두국_썸네일후보.webp",
+   "path": "04_reference/사용자_제공_실제사진/고기 만두국_썸네일후보.webp",
+   "kind": "asset",
+   "sha256": "64b10a811ea417d67ebf6d500e326ebe39b8af67739dcfb7978377e1b79e4617",
+   "bytes": 413244
+  },
+  {
+   "source": "04_reference/사용자_제공_실제사진/고기세팅_썸네일후보.webp",
+   "path": "04_reference/사용자_제공_실제사진/고기세팅_썸네일후보.webp",
+   "kind": "asset",
+   "sha256": "a2a3ba6e6094d6e7ef62a4ba3474dc3451bbfc63e3c331279616cbbe4985ba10",
+   "bytes": 299478
+  },
+  {
+   "source": "04_reference/사용자_제공_실제사진/먹기 직전!.webp",
+   "path": "04_reference/사용자_제공_실제사진/먹기 직전!.webp",
+   "kind": "asset",
+   "sha256": "8ed49da40b44049482c7a5e838aa20a6e4b19d52e3af6840c047208021154892",
+   "bytes": 469144
+  },
+  {
+   "source": "04_reference/사용자_제공_실제사진/뭉티기.webp",
+   "path": "04_reference/사용자_제공_실제사진/뭉티기.webp",
+   "kind": "asset",
+   "sha256": "8ab9c9585828020d65fe4c25623a3e6605963b8428ac1dc80a0ef4905e6be116",
+   "bytes": 433980
+  },
+  {
+   "source": "04_reference/사용자_제공_실제사진/얼큰순대국.webp",
+   "path": "04_reference/사용자_제공_실제사진/얼큰순대국.webp",
+   "kind": "asset",
+   "sha256": "0a796e830dd65468c85e471a7f866afb14a09f1506efbc6659821a45ec06d708",
+   "bytes": 441454
+  },
+  {
+   "source": "04_reference/여행_공용_승인_시안.png",
+   "path": "04_reference/여행_공용_승인_시안.png",
+   "kind": "asset",
+   "sha256": "53d5cff08099b90970223c9266ec4ce11fb6a20d1b3ac9191a11c96678de85c0",
+   "bytes": 2357436
+  },
+  {
+   "source": "05_validation/PC_미리보기.png",
+   "path": "05_validation/PC_미리보기.png",
+   "kind": "asset",
+   "sha256": "4e22c596d476181cb66fb2801767ff4cc44059fd72c3beb56ffc1cc2ff0abe69",
+   "bytes": 77878
+  },
+  {
+   "source": "05_validation/v0.1_이전검수이력.txt",
+   "path": "05_validation/v0.1_이전검수이력.txt",
+   "kind": "text",
+   "sha256": "3b73a53ee1204cac1ac830dbc7db45260576a2a555adc179441b8263a95f32fb",
+   "bytes": 3004
+  },
+  {
+   "source": "05_validation/v1.0_검수결과.txt",
+   "path": "05_validation/v1.0_검수결과.txt",
+   "kind": "text",
+   "sha256": "51836ac0d553894235ae848a0b765ba2c4f1d7d68bebf79ab2430c75b913a3da",
+   "bytes": 4116
+  },
+  {
+   "source": "05_validation/모바일_미리보기.png",
+   "path": "05_validation/모바일_미리보기.png",
+   "kind": "asset",
+   "sha256": "25ba1e965c6b84347be67a049ba5b77772f2c1601fe1f0016dadfc997ed5afab",
+   "bytes": 62469
+  },
+  {
+   "source": "ARAE_REUSE_5종_통합_HTML_검수.html",
+   "path": "ARAE_REUSE_5종_통합_HTML_검수.html",
+   "kind": "text",
+   "sha256": "d2d7ede542310f57511ffb14a7e9ea09f0e15822035f91245e46ba2b9cce99cb",
+   "bytes": 197598
+  },
+  {
+   "source": "README.md",
+   "path": "README.md",
+   "kind": "text",
+   "sha256": "834eceb742919487017d968705030eece93c031f4812f102580b83f9419999ad",
+   "bytes": 2554
+  }
+ ]
+}

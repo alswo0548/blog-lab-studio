@@ -1,0 +1,73 @@
+{
+  "demo": true,
+  "category": "09",
+  "keyword": "주간 AI 뉴스",
+  "title": "AI 관련정보｜주간 AI 뉴스, 핵심은 무엇일까? (구조 검수 예시)",
+  "title_candidates": [
+    {
+      "title": "주간 AI 뉴스 구조 검수 후보 1",
+      "reason": "제목 후보 개수 검증용"
+    },
+    {
+      "title": "주간 AI 뉴스 구조 검수 후보 2",
+      "reason": "제목 후보 개수 검증용"
+    },
+    {
+      "title": "주간 AI 뉴스 구조 검수 후보 3",
+      "reason": "제목 후보 개수 검증용"
+    },
+    {
+      "title": "주간 AI 뉴스 구조 검수 후보 4",
+      "reason": "제목 후보 개수 검증용"
+    },
+    {
+      "title": "주간 AI 뉴스 구조 검수 후보 5",
+      "reason": "제목 후보 개수 검증용"
+    }
+  ],
+  "thumbnail": "demo/00.png",
+  "thumbnail_ai": false,
+  "greeting": [
+    "안녕하세요, 아래입니다.",
+    "오늘은 주간 AI 뉴스 이야기를 살펴봐요."
+  ],
+  "opening_tags": [],
+  "sections": [
+    {
+      "label": "T H E  S T A R T",
+      "heading": "핵심 질문",
+      "kind": "news",
+      "media": "demo/01.png",
+      "ai": false,
+      "lines": [
+        "주간 AI 뉴스 기사 구조 검수예요.",
+        "실제 공식 발표를 확인해야 해요.",
+        "현재는 뉴스 예시 문구뿐이에요."
+      ],
+      "highlight": 1,
+      "summary": "실제 뉴스가 아닌 구조 테스트입니다.",
+      "source_url": "https://example.invalid/fixture"
+    },
+    {
+      "label": "W E E K L Y  S U M M A R Y",
+      "heading": "전체 요약",
+      "kind": "story",
+      "media": "demo/02.png",
+      "ai": false,
+      "lines": [
+        "예시 화면의 삽입 위치예요.",
+        "실제 결과와 가정은 구분해요.",
+        "실제 글은 검증한 자료로 작성해요."
+      ],
+      "highlight": 1
+    }
+  ],
+  "quote": "자료와 근거를 함께 확인하는 것이 중요해요.",
+  "tags": [
+    "#아래BLOG",
+    "#구조검수"
+  ],
+  "sources": [
+    "아래 BLOG 재구성 · 실제 기사 URL은 제작 시 확인"
+  ]
+}

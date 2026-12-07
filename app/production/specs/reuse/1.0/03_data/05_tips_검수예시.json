@@ -1,0 +1,220 @@
+{
+  "is_demo": true,
+  "type": "05_tips",
+  "title": "목포 여행 꿀팁 5가지 · 떠나기 전 확인할 것",
+  "main_keyword": "목포 여행",
+  "main_keyword_source": "demo",
+  "source_posts": [],
+  "target_count": 5,
+  "count_change_approved": false,
+  "candidate_review_approved": false,
+  "period": null,
+  "greeting": [
+    "안녕하세요!",
+    "아래입니다."
+  ],
+  "intro": [
+    "목포 여행 관련 기록을 바탕으로",
+    "이번에는 목적에 맞는 내용을",
+    "한눈에 비교할 수 있게 정리해요."
+  ],
+  "hero_filename": "[대표사진 선택 예정]",
+  "thumbnail_filename": "[재사용 썸네일 선택 예정]",
+  "title_candidates": [
+    {
+      "title": "목포 여행 꿀팁 5가지 · 떠나기 전 확인할 것",
+      "reason": "추천 목록의 핵심을 쉽게 전달"
+    },
+    {
+      "title": "목포 여행 여행지 꿀팁 · 놓치기 아쉬운 포인트",
+      "reason": "실제 추천 이유 중심"
+    },
+    {
+      "title": "목포 여행 여행지 꿀팁 · 방문 전에 보는 정리",
+      "reason": "방문 전 검색 의도"
+    },
+    {
+      "title": "목포 여행 여행지 꿀팁 · 기록으로 정리한 추천",
+      "reason": "원본 방문 기록 연결"
+    },
+    {
+      "title": "목포 여행 여행지 꿀팁 · 알아두면 좋은 정보",
+      "reason": "실용 정보 중심"
+    }
+  ],
+  "items": [
+    {
+      "id": "item_1",
+      "name": "이동 전 확인",
+      "summary": "이동 동선 미리 정리",
+      "basis": "demo",
+      "source_ids": [],
+      "evidence": [],
+      "media": [
+        {
+          "role": "실제 사진",
+          "filename": "[항목 1 사진 선택 예정]",
+          "source_id": null,
+          "kind": "real"
+        }
+      ],
+      "lines": [
+        "목포 여행 관련 팁을 정리해요.",
+        "이동 동선 미리 정리을 중심으로",
+        "어떻게 활용할 수 있는지 적어요.",
+        "실제로 도움이 됐던 방법은",
+        "확인한 경험으로만 작성해요."
+      ],
+      "highlight": "이동 동선 미리 정리",
+      "source_links": [],
+      "facts": {
+        "근거 구분": "확인 예정"
+      }
+    },
+    {
+      "id": "item_2",
+      "name": "예약 정보 정리",
+      "summary": "예약 조건과 일정 확인",
+      "basis": "demo",
+      "source_ids": [],
+      "evidence": [],
+      "media": [
+        {
+          "kind": "ai_explanation",
+          "role": "AI 설명 이미지",
+          "filename": "AI_설명이미지_02.png",
+          "source_id": null,
+          "caption": "※ 이 이미지는 AI로 제작되었습니다.",
+          "generation_prompt": "예약 정보 정리을 설명하는 정보형 일러스트. 실제 방문 사진이나 사건 증거처럼 표현하지 않음. (검수용 생성 계획, 실제 이미지 미제작)"
+        }
+      ],
+      "lines": [
+        "예약에 관한 팁을 살펴봐요.",
+        "예약 조건과 일정 확인을 중심으로",
+        "어떻게 활용할 수 있는지 적어요.",
+        "실제로 도움이 됐던 방법은",
+        "확인한 경험으로만 작성해요."
+      ],
+      "highlight": "예약 조건과 일정 확인",
+      "source_links": [],
+      "facts": {
+        "근거 구분": "확인 예정"
+      }
+    },
+    {
+      "id": "item_3",
+      "name": "결제 방법 확인",
+      "summary": "결제 수단 미리 확인",
+      "basis": "demo",
+      "source_ids": [],
+      "evidence": [],
+      "media": [
+        {
+          "role": "실제 사진",
+          "filename": "[항목 3 사진 선택 예정]",
+          "source_id": null,
+          "kind": "real"
+        }
+      ],
+      "lines": [
+        "결제에 관한 팁을 살펴봐요.",
+        "결제 수단 미리 확인을 중심으로",
+        "어떻게 활용할 수 있는지 적어요.",
+        "실제로 도움이 됐던 방법은",
+        "확인한 경험으로만 작성해요."
+      ],
+      "highlight": "결제 수단 미리 확인",
+      "source_links": [],
+      "facts": {
+        "근거 구분": "확인 예정"
+      }
+    },
+    {
+      "id": "item_4",
+      "name": "방문 시간 확인",
+      "summary": "방문 시간 계획",
+      "basis": "demo",
+      "source_ids": [],
+      "evidence": [],
+      "media": [
+        {
+          "kind": "ai_explanation",
+          "role": "AI 설명 이미지",
+          "filename": "AI_설명이미지_04.png",
+          "source_id": null,
+          "caption": "※ 이 이미지는 AI로 제작되었습니다.",
+          "generation_prompt": "방문 시간 확인을 설명하는 정보형 일러스트. 실제 방문 사진이나 사건 증거처럼 표현하지 않음. (검수용 생성 계획, 실제 이미지 미제작)"
+        }
+      ],
+      "lines": [
+        "시간대에 관한 팁을 살펴봐요.",
+        "방문 시간 계획을 중심으로",
+        "어떻게 활용할 수 있는지 적어요.",
+        "실제로 도움이 됐던 방법은",
+        "확인한 경험으로만 작성해요."
+      ],
+      "highlight": "방문 시간 계획",
+      "source_links": [],
+      "facts": {
+        "근거 구분": "확인 예정"
+      }
+    },
+    {
+      "id": "item_5",
+      "name": "필요한 준비물 확인",
+      "summary": "필요한 물건 챙기기",
+      "basis": "demo",
+      "source_ids": [],
+      "evidence": [],
+      "media": [
+        {
+          "role": "실제 사진",
+          "filename": "[항목 5 사진 선택 예정]",
+          "source_id": null,
+          "kind": "real"
+        }
+      ],
+      "lines": [
+        "준비물에 관한 팁을 살펴봐요.",
+        "필요한 물건 챙기기을 중심으로",
+        "어떻게 활용할 수 있는지 적어요.",
+        "실제로 도움이 됐던 방법은",
+        "확인한 경험으로만 작성해요."
+      ],
+      "highlight": "필요한 물건 챙기기",
+      "source_links": [],
+      "facts": {
+        "근거 구분": "확인 예정"
+      }
+    }
+  ],
+  "closing": {
+    "lines": [
+      "추천 기준에 맞는 경험을 모아",
+      "한 번 더 정리해 보는 글이에요.",
+      "원본 후기에서 자세한 내용을",
+      "확인할 수 있도록 연결해요.",
+      "다음 일정에 도움이 되길 바라요."
+    ],
+    "highlight": "추천 기준에 맞는 경험",
+    "media": []
+  },
+  "verdict": [
+    "실제 경험을 모아 전하는 추천."
+  ],
+  "music": {
+    "track": "[실제 추천곡 선택 예정]",
+    "reason": "원고와 어울리는 곡을 고른 뒤 입력"
+  },
+  "tags": [
+    "#목포여행",
+    "#아래BLOG",
+    "#추천정보"
+  ],
+  "hero_media": {
+    "kind": "real",
+    "role": "실제 사진",
+    "filename": "[대표사진 선택 예정]",
+    "source_id": null
+  }
+}

@@ -1,0 +1,212 @@
+{
+ "category": "ai_study",
+ "version": "1.0",
+ "zip": "ARAE_STUDY_08_v1.0_Claude_전달용.zip",
+ "zip_sha256": "18d9dc2fd9d4209d82499bb7c88a4f78a16c337ab68e336c8a01b95acdd17523",
+ "inner": "",
+ "files": [
+  {
+   "source": "01_design/A_copy.js",
+   "path": "01_design/A_copy.js",
+   "kind": "text",
+   "sha256": "81851c26cf40b44c12a0691505fc58a28c535a3c1d01c78ab25a414d22a44e4c",
+   "bytes": 1634
+  },
+  {
+   "source": "01_design/article_shell.html",
+   "path": "01_design/article_shell.html",
+   "kind": "text",
+   "sha256": "ae3779cd3c081a6bd1c0150abdd7cb3eb3833fbd4cd7fb92ac4511cbf26e2059",
+   "bytes": 3997
+  },
+  {
+   "source": "01_design/fragments.json",
+   "path": "01_design/fragments.json",
+   "kind": "text",
+   "sha256": "e791cbe97bf740ef8d522d70b28230d157b2b7302454ba062517064b4dd9b35e",
+   "bytes": 6788
+  },
+  {
+   "source": "01_design/서식복사_검수안.html",
+   "path": "01_design/서식복사_검수안.html",
+   "kind": "text",
+   "sha256": "ef12e921a85175ef435ec649621faa4ac6b29ac412c48758a004a8c4052c2d10",
+   "bytes": 15611
+  },
+  {
+   "source": "02_prompt/input_and_data_spec.md",
+   "path": "02_prompt/input_and_data_spec.md",
+   "kind": "text",
+   "sha256": "4e637aeefefc440ade98cb07836d57835668a2248dedfc0c1f4bd11422a752b7",
+   "bytes": 917
+  },
+  {
+   "source": "02_prompt/production_prompt.txt",
+   "path": "02_prompt/production_prompt.txt",
+   "kind": "text",
+   "sha256": "164cea08b6d19ca57d99722178118776a1bed151038f75e861a1b01df683bb68",
+   "bytes": 6347
+  },
+  {
+   "source": "02_prompt/전체_10개_카테고리_공통_실제원고_제작기준.txt",
+   "path": "02_prompt/전체_10개_카테고리_공통_실제원고_제작기준.txt",
+   "kind": "text",
+   "sha256": "6a4eae6e63a35a4b52150585f6a3895118738e174826cfd47fc080703ed3ec93",
+   "bytes": 1606
+  },
+  {
+   "source": "03_data/example_demo.json",
+   "path": "03_data/example_demo.json",
+   "kind": "text",
+   "sha256": "99520d96fbf6e293cc7be6c2237d968204b7589d5662e04fdc95e373fb10069e",
+   "bytes": 2215
+  },
+  {
+   "source": "03_data/input_demo.json",
+   "path": "03_data/input_demo.json",
+   "kind": "text",
+   "sha256": "0f0c28e71b42ff7782a856e01d496b3a83118b7e5470121bc4a276b147548bd1",
+   "bytes": 179
+  },
+  {
+   "source": "03_data/render.py",
+   "path": "reference/render.py.txt",
+   "kind": "reference_code",
+   "sha256": "0d81fb50148fc87a90ac6d4d2cbb0639688bb96b4ae9c03234b6c7d14f03055a",
+   "bytes": 4190
+  },
+  {
+   "source": "03_data/rendered_demo.html",
+   "path": "03_data/rendered_demo.html",
+   "kind": "text",
+   "sha256": "ef12e921a85175ef435ec649621faa4ac6b29ac412c48758a004a8c4052c2d10",
+   "bytes": 15611
+  },
+  {
+   "source": "03_data/rendered_demo.txt",
+   "path": "03_data/rendered_demo.txt",
+   "kind": "text",
+   "sha256": "c278675ddac9b1ab108f420f7548daa7532ca325831ad3ff334cd7a3c885646e",
+   "bytes": 976
+  },
+  {
+   "source": "04_reference/S10/00.png",
+   "path": "04_reference/S10/00.png",
+   "kind": "asset",
+   "sha256": "95cfd42465b4e2517bdd20cff461cf907217486220b76967632aadc98eb09fe2",
+   "bytes": 1000209
+  },
+  {
+   "source": "04_reference/S10/01.png",
+   "path": "04_reference/S10/01.png",
+   "kind": "asset",
+   "sha256": "5d94d22b66feb8404cd9ba03672f1b06f6809e34c0a5db9424ecb1bbb2239f52",
+   "bytes": 532111
+  },
+  {
+   "source": "04_reference/S10/02.png",
+   "path": "04_reference/S10/02.png",
+   "kind": "asset",
+   "sha256": "60ff2c673bb838c25aa3113a36f856318cae16b4842b3d201b91c32f6fbfddda",
+   "bytes": 11901
+  },
+  {
+   "source": "04_reference/S10/03.png",
+   "path": "04_reference/S10/03.png",
+   "kind": "asset",
+   "sha256": "9bc7215cb97acc46776b67d3881f7e58b8a243669ec2ab6af6b4a226adc76937",
+   "bytes": 509175
+  },
+  {
+   "source": "04_reference/S10/04.gif",
+   "path": "04_reference/S10/04.gif",
+   "kind": "asset",
+   "sha256": "df05fea26815b6a5ddcbcc0a916ea3707ff93ea1aca263c6baca932819359735",
+   "bytes": 53353
+  },
+  {
+   "source": "04_reference/S10/04_정지화면.png",
+   "path": "04_reference/S10/04_정지화면.png",
+   "kind": "asset",
+   "sha256": "33200adc5706d339bb3f593b0a314126c1684a6b20c671eff33b422ae9915e57",
+   "bytes": 24784
+  },
+  {
+   "source": "04_reference/S10/05.png",
+   "path": "04_reference/S10/05.png",
+   "kind": "asset",
+   "sha256": "19779302a959e8e5c31f5dfa42f7bfaca74613474e63acd3c5485e6fee97429c",
+   "bytes": 52793
+  },
+  {
+   "source": "04_reference/S10/06.png",
+   "path": "04_reference/S10/06.png",
+   "kind": "asset",
+   "sha256": "81f158633974e695d81e1573f5ce593cf2098e4ab3753cbbe765a8730a36ebd9",
+   "bytes": 36904
+  },
+  {
+   "source": "04_reference/S10/07.png",
+   "path": "04_reference/S10/07.png",
+   "kind": "asset",
+   "sha256": "b7e4d66810110deae257411163f781b2eaf7365e40cd7a8900e64690673f49f6",
+   "bytes": 542472
+  },
+  {
+   "source": "04_reference/S10/미리보기.html",
+   "path": "04_reference/S10/미리보기.html",
+   "kind": "text",
+   "sha256": "4fb3e9c2b277dd1be3c41c4c294cb417ab0eed1a37e4c80a2548f37f5969136f",
+   "bytes": 5413
+  },
+  {
+   "source": "04_reference/S10/삽입표시_원고.txt",
+   "path": "04_reference/S10/삽입표시_원고.txt",
+   "kind": "text",
+   "sha256": "9a7c280a3eaadd864b2b172167b64c565c63c0dc24461a64d451122620b513c8",
+   "bytes": 4000
+  },
+  {
+   "source": "04_reference/S10/이미지_배치.txt",
+   "path": "04_reference/S10/이미지_배치.txt",
+   "kind": "text",
+   "sha256": "ddaec1c906ed57b78f1eef31adb1cd3d1391d052d6d2a9a857a47f34e545a466",
+   "bytes": 589
+  },
+  {
+   "source": "04_reference/썸네일_재사용_명세.md",
+   "path": "04_reference/썸네일_재사용_명세.md",
+   "kind": "text",
+   "sha256": "7c4dc6515a7d2adcf6080c9cc971341357711f3e0b0578e50b535347bd2bf71e",
+   "bytes": 766
+  },
+  {
+   "source": "05_validation/Notion_기록용.md",
+   "path": "05_validation/Notion_기록용.md",
+   "kind": "text",
+   "sha256": "53488c0100979cbcaed7a4c28d1df49062ce456a85bb98a6f58ce8b569613d21",
+   "bytes": 359
+  },
+  {
+   "source": "05_validation/QA_and_integration.md",
+   "path": "05_validation/QA_and_integration.md",
+   "kind": "text",
+   "sha256": "2434d936ca69c4acf0cc846e00fa222cfdc9687ce2644908d966b2a2a95e3427",
+   "bytes": 1171
+  },
+  {
+   "source": "05_validation/test_results.txt",
+   "path": "05_validation/test_results.txt",
+   "kind": "text",
+   "sha256": "3862ad6fc81fc1a66b112e3405c2d3da9cf94f6e439c895b38e530355981c31c",
+   "bytes": 386
+  },
+  {
+   "source": "README.md",
+   "path": "README.md",
+   "kind": "text",
+   "sha256": "a45f51ec6b4fdd51a677d34786066a5148557cfc5f95cce8436c0aa6f3f9d53a",
+   "bytes": 739
+  }
+ ]
+}

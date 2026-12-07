@@ -1,0 +1,34 @@
+2026-12-04 실제 실행 검사 32개 통과
+PASS 원본 바이트 동일 ARAE_STAY_05_v0.1_서식복사_테스트.html
+PASS 원본 바이트 동일 BLOG_LAB_숙소리뷰_질의응답_v0.1.xlsx
+PASS 원본 바이트 동일 ARAE_STAY_05_승인_썸네일.webp
+PASS 원본 바이트 동일 ARAE_STAY_05_빈_레이아웃.svg
+PASS 원본 바이트 동일 KakaoTalk_20261127_205508352_08.webp
+PASS 원본 바이트 동일 KakaoTalk_20261127_205508352_04.webp
+PASS 사용자 첨부 승인 이미지 동일
+PASS 27문항
+PASS 필수8 선택19
+PASS 질문 ID 연속
+PASS 키워드 질문
+PASS 표 9행
+PASS 강조 3개
+PASS Q&A 단일
+PASS JS 동일
+PASS 클라이밍 A 복사 JS 동일
+PASS 치환 완료
+PASS 한눈에 보기 선 없음
+PASS 한줄평 선 없음
+PASS PICK 선 없음
+PASS 폰트 링크 포함
+PASS JS 문법 검사
+PASS 제목 후보 누락 오류 거부
+PASS 도입 키워드 누락 오류 거부
+PASS 본문 키워드 누락 오류 거부
+PASS 본문 키워드 과잉 오류 거부
+PASS 표 행 누락 오류 거부
+PASS 강조 누락 오류 거부
+PASS 7줄 초과 오류 거부
+PASS 별점 거부 오류 거부
+PASS 미등록 미디어 오류 거부
+PASS Q&A 비어 있으면 생략
+미검증: 실제 네이버 붙여넣기/저장/모바일, 폰트 설치 및 썸네일 렌더, 실제 방문 데이터, 프로그램 통합, 검색 성과.

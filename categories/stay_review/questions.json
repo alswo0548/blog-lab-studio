@@ -1,0 +1,344 @@
+{
+ "sheets": [
+  {
+   "name": "숙소질문지",
+   "title": "ARAE BLOG LAB · 05 숙소 리뷰 질의응답 (초안 v0.1)",
+   "repeat_group": null,
+   "repeat_index": null,
+   "blocks": [
+    {
+     "type": "note",
+     "text": "필수 질문은 모르는 경우 미확인으로 입력할 수 있습니다. 선택은 해당할 때만 답변하세요."
+    },
+    {
+     "type": "section",
+     "title": "기본"
+    },
+    {
+     "type": "question",
+     "cell": "E5",
+     "no": "1",
+     "kind": "필수",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "이번 글의 메인 검색 키워드는 무엇인가요?",
+     "help": "숙소명 또는 지역+숙소 유형 1개. 미정이면 AI 추천받기"
+    },
+    {
+     "type": "question",
+     "cell": "E6",
+     "no": "2",
+     "kind": "필수",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "숙소의 정확한 이름은 무엇인가요?",
+     "help": "지점명 포함"
+    },
+    {
+     "type": "question",
+     "cell": "E7",
+     "no": "3",
+     "kind": "필수",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "어느 지역 또는 여행에서 이용한 숙소인가요?",
+     "help": "여행 지역, 여행 목적"
+    },
+    {
+     "type": "question",
+     "cell": "E8",
+     "no": "4",
+     "kind": "필수",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "언제, 몇 박을 숙박했나요?",
+     "help": "방문 날짜 또는 기간. 모르면 미확인"
+    },
+    {
+     "type": "question",
+     "cell": "E9",
+     "no": "5",
+     "kind": "선택",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "몇 명이 함께 숙박했나요?",
+     "help": "인원 및 동행 관계"
+    },
+    {
+     "type": "section",
+     "title": "예약"
+    },
+    {
+     "type": "question",
+     "cell": "E10",
+     "no": "6",
+     "kind": "필수",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "어떤 객실을 예약했나요?",
+     "help": "객실명 또는 유형, 모르면 미확인"
+    },
+    {
+     "type": "question",
+     "cell": "E11",
+     "no": "7",
+     "kind": "선택",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "어디에서 예약했나요?",
+     "help": "예약처, 할인, 예약 팁"
+    },
+    {
+     "type": "question",
+     "cell": "E12",
+     "no": "8",
+     "kind": "필수",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "실제 숙박비는 얼마였나요?",
+     "help": "총액·박수·통화·할인·추가 비용, 모르면 미확인"
+    },
+    {
+     "type": "question",
+     "cell": "E13",
+     "no": "9",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "직접 결제했나요, 제공 또는 협찬받았나요?",
+     "help": "사실만 기재"
+    },
+    {
+     "type": "section",
+     "title": "도입"
+    },
+    {
+     "type": "question",
+     "cell": "E14",
+     "no": "10",
+     "kind": "필수",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "이 숙소를 선택한 이유와 당시 기대는 무엇인가요?",
+     "help": "실제 방문 계기"
+    },
+    {
+     "type": "section",
+     "title": "경험"
+    },
+    {
+     "type": "question",
+     "cell": "E15",
+     "no": "11",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "숙소까지 이동하거나 체크인할 때 어땠나요?",
+     "help": "실제 주차, 길 찾기, 응대, 절차"
+    },
+    {
+     "type": "question",
+     "cell": "E16",
+     "no": "12",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "숙소 외관이나 첫인상은 어땠나요?",
+     "help": "사진과 연결되는 실제 느낌"
+    },
+    {
+     "type": "question",
+     "cell": "E17",
+     "no": "13",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "객실 구조와 공간, 전망은 어땠나요?",
+     "help": "크기 체감, 창밖 풍경 등"
+    },
+    {
+     "type": "question",
+     "cell": "E18",
+     "no": "14",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "청결 상태와 침구·욕실은 어땠나요?",
+     "help": "실제 사용한 부분 위주"
+    },
+    {
+     "type": "question",
+     "cell": "E19",
+     "no": "15",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "잠자리·소음·냉난방은 어땠나요?",
+     "help": "실제 숙면 및 불편 경험"
+    },
+    {
+     "type": "question",
+     "cell": "E20",
+     "no": "16",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "실제로 이용한 객실 편의시설은 무엇인가요?",
+     "help": "TV, 냉장고, 어메니티 등 사용감"
+    },
+    {
+     "type": "question",
+     "cell": "E21",
+     "no": "17",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "실제로 이용한 부대시설이나 서비스는 무엇인가요?",
+     "help": "조식, 취사, 바비큐, 수영장 등 해당 시만"
+    },
+    {
+     "type": "question",
+     "cell": "E22",
+     "no": "18",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "숙박 중 기억에 남는 에피소드가 있나요?",
+     "help": "사실과 감정, 대화는 기억나는 범위만"
+    },
+    {
+     "type": "section",
+     "title": "정보"
+    },
+    {
+     "type": "question",
+     "cell": "E23",
+     "no": "19",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "직접 확인한 운영 정보나 공식 링크가 있나요?",
+     "help": "주소, 체크인·아웃, 주차 등 알고 있는 정보만. AI 확인 가능 정보 재입력 불필요"
+    },
+    {
+     "type": "section",
+     "title": "주변"
+    },
+    {
+     "type": "question",
+     "cell": "E24",
+     "no": "20",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "주변 맛집 중 직접 방문하거나 추천할 곳이 있나요?",
+     "help": "실제 방문 여부와 기존 게시물 URL 구분"
+    },
+    {
+     "type": "question",
+     "cell": "E25",
+     "no": "21",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "주변 관광지·편의시설은 어떤 곳이 있나요?",
+     "help": "실제 이동 경험과 검색 정보 구분"
+    },
+    {
+     "type": "section",
+     "title": "총평"
+    },
+    {
+     "type": "question",
+     "cell": "E26",
+     "no": "22",
+     "kind": "필수",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "좋았던 점과 아쉬웠던 점을 솔직하게 알려주세요.",
+     "help": "장점과 단점, 가격 대비 체감 포함. 별점 없음"
+    },
+    {
+     "type": "question",
+     "cell": "E27",
+     "no": "23",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "누구에게 추천하고 싶고 다시 방문할 생각이 있나요?",
+     "help": "이유 포함, 미정 허용"
+    },
+    {
+     "type": "section",
+     "title": "Q&A"
+    },
+    {
+     "type": "question",
+     "cell": "E28",
+     "no": "24",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "앞선 답변과 겹치지 않는 방문 팁이나 궁금한 점이 있나요?",
+     "help": "예: 방음, 반려동물, 추가 요금. 확인 가능한 정보는 AI 조사"
+    },
+    {
+     "type": "section",
+     "title": "마무리"
+    },
+    {
+     "type": "question",
+     "cell": "E29",
+     "no": "25",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "추가 제목 문구·썸네일 문구·한줄평이 있나요?",
+     "help": "메인 키워드와 별도. 비어 있으면 추천"
+    },
+    {
+     "type": "question",
+     "cell": "E30",
+     "no": "26",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "오늘의 아래 PICK에 넣을 음악은 무엇인가요?",
+     "help": "가수·곡명·이유, 추천받기 또는 직접 정하기"
+    },
+    {
+     "type": "section",
+     "title": "미디어"
+    },
+    {
+     "type": "question",
+     "cell": "E31",
+     "no": "27",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "사진이나 영상 사용 시 제외·가림 조건이 있나요?",
+     "help": "대표사진 및 썸네일 두 컷은 별도 선택 UI에서 지정"
+    }
+   ]
+  }
+ ],
+ "guide": [
+  "항목 — 안내",
+  "버전 — v0.1 초안 — 사용자 검토용",
+  "입력 — 실제 경험 우선. 예시와 사실을 구분하고 모름과 없음 구분.",
+  "미디어 — 대표사진(가로, 왜곡 금지) 및 썸네일 상단 외관·하단 객실은 프로그램의 별도 선택 UI",
+  "검색 — 메인 키워드 1개, 제목 후보 5개+이유, 도입 1회, 실제 이야기 1~2회. 네이버 공식 기준 아님.",
+  "운영정보 — AI가 확인 가능한 정보는 출처와 확인 시점을 기록하고 실제 방문 경험과 구분.",
+  "총평 — 별점·점수 없음. 실제 장단점, 재방문 의향, 한줄평을 구분.",
+  "서식 — 나눔고딕 13/16/11, 행간 180%, 가운데 정렬, 기존 A 복사, 반쪽 크림 CSS 유지."
+ ],
+ "source_xlsx": "app/production/specs/stay_review/1.0/02_prompt/BLOG_LAB_숙소리뷰_질의응답_v0.1.xlsx",
+ "spec_id": "stay_review@1.0",
+ "compat": {
+  "base": null,
+  "missing": [],
+  "changed": [],
+  "added": []
+ }
+}

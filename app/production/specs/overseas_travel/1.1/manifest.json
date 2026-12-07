@@ -1,0 +1,107 @@
+{
+ "category": "overseas_travel",
+ "version": "1.1",
+ "zip": "ARAE_OVERSEAS_TRAVEL_03_v1.1_Claude_전달용.zip",
+ "zip_sha256": "2ca455ca55dd7d0186aaac7150590ffe3318a0fede86114775304d13aa103301",
+ "inner": "",
+ "files": [
+  {
+   "source": "01_design/approved_example.html",
+   "path": "01_design/approved_example.html",
+   "kind": "text",
+   "sha256": "1aac9edeb2095572a2115fd6d852b353cbbcf7e63c4e1caabbeb4d7bc329caca",
+   "bytes": 27519
+  },
+  {
+   "source": "01_design/article_shell.html",
+   "path": "01_design/article_shell.html",
+   "kind": "text",
+   "sha256": "3ae88abef016ff182113fbcef58b5bbe6a7a3f7c1b517433e7c462e87d420eb4",
+   "bytes": 4059
+  },
+  {
+   "source": "01_design/fragments.json",
+   "path": "01_design/fragments.json",
+   "kind": "text",
+   "sha256": "c10d930e917f50a01029b40b5c0845f0ed3bf43d336f5de520e05a1c9ce25e31",
+   "bytes": 7087
+  },
+  {
+   "source": "02_prompt/BLOG_LAB_해외여행_질의응답_v1.1.xlsx",
+   "path": "02_prompt/BLOG_LAB_해외여행_질의응답_v1.1.xlsx",
+   "kind": "template",
+   "sha256": "80be1714206e3729e469d45c78ac48409a065d7fd3e67e13583d485e37c41d05",
+   "bytes": 35648
+  },
+  {
+   "source": "02_prompt/input_and_data_spec.md",
+   "path": "02_prompt/input_and_data_spec.md",
+   "kind": "text",
+   "sha256": "9213f58c87103211beffbdc5c639710ac0b5a6fb0300fc7c7a7cd110a923493e",
+   "bytes": 4550
+  },
+  {
+   "source": "02_prompt/production_prompt.txt",
+   "path": "02_prompt/production_prompt.txt",
+   "kind": "text",
+   "sha256": "9d62e68cf5ded43417ebfb086ae1b2e7df6c3b79dbe4445e8978c0b9cf7d808d",
+   "bytes": 7279
+  },
+  {
+   "source": "03_data/example_demo.json",
+   "path": "03_data/example_demo.json",
+   "kind": "text",
+   "sha256": "24982953142205d091a7edae3b4c2241643acd539f8b08d7ad45f585e4e93a31",
+   "bytes": 5201
+  },
+  {
+   "source": "03_data/render.py",
+   "path": "reference/render.py.txt",
+   "kind": "reference_code",
+   "sha256": "e1ad1dbcfaf82aa2598546c97d7e875bcfcaa02c813f4ce66110857ba86bbedf",
+   "bytes": 5441
+  },
+  {
+   "source": "03_data/rendered_demo.html",
+   "path": "03_data/rendered_demo.html",
+   "kind": "text",
+   "sha256": "796dfa143d8586fb5c11ba7db4f29857880f7dde8c6eb08d7b8426889718550c",
+   "bytes": 27506
+  },
+  {
+   "source": "04_reference/BLOG_LAB_해외여행_질의응답.xlsx",
+   "path": "04_reference/BLOG_LAB_해외여행_질의응답.xlsx",
+   "kind": "asset",
+   "sha256": "20fa50e7c889f049cff37b615ca6422c543424b9bc8213fe77392888349361da",
+   "bytes": 42258
+  },
+  {
+   "source": "04_reference/BLOG_LAB_해외여행_최종프롬프트.txt",
+   "path": "04_reference/BLOG_LAB_해외여행_최종프롬프트.txt",
+   "kind": "text",
+   "sha256": "9895bb932bf0db9c7f3d8a85088d514876e91957d6c9fcff005030b9a787ca36",
+   "bytes": 26271
+  },
+  {
+   "source": "05_validation/QA_and_integration.md",
+   "path": "05_validation/QA_and_integration.md",
+   "kind": "text",
+   "sha256": "689763480e0fe6e92155d48a6ff0c0c55d08349a278a968a02e113fed67e252c",
+   "bytes": 5571
+  },
+  {
+   "source": "05_validation/test_results.txt",
+   "path": "05_validation/test_results.txt",
+   "kind": "text",
+   "sha256": "a44c11cec2ab4470219c96f761e6f0c2f3513bbff00544dd14aceba3d4ec9c76",
+   "bytes": 1038
+  },
+  {
+   "source": "README.md",
+   "path": "README.md",
+   "kind": "text",
+   "sha256": "c4957252406baae6756bbaab70779808acdf22f156539373a501f9e315af753f",
+   "bytes": 1772
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+  "version": "1.0",
+  "questions": [
+    {
+      "id": 1,
+      "category": "기본",
+      "required": true,
+      "question": "이번 글의 메인 검색 키워드는 무엇인가요?",
+      "guidance": "숙소명 또는 지역+숙소 유형 1개. 미정이면 AI 추천받기"
+    },
+    {
+      "id": 2,
+      "category": "기본",
+      "required": true,
+      "question": "숙소의 정확한 이름은 무엇인가요?",
+      "guidance": "지점명 포함"
+    },
+    {
+      "id": 3,
+      "category": "기본",
+      "required": true,
+      "question": "어느 지역 또는 여행에서 이용한 숙소인가요?",
+      "guidance": "여행 지역, 여행 목적"
+    },
+    {
+      "id": 4,
+      "category": "기본",
+      "required": true,
+      "question": "언제, 몇 박을 숙박했나요?",
+      "guidance": "방문 날짜 또는 기간. 모르면 미확인"
+    },
+    {
+      "id": 5,
+      "category": "기본",
+      "required": false,
+      "question": "몇 명이 함께 숙박했나요?",
+      "guidance": "인원 및 동행 관계"
+    },
+    {
+      "id": 6,
+      "category": "예약",
+      "required": true,
+      "question": "어떤 객실을 예약했나요?",
+      "guidance": "객실명 또는 유형, 모르면 미확인"
+    },
+    {
+      "id": 7,
+      "category": "예약",
+      "required": false,
+      "question": "어디에서 예약했나요?",
+      "guidance": "예약처, 할인, 예약 팁"
+    },
+    {
+      "id": 8,
+      "category": "예약",
+      "required": true,
+      "question": "실제 숙박비는 얼마였나요?",
+      "guidance": "총액·박수·통화·할인·추가 비용, 모르면 미확인"
+    },
+    {
+      "id": 9,
+      "category": "예약",
+      "required": false,
+      "question": "직접 결제했나요, 제공 또는 협찬받았나요?",
+      "guidance": "사실만 기재"
+    },
+    {
+      "id": 10,
+      "category": "도입",
+      "required": true,
+      "question": "이 숙소를 선택한 이유와 당시 기대는 무엇인가요?",
+      "guidance": "실제 방문 계기"
+    },
+    {
+      "id": 11,
+      "category": "경험",
+      "required": false,
+      "question": "숙소까지 이동하거나 체크인할 때 어땠나요?",
+      "guidance": "실제 주차, 길 찾기, 응대, 절차"
+    },
+    {
+      "id": 12,
+      "category": "경험",
+      "required": false,
+      "question": "숙소 외관이나 첫인상은 어땠나요?",
+      "guidance": "사진과 연결되는 실제 느낌"
+    },
+    {
+      "id": 13,
+      "category": "경험",
+      "required": false,
+      "question": "객실 구조와 공간, 전망은 어땠나요?",
+      "guidance": "크기 체감, 창밖 풍경 등"
+    },
+    {
+      "id": 14,
+      "category": "경험",
+      "required": false,
+      "question": "청결 상태와 침구·욕실은 어땠나요?",
+      "guidance": "실제 사용한 부분 위주"
+    },
+    {
+      "id": 15,
+      "category": "경험",
+      "required": false,
+      "question": "잠자리·소음·냉난방은 어땠나요?",
+      "guidance": "실제 숙면 및 불편 경험"
+    },
+    {
+      "id": 16,
+      "category": "경험",
+      "required": false,
+      "question": "실제로 이용한 객실 편의시설은 무엇인가요?",
+      "guidance": "TV, 냉장고, 어메니티 등 사용감"
+    },
+    {
+      "id": 17,
+      "category": "경험",
+      "required": false,
+      "question": "실제로 이용한 부대시설이나 서비스는 무엇인가요?",
+      "guidance": "조식, 취사, 바비큐, 수영장 등 해당 시만"
+    },
+    {
+      "id": 18,
+      "category": "경험",
+      "required": false,
+      "question": "숙박 중 기억에 남는 에피소드가 있나요?",
+      "guidance": "사실과 감정, 대화는 기억나는 범위만"
+    },
+    {
+      "id": 19,
+      "category": "정보",
+      "required": false,
+      "question": "직접 확인한 운영 정보나 공식 링크가 있나요?",
+      "guidance": "주소, 체크인·아웃, 주차 등 알고 있는 정보만. AI 확인 가능 정보 재입력 불필요"
+    },
+    {
+      "id": 20,
+      "category": "주변",
+      "required": false,
+      "question": "주변 맛집 중 직접 방문하거나 추천할 곳이 있나요?",
+      "guidance": "실제 방문 여부와 기존 게시물 URL 구분"
+    },
+    {
+      "id": 21,
+      "category": "주변",
+      "required": false,
+      "question": "주변 관광지·편의시설은 어떤 곳이 있나요?",
+      "guidance": "실제 이동 경험과 검색 정보 구분"
+    },
+    {
+      "id": 22,
+      "category": "총평",
+      "required": true,
+      "question": "좋았던 점과 아쉬웠던 점을 솔직하게 알려주세요.",
+      "guidance": "장점과 단점, 가격 대비 체감 포함. 별점 없음"
+    },
+    {
+      "id": 23,
+      "category": "총평",
+      "required": false,
+      "question": "누구에게 추천하고 싶고 다시 방문할 생각이 있나요?",
+      "guidance": "이유 포함, 미정 허용"
+    },
+    {
+      "id": 24,
+      "category": "Q&A",
+      "required": false,
+      "question": "앞선 답변과 겹치지 않는 방문 팁이나 궁금한 점이 있나요?",
+      "guidance": "예: 방음, 반려동물, 추가 요금. 확인 가능한 정보는 AI 조사"
+    },
+    {
+      "id": 25,
+      "category": "마무리",
+      "required": false,
+      "question": "추가 제목 문구·썸네일 문구·한줄평이 있나요?",
+      "guidance": "메인 키워드와 별도. 비어 있으면 추천"
+    },
+    {
+      "id": 26,
+      "category": "마무리",
+      "required": false,
+      "question": "오늘의 아래 PICK에 넣을 음악은 무엇인가요?",
+      "guidance": "가수·곡명·이유, 추천받기 또는 직접 정하기"
+    },
+    {
+      "id": 27,
+      "category": "미디어",
+      "required": false,
+      "question": "사진이나 영상 사용 시 제외·가림 조건이 있나요?",
+      "guidance": "대표사진 및 썸네일 두 컷은 별도 선택 UI에서 지정"
+    }
+  ],
+  "media_selection": {
+    "representative": "user_select_landscape",
+    "thumbnail_top": "user_select_exterior",
+    "thumbnail_bottom": "user_select_interior"
+  },
+  "unknown_allowed": true
+}

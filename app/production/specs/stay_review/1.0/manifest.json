@@ -1,0 +1,142 @@
+{
+ "category": "stay_review",
+ "version": "1.0",
+ "zip": "ARAE_STAY_05_v1.0_Claude_전달용.zip",
+ "zip_sha256": "6271491c91dae4795ce210da2b4c4b64f66459f09e0589155792f38d82db407f",
+ "inner": "",
+ "files": [
+  {
+   "source": "01_design/ARAE_STAY_05_v1.0_승인_HTML.html",
+   "path": "01_design/ARAE_STAY_05_v1.0_승인_HTML.html",
+   "kind": "text",
+   "sha256": "22248895aaf7de7379604db2bb968ca679ff581f4ef674ad3f2fa357403937da",
+   "bytes": 32324
+  },
+  {
+   "source": "01_design/article_shell.html",
+   "path": "01_design/article_shell.html",
+   "kind": "text",
+   "sha256": "709f7962c62c6f5e8cb7282ca6881910bcff39658acc502475bea72ad731be4e",
+   "bytes": 3965
+  },
+  {
+   "source": "01_design/fragments.json",
+   "path": "01_design/fragments.json",
+   "kind": "text",
+   "sha256": "7f7633935150bbf98504d5981fd0eea84d581c69d411a26a5f88dc958ec7b85d",
+   "bytes": 12467
+  },
+  {
+   "source": "02_prompt/BLOG_LAB_숙소리뷰_질의응답_v0.1.xlsx",
+   "path": "02_prompt/BLOG_LAB_숙소리뷰_질의응답_v0.1.xlsx",
+   "kind": "template",
+   "sha256": "dc2058df94767f968932533d7bcb9b8794eb845f12a5bf1dcc67c5981dc194b8",
+   "bytes": 7513
+  },
+  {
+   "source": "02_prompt/input_and_data_spec.md",
+   "path": "02_prompt/input_and_data_spec.md",
+   "kind": "text",
+   "sha256": "34305a538d567e75de93a8537ff44209732734be36381f263ce3dff45f8f791e",
+   "bytes": 1724
+  },
+  {
+   "source": "02_prompt/production_prompt.txt",
+   "path": "02_prompt/production_prompt.txt",
+   "kind": "text",
+   "sha256": "23e103c1126cb796272988f97b859a83ba0ce7ccd61fb9c1be4de0377d402238",
+   "bytes": 4938
+  },
+  {
+   "source": "02_prompt/question_schema_27.json",
+   "path": "02_prompt/question_schema_27.json",
+   "kind": "text",
+   "sha256": "d9a8c2b283452811978bec709c01949546fbc563f61ff6fb385ede175400981b",
+   "bytes": 6293
+  },
+  {
+   "source": "03_data/example_demo.json",
+   "path": "03_data/example_demo.json",
+   "kind": "text",
+   "sha256": "110f7c0fc9db66ee0beb8520c03e1952a312f58e01a26e3ba354f3ef1da55257",
+   "bytes": 4438
+  },
+  {
+   "source": "03_data/render.py",
+   "path": "reference/render.py.txt",
+   "kind": "reference_code",
+   "sha256": "fe47742170881328b4be9c9c5924af9173eb7a9dc50a01578c1f14577e21495f",
+   "bytes": 4493
+  },
+  {
+   "source": "03_data/rendered_demo.html",
+   "path": "03_data/rendered_demo.html",
+   "kind": "text",
+   "sha256": "1e04bdce7cf60029e9677cc8f77bd2a8821f362a377b8c006d91c8ef94006c89",
+   "bytes": 31988
+  },
+  {
+   "source": "03_data/rendered_demo.txt",
+   "path": "03_data/rendered_demo.txt",
+   "kind": "text",
+   "sha256": "d0c0d70bbe3b3e539de2158b2fbf23eaa2eb74584801544f12ba1586cb068d06",
+   "bytes": 2649
+  },
+  {
+   "source": "04_reference/ARAE_STAY_05_빈_레이아웃.svg",
+   "path": "04_reference/ARAE_STAY_05_빈_레이아웃.svg",
+   "kind": "text",
+   "sha256": "56d3e3ef776970ed8645f5c0aa54670f3082800b6fedba75a1f0319f374402a7",
+   "bytes": 2158
+  },
+  {
+   "source": "04_reference/ARAE_STAY_05_승인_썸네일.webp",
+   "path": "04_reference/ARAE_STAY_05_승인_썸네일.webp",
+   "kind": "asset",
+   "sha256": "54acc0368a548abbdb51513083ee1301f8494785a6dae5f53d68434d7ced99b6",
+   "bytes": 172990
+  },
+  {
+   "source": "04_reference/KakaoTalk_20261127_205508352_04.webp",
+   "path": "04_reference/KakaoTalk_20261127_205508352_04.webp",
+   "kind": "asset",
+   "sha256": "e09d62bb76ad2610b8b483af0422bd6bf6f366d2519f7ce211ab9a3ad56a8eb5",
+   "bytes": 281446
+  },
+  {
+   "source": "04_reference/KakaoTalk_20261127_205508352_08.webp",
+   "path": "04_reference/KakaoTalk_20261127_205508352_08.webp",
+   "kind": "asset",
+   "sha256": "3dafffa557af009914134efaccb9f73ffe559d3531976afc8cc484ffb736c7d2",
+   "bytes": 413662
+  },
+  {
+   "source": "04_reference/썸네일_제작_및_폰트_기준.md",
+   "path": "04_reference/썸네일_제작_및_폰트_기준.md",
+   "kind": "text",
+   "sha256": "635aecf835fee07f6bcd10fd3056896b99c13af415420f12311de0e31c40d2d4",
+   "bytes": 2205
+  },
+  {
+   "source": "05_validation/QA_and_integration.md",
+   "path": "05_validation/QA_and_integration.md",
+   "kind": "text",
+   "sha256": "8c338f206dff6dde3b636d9b723201a160d636e67bfb9ea491eb0cdf89efc62a",
+   "bytes": 1887
+  },
+  {
+   "source": "05_validation/test_results.txt",
+   "path": "05_validation/test_results.txt",
+   "kind": "text",
+   "sha256": "5b09fcef44fa995d956c2339670eb91423c5ca61f4aedf68895539afe2ae5ca2",
+   "bytes": 1353
+  },
+  {
+   "source": "README.md",
+   "path": "README.md",
+   "kind": "text",
+   "sha256": "c3aaa89f8219131888a3eb62295b3a94727d17be9698d73ba46c9368ec9a3b4b",
+   "bytes": 920
+  }
+ ]
+}

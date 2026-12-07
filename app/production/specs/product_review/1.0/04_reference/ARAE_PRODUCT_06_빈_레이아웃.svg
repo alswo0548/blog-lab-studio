@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1248" height="1248" viewBox="0 0 1248 1248">
+<title>아래 BLOG 제품 리뷰 빈 레이아웃 v0.1</title>
+<desc>승인 이미지 기반 재구성. 실제 사진은 원본을 비율 유지하여 배치. 글자와 색상만 교체. 예시 색상은 제품 대표색 #C75123.</desc>
+<defs><linearGradient id="photoFade" x1="0" x2="1"><stop offset="0" stop-color="#b5b5b5"/><stop offset="1" stop-color="#919191"/></linearGradient><filter id="shadow"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-opacity=".14"/></filter></defs>
+<rect width="1248" height="1248" fill="url(#photoFade)"/>
+<!-- Background represents the single actual photo, not a second image. -->
+<g font-family="Pretendard, sans-serif" font-size="28" font-weight="300" letter-spacing="8" fill="#382B22">
+<text x="55" y="74">PRODUCT</text><text x="1194" y="74" text-anchor="end">REVIEW</text></g>
+<path d="M262 65 H1010" stroke="#fff" stroke-width="2"/>
+<rect x="20" y="20" width="1208" height="1208" rx="28" fill="none" stroke="#fff" stroke-width="4"/>
+<g transform="rotate(-3 290 295)" filter="url(#shadow)"><rect x="57" y="253" width="457" height="84" fill="#F5E8CF"/><text x="285" y="307" font-family="Pretendard, sans-serif" font-weight="700" font-size="40" fill="#382B22" text-anchor="middle">구매 · 사용 이유</text></g>
+<text x="55" y="549" font-family="Pretendard, sans-serif" font-size="140" font-weight="900" fill="#382B22" stroke="#fff" stroke-width="13" paint-order="stroke fill">브랜드</text>
+<path d="M60 580 L545 562 L520 686 L35 701 Z" fill="#C75123"/>
+<text x="70" y="668" font-family="Pretendard, sans-serif" font-size="78" font-weight="800" fill="#fff">제품 이름</text>
+<text x="68" y="770" font-family="Pretendard, sans-serif" font-size="48" font-weight="700" fill="#382B22" stroke="#fff" stroke-width="7" paint-order="stroke fill">제품 사용 후기</text>
+<path d="M71 799 H211" stroke="#C75123" stroke-width="7"/>
+<text x="907" y="630" font-family="Pretendard, sans-serif" font-size="25" fill="#fff" text-anchor="middle" opacity=".8">실제 제품 사진 영역</text>
+<rect x="42" y="1157" width="1164" height="50" rx="15" fill="#C75123" stroke="#fff" stroke-width="2"/>
+<g font-family="Pretendard, sans-serif" font-size="25" font-weight="300" letter-spacing="6" fill="#fff"><text x="65" y="1191">ITEM / REVIEW</text><text x="1182" y="1191" text-anchor="end">ARAE BLOG</text></g>
+</svg>

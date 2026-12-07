@@ -1,0 +1,156 @@
+{
+ "category": "daily",
+ "version": "1.0",
+ "zip": "ARAE_DAILY_07_v1.0_Claude_전달용.zip",
+ "zip_sha256": "37a7fa38fc21b7bc761f35b84de5634730451453569e84fb9b864cad362a8b30",
+ "inner": "ARAE_DAILY_07_v1.0",
+ "files": [
+  {
+   "source": "01_design/A_copy.js",
+   "path": "01_design/A_copy.js",
+   "kind": "text",
+   "sha256": "81851c26cf40b44c12a0691505fc58a28c535a3c1d01c78ab25a414d22a44e4c",
+   "bytes": 1634
+  },
+  {
+   "source": "01_design/ARAE_DAILY_07_v0.2_서식복사_테스트.html",
+   "path": "01_design/ARAE_DAILY_07_v0.2_서식복사_테스트.html",
+   "kind": "text",
+   "sha256": "db490d4f771a8a1a625d9cb11bcdcf7ce2ddd11ec2e6837507f8ecb6ea8dcf53",
+   "bytes": 20310
+  },
+  {
+   "source": "01_design/article_shell.html",
+   "path": "01_design/article_shell.html",
+   "kind": "text",
+   "sha256": "3491aa15ede60862d9648bfd91c42b1a8c530328048e4665866c457ed98f7eec",
+   "bytes": 3963
+  },
+  {
+   "source": "01_design/fragments.json",
+   "path": "01_design/fragments.json",
+   "kind": "text",
+   "sha256": "e791cbe97bf740ef8d522d70b28230d157b2b7302454ba062517064b4dd9b35e",
+   "bytes": 6788
+  },
+  {
+   "source": "02_prompt/input_and_data_spec.md",
+   "path": "02_prompt/input_and_data_spec.md",
+   "kind": "text",
+   "sha256": "5d6899dcdc9dc4526ff9d79b488131a84d0884aa5a3185b8328fe2d22f0d742d",
+   "bytes": 3210
+  },
+  {
+   "source": "02_prompt/production_prompt.txt",
+   "path": "02_prompt/production_prompt.txt",
+   "kind": "text",
+   "sha256": "7f4ab10bdbf01a294ea0a747493ee1abe4af6b3b282e2ebc7a1b4f229a3136fe",
+   "bytes": 3167
+  },
+  {
+   "source": "02_prompt/전체_10개_카테고리_공통_실제원고_제작기준.txt",
+   "path": "02_prompt/전체_10개_카테고리_공통_실제원고_제작기준.txt",
+   "kind": "text",
+   "sha256": "6a4eae6e63a35a4b52150585f6a3895118738e174826cfd47fc080703ed3ec93",
+   "bytes": 1606
+  },
+  {
+   "source": "03_data/example_demo.json",
+   "path": "03_data/example_demo.json",
+   "kind": "text",
+   "sha256": "47280bb14841ef71893fb80a34e7ba2d909a5d8d08fa811ece218e5a82542c6a",
+   "bytes": 4040
+  },
+  {
+   "source": "03_data/input_demo.json",
+   "path": "03_data/input_demo.json",
+   "kind": "text",
+   "sha256": "37eb2ba1058b5c834c9cf2daeb30192e3dcd78a61ba98a82c4ab776911c83f50",
+   "bytes": 571
+  },
+  {
+   "source": "03_data/render.py",
+   "path": "reference/render.py.txt",
+   "kind": "reference_code",
+   "sha256": "d1f7b61ca086f5c4ccf5825c63fa503f157394bc2c915d61af117aef5db60a4e",
+   "bytes": 7685
+  },
+  {
+   "source": "03_data/rendered_demo.html",
+   "path": "03_data/rendered_demo.html",
+   "kind": "text",
+   "sha256": "38e48ae5614ba7827e1c103edd9d27ca5cd825fbf9bb76583865910ba1731faf",
+   "bytes": 20330
+  },
+  {
+   "source": "03_data/rendered_demo.txt",
+   "path": "03_data/rendered_demo.txt",
+   "kind": "text",
+   "sha256": "4f6866bea7475b82b2e0f253155616ca40f3e155ae1defc775ed99452f2b85ac",
+   "bytes": 2046
+  },
+  {
+   "source": "04_reference/KakaoTalk_20261127_213447899_03.webp",
+   "path": "04_reference/KakaoTalk_20261127_213447899_03.webp",
+   "kind": "asset",
+   "sha256": "2a09fced7564b07f4e04e38e997cd72314f92f53c950d183a9ec1632131e56a5",
+   "bytes": 330164
+  },
+  {
+   "source": "04_reference/render_thumbnail.py",
+   "path": "reference/render_thumbnail.py.txt",
+   "kind": "reference_code",
+   "sha256": "ce1c30514601bfed3ae8229ab36ddc37c130f1ed3d2e0021181f7f09f5531339",
+   "bytes": 3571
+  },
+  {
+   "source": "04_reference/빈_레이아웃_B.png",
+   "path": "04_reference/빈_레이아웃_B.png",
+   "kind": "asset",
+   "sha256": "11512fdc2cd0c4d142e3e0d55deca44f1b145e6c8b4c0ba480489d2c265c128c",
+   "bytes": 550716
+  },
+  {
+   "source": "04_reference/승인_썸네일_B.png",
+   "path": "04_reference/승인_썸네일_B.png",
+   "kind": "asset",
+   "sha256": "d07b7c31e2bdaef526d32e9940d9863a929fc62b6253335e0386ff8907a9ea8a",
+   "bytes": 1685704
+  },
+  {
+   "source": "04_reference/썸네일_및_폰트_설치_명세.md",
+   "path": "04_reference/썸네일_및_폰트_설치_명세.md",
+   "kind": "text",
+   "sha256": "0336b2a0d38d621bb9ffb1157edb78cff86932afcd62cca136263154a0789a74",
+   "bytes": 3299
+  },
+  {
+   "source": "05_validation/Notion_기록용.md",
+   "path": "05_validation/Notion_기록용.md",
+   "kind": "text",
+   "sha256": "4c2f0c44340f64c12877bdf8ab4309429794cb84011b7fd7d2a10bac0411665d",
+   "bytes": 923
+  },
+  {
+   "source": "05_validation/QA_and_integration.md",
+   "path": "05_validation/QA_and_integration.md",
+   "kind": "text",
+   "sha256": "21a8e0c15ec20ad7dafc2c1b8fbdee650d279fed4182e6192cd430df770b4170",
+   "bytes": 1826
+  },
+  {
+   "source": "05_validation/test_results.txt",
+   "path": "05_validation/test_results.txt",
+   "kind": "text",
+   "sha256": "4eece4d0fa9187e0e0ba9b4a09e2e1cba5a032fd206669cb60bf1b223e7fbeb2",
+   "bytes": 1697
+  },
+  {
+   "source": "README.md",
+   "path": "README.md",
+   "kind": "text",
+   "sha256": "571aca8745d12be4a9a41e4b0e586c750b74339362335598de058ee5e7b172ce",
+   "bytes": 1383
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+# AI 관련정보 자유 입력 및 데이터 계약
+토요일 09:00 KST부터 주간 뉴스 제작 버튼 활성화
+입력: category, series_id, project_id(08/10 선택/필수), files[{relative_path, sha256, kind, read_status}], free_text, main_keyword(optional), existing_posts[{id,title,topic_id,aliases,angle,project_id,source_refs,status}]. 09는 week_id, period_start, cutoff, optional_notes. 
+후보 목록: candidate_id, topic_id, title, question, evidence_refs, overlap_post_ids, novelty_reason, verification_status, selected. 미작성 후보만 기본 노출; 게시 이력 불완전 시 미작성 확정 대신 확인 필요. 사용자 선택 후 job_id 생성, 기존 작업보관함 연동. 출력 JSON example_demo.json 형식 참조, production 상태에는 원고 근거/미디어 매니페스트/검증 결과 추가. 사용자 자유 메모와 실제 원본의 출처 분리.
+# 주간 버튼 상태 / 운영 계약 (제안 기본값)
+Asia/Seoul, 매주 토요일 09:00 KST 기준. 기준시각 R=현재시각 이하 가장 최근 토요일 09:00; 주간 구간 [R-7일,R), 다음 주는 R+7일. PC 날짜만 보지 않고 timezone-aware 시각 사용. 해당 R에 성공한 작업이 없으면 제작 가능, 실행 중이면 비활성, 성공/최종 검수 완료면 다음 기준시각까지 비활성. 실패/취소는 동일 주차 작업 재시도 가능(이전 실패 산출물 보존). 주차 이전 클릭 누락은 자동 소급 실행하지 않고 가장 최근 주차만 제공. 사용자가 원한다면 나중에 수동 과거회차 기능 별도 설계. 생성 완료와 게시 완료를 구분. 주차 ID는 기준시각의 YYYY-MM-DD. 재시작/동시 클릭/두 프로세스에서도 동일 주차 중복 생성 금지: DB UNIQUE(category, week_id), 트랜잭션으로 상태 claim, 실행 ID와 heartbeat/만료 lease, 만료 시 복구 확인 후 재개. 시스템 시계 변경 시 이미 완료한 week_id를 다시 생성하지 않음. 최종 ZIP·원고·이미지 검증 성공 후 성공 처리; DB 및 파일 상태 불일치시 복구 상태. 버튼 옆에 기간·다음 활성 시각·실패 사유 표시. 새 주차 도래해도 이전 실행은 유지하며 별도 주차 작업으로 분리. 기존 Work 예약은 앱 실사용 검증 후 사용자가 전환을 승인할 때만 중지; 지금은 변경 금지.

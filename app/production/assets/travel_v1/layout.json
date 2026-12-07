@@ -1,0 +1,97 @@
+{
+  "version": "travel-overlay-v1",
+  "size": 1536,
+  "source": "references/001_국내여행/여행 블로그글 썸네일 레이아웃.png",
+  "photo_slots": {
+    "top_left": [
+      0,
+      0,
+      768,
+      820
+    ],
+    "top_right": [
+      768,
+      0,
+      1536,
+      820
+    ],
+    "bottom": [
+      0,
+      820,
+      1536,
+      1536
+    ]
+  },
+  "head_line": {
+    "x0": 255,
+    "y0": 68,
+    "x1_max": 1296,
+    "profile_vs_gray": [
+      0.0,
+      0.0,
+      3.0,
+      -12.0,
+      83.0,
+      136.0,
+      92.0,
+      -11.0,
+      2.0,
+      0.0,
+      0.0
+    ]
+  },
+  "region_label": {
+    "right": 1471,
+    "baseline": 84,
+    "approved_text": "MOKPO"
+  },
+  "lettering": {
+    "region": {
+      "file": "lettering/지역명_목포.png",
+      "text": "목포",
+      "box": [
+        509,
+        543,
+        517,
+        373
+      ],
+      "center": [
+        767.5,
+        729.5
+      ],
+      "glyph_box": [
+        512,
+        546,
+        500,
+        312
+      ]
+    },
+    "subtitle": {
+      "file": "lettering/부제_1박 2일.png",
+      "text": "1박 2일",
+      "box": [
+        620,
+        814,
+        297,
+        103
+      ],
+      "center": [
+        768.5,
+        865.5
+      ],
+      "glyph_box": [
+        621,
+        815,
+        293,
+        101
+      ]
+    }
+  },
+  "reconstruction_diff": {
+    "max": 18.0,
+    "mean": 0.0228,
+    "over_8": 830,
+    "over_24": 0,
+    "pixels": 2340625
+  }
+}

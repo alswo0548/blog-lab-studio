@@ -1,0 +1,61 @@
+{
+ "source_xlsx": null,
+ "guide": [
+  "주간 AI 뉴스 — 정형 질문지 없이 자유 입력(스펙 v1.0 input_and_data_spec.md)"
+ ],
+ "sheets": [
+  {
+   "name": "기록",
+   "title": "주간 AI 뉴스",
+   "repeat_group": null,
+   "repeat_index": null,
+   "blocks": [
+    {
+     "type": "note",
+     "text": "학습·개발 자료(문서·코드·캡처)는 ‘사진·영상’ 단계나 자료 폴더로 넣습니다. 자유 메모와 실제 자료의 출처는 구분해 기록됩니다."
+    },
+    {
+     "type": "note",
+     "text": "주간 뉴스는 토요일 09:00(한국 시간)부터 이번 주차 작업을 만들 수 있습니다. 주차·기간은 앱이 정합니다."
+    },
+    {
+     "type": "question",
+     "cell": "C3",
+     "no": "1",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "이번 주에 꼭 다룰 소식이나 제외할 소식이 있나요?",
+     "help": "링크·메모. 비우면 기간 안의 주요 소식을 찾습니다."
+    },
+    {
+     "type": "question",
+     "cell": "C4",
+     "no": "2",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "참고할 메모가 있나요?",
+     "help": "선택 메모(optional_notes)"
+    },
+    {
+     "type": "question",
+     "cell": "C5",
+     "no": "3",
+     "kind": "선택",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "메인 검색 키워드가 있나요?",
+     "help": "게시물당 1개. 비우면 추천합니다."
+    }
+   ]
+  }
+ ],
+ "spec_id": "ai_info@1.0",
+ "compat": {
+  "base": null,
+  "missing": [],
+  "changed": [],
+  "added": []
+ }
+}

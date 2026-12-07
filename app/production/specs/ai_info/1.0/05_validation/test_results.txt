@@ -1,0 +1,13 @@
+test_copy (__main__.T.test_copy) ... ok
+test_duplicate_media (__main__.T.test_duplicate_media) ... ok
+test_greeting (__main__.T.test_greeting) ... ok
+test_highlight (__main__.T.test_highlight) ... ok
+test_keyword (__main__.T.test_keyword) ... ok
+test_source (__main__.T.test_source) ... ok
+test_valid (__main__.T.test_valid) ... ok
+test_week (__main__.T.test_week) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK

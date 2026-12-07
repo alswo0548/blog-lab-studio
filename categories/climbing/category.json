@@ -1,0 +1,86 @@
+{
+  "name": "클라이밍",
+  "order": 4,
+  "icon": "🧗",
+  "color": "#c8794a",
+  "description": "클라이밍장 리뷰 · 사진 중심 썸네일",
+  "references": {
+    "dir": "references/004_클라이밍",
+    "thumbnail_example": "클라이밍 블로그글 썸네일 예시.png",
+    "thumbnail_layout": "클라이밍 블로그글 썸네일 레이아웃.png"
+  },
+  "title_format": "[지역 클라이밍] 정확한 암장명·지점명 – 이번 방문의 핵심 경험",
+  "multi_part": false,
+  "review": {
+    "title_bracket": true,
+    "greeting_lines": 2,
+    "greeting_keyword": "아래입니다",
+    "intro_tags": 5,
+    "max_lines_after_media": 6,
+    "pick_heading": "🎧 오늘의 아래 PICK",
+    "bottom_tags_last": true,
+    "oneliner_heading": "🧗 아래의 한줄평",
+    "max_line_chars": null,
+    "require_bold": true,
+    "media_markers": [
+      "사진",
+      "GIF",
+      "영상"
+    ]
+  },
+  "thumbnail": {
+    "template": "climbing",
+    "fonts": {
+      "name": {
+        "label": "암장명",
+        "candidates": [
+          "Gowun Batang",
+          "Nanum Myeongjo",
+          "Song Myung",
+          "Noto Serif KR"
+        ]
+      },
+      "info": {
+        "label": "주소·한 줄 문구",
+        "candidates": [
+          "Gowun Batang",
+          "Nanum Myeongjo",
+          "Noto Serif KR"
+        ]
+      }
+    },
+    "fields": [
+      {
+        "key": "name",
+        "label": "암장 이름 (우상단)",
+        "hint": "정확한 이름 · 지점은 확인된 경우만",
+        "max": 16
+      },
+      {
+        "key": "address",
+        "label": "주소 한 줄 (우하단)",
+        "hint": "확인된 주소만 · 예: 이태원동 127-3 · 지하 2층",
+        "max": 30
+      },
+      {
+        "key": "phrase",
+        "label": "한 줄 문구 (우하단)",
+        "hint": "이번 답변에서 뽑은 짧은 문구",
+        "max": 22
+      }
+    ],
+    "slots": [
+      {
+        "key": "main",
+        "label": "로고 포함 정방향 사진 (1:1)"
+      }
+    ]
+  },
+  "id": "climbing",
+  "status": "active",
+  "files": {
+    "questions": "questions.json",
+    "prompt": "prompt.txt",
+    "example": "example.txt"
+  }
+}

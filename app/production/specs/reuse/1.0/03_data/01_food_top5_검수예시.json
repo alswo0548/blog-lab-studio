@@ -1,0 +1,221 @@
+{
+  "is_demo": true,
+  "type": "01_food_top5",
+  "title": "부산맛집 TOP5 · 메뉴와 추천 포인트 한눈에 보기",
+  "main_keyword": "부산맛집",
+  "main_keyword_source": "demo",
+  "source_posts": [],
+  "target_count": 5,
+  "count_change_approved": false,
+  "candidate_review_approved": false,
+  "period": null,
+  "greeting": [
+    "안녕하세요!",
+    "아래입니다."
+  ],
+  "intro": [
+    "부산맛집 관련 기록을 바탕으로",
+    "이번에는 목적에 맞는 내용을",
+    "한눈에 비교할 수 있게 정리해요."
+  ],
+  "hero_filename": "[대표사진 선택 예정]",
+  "thumbnail_filename": "[재사용 썸네일 선택 예정]",
+  "title_candidates": [
+    {
+      "title": "부산맛집 TOP5 · 메뉴와 추천 포인트 한눈에 보기",
+      "reason": "추천 목록의 핵심을 쉽게 전달"
+    },
+    {
+      "title": "부산맛집 TOP5 · 놓치기 아쉬운 포인트",
+      "reason": "실제 추천 이유 중심"
+    },
+    {
+      "title": "부산맛집 TOP5 · 방문 전에 보는 정리",
+      "reason": "방문 전 검색 의도"
+    },
+    {
+      "title": "부산맛집 TOP5 · 기록으로 정리한 추천",
+      "reason": "원본 방문 기록 연결"
+    },
+    {
+      "title": "부산맛집 TOP5 · 알아두면 좋은 정보",
+      "reason": "실용 정보 중심"
+    }
+  ],
+  "items": [
+    {
+      "id": "item_1",
+      "name": "맛집 후보 A",
+      "summary": "맛과 식감 중심의 추천",
+      "basis": "demo",
+      "source_ids": [],
+      "evidence": [],
+      "media": [
+        {
+          "role": "실제 사진",
+          "filename": "뭉티기.webp",
+          "source_id": null,
+          "kind": "real"
+        }
+      ],
+      "lines": [
+        "부산맛집 추천 후보를 소개해요.",
+        "대표 메뉴 A를 중심으로 살펴보고",
+        "맛과 식감 중심의 추천을 확인해요.",
+        "방문 당시 기록에서 확인한",
+        "경험과 추천 이유를 담는 자리예요."
+      ],
+      "highlight": "맛과 식감 중심의 추천",
+      "source_links": [],
+      "facts": {
+        "대표 메뉴": "대표 메뉴 A",
+        "추천 기준": "확인 예정"
+      }
+    },
+    {
+      "id": "item_2",
+      "name": "맛집 후보 B",
+      "summary": "든든한 식사에 어울리는 구성",
+      "basis": "demo",
+      "source_ids": [],
+      "evidence": [],
+      "media": [
+        {
+          "role": "실제 사진",
+          "filename": "얼큰순대국.webp",
+          "source_id": null,
+          "kind": "real"
+        }
+      ],
+      "lines": [
+        "두 번째 맛집의 특징을 정리해요.",
+        "대표 메뉴 B를 중심으로 살펴보고",
+        "든든한 식사에 어울리는 구성을 확인해요.",
+        "방문 당시 기록에서 확인한",
+        "경험과 추천 이유를 담는 자리예요."
+      ],
+      "highlight": "든든한 식사에 어울리는 구성",
+      "source_links": [],
+      "facts": {
+        "대표 메뉴": "대표 메뉴 B",
+        "추천 기준": "확인 예정"
+      }
+    },
+    {
+      "id": "item_3",
+      "name": "맛집 후보 C",
+      "summary": "함께 먹기 좋은 메뉴",
+      "basis": "demo",
+      "source_ids": [],
+      "evidence": [],
+      "media": [
+        {
+          "role": "실제 사진",
+          "filename": "먹기 직전!.webp",
+          "source_id": null,
+          "kind": "real"
+        }
+      ],
+      "lines": [
+        "세 번째 맛집의 특징을 정리해요.",
+        "대표 메뉴 C를 중심으로 살펴보고",
+        "함께 먹기 좋은 메뉴을 확인해요.",
+        "방문 당시 기록에서 확인한",
+        "경험과 추천 이유를 담는 자리예요."
+      ],
+      "highlight": "함께 먹기 좋은 메뉴",
+      "source_links": [],
+      "facts": {
+        "대표 메뉴": "대표 메뉴 C",
+        "추천 기준": "확인 예정"
+      }
+    },
+    {
+      "id": "item_4",
+      "name": "맛집 후보 D",
+      "summary": "부담 없이 즐기는 한 끼",
+      "basis": "demo",
+      "source_ids": [],
+      "evidence": [],
+      "media": [
+        {
+          "role": "실제 사진",
+          "filename": "고기 만두국_썸네일후보.webp",
+          "source_id": null,
+          "kind": "real"
+        }
+      ],
+      "lines": [
+        "네 번째 맛집의 특징을 정리해요.",
+        "대표 메뉴 D를 중심으로 살펴보고",
+        "부담 없이 즐기는 한 끼을 확인해요.",
+        "방문 당시 기록에서 확인한",
+        "경험과 추천 이유를 담는 자리예요."
+      ],
+      "highlight": "부담 없이 즐기는 한 끼",
+      "source_links": [],
+      "facts": {
+        "대표 메뉴": "대표 메뉴 D",
+        "추천 기준": "확인 예정"
+      }
+    },
+    {
+      "id": "item_5",
+      "name": "맛집 후보 E",
+      "summary": "다시 찾고 싶은 이유",
+      "basis": "demo",
+      "source_ids": [],
+      "evidence": [],
+      "media": [
+        {
+          "role": "실제 사진",
+          "filename": "고기세팅_썸네일후보.webp",
+          "source_id": null,
+          "kind": "real"
+        }
+      ],
+      "lines": [
+        "다섯 번째 맛집의 특징을 정리해요.",
+        "대표 메뉴 E를 중심으로 살펴보고",
+        "다시 찾고 싶은 이유을 확인해요.",
+        "방문 당시 기록에서 확인한",
+        "경험과 추천 이유를 담는 자리예요."
+      ],
+      "highlight": "다시 찾고 싶은 이유",
+      "source_links": [],
+      "facts": {
+        "대표 메뉴": "대표 메뉴 E",
+        "추천 기준": "확인 예정"
+      }
+    }
+  ],
+  "closing": {
+    "lines": [
+      "추천 기준에 맞는 경험을 모아",
+      "한 번 더 정리해 보는 글이에요.",
+      "원본 후기에서 자세한 내용을",
+      "확인할 수 있도록 연결해요.",
+      "다음 일정에 도움이 되길 바라요."
+    ],
+    "highlight": "추천 기준에 맞는 경험",
+    "media": []
+  },
+  "verdict": [
+    "실제 경험을 모아 전하는 추천."
+  ],
+  "music": {
+    "track": "[실제 추천곡 선택 예정]",
+    "reason": "원고와 어울리는 곡을 고른 뒤 입력"
+  },
+  "tags": [
+    "#부산맛집",
+    "#아래BLOG",
+    "#추천정보"
+  ],
+  "hero_media": {
+    "kind": "real",
+    "role": "실제 사진",
+    "filename": "[대표사진 선택 예정]",
+    "source_id": null
+  }
+}

@@ -1,0 +1,573 @@
+{
+  "version": "1.0",
+  "sheet": "클라이밍질문지",
+  "questions": [
+    {
+      "id": 1,
+      "requirement": "필수",
+      "input_type": "짧은 답변",
+      "question": "클라이밍장의 정확한 이름은 무엇인가요?",
+      "guide": "간판·지도에 적힌 정식 이름. 지점명은 다음 칸에 적습니다.",
+      "answer_cell": "E8"
+    },
+    {
+      "id": 2,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "지점명과 제목·태그에 쓸 지역명은?",
+      "guide": "지점이 없으면 없음. 지역은 시·구·동 등 실제 위치만. 하단에 #지역명놀거리 #지역명가볼만한곳으로 활용합니다.",
+      "answer_cell": "E9"
+    },
+    {
+      "id": 3,
+      "requirement": "필수",
+      "input_type": "짧은 답변",
+      "question": "정확한 주소와 층수는?",
+      "guide": "썸네일·위치 안내에 사용합니다. 모르면 미확인이라고 적습니다.",
+      "answer_cell": "E10"
+    },
+    {
+      "id": 4,
+      "requirement": "필수",
+      "input_type": "날짜",
+      "question": "방문 날짜는 언제인가요?",
+      "guide": "예: 2026-10-04. 정확하지 않으면 비워 두고 다음 칸에 기억나는 범위만.",
+      "answer_cell": "E11"
+    },
+    {
+      "id": 5,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "방문 시간대와 대략적인 운동 시간은?",
+      "guide": "예: 일요일 오후 / 약 2시간. 혼잡도는 이 시간대 기준으로 씁니다.",
+      "answer_cell": "E12"
+    },
+    {
+      "id": 6,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "누구와 몇 명이 방문했나요?",
+      "guide": "혼자 또는 공개해도 되는 호칭과 인원. 실명은 불필요합니다.",
+      "answer_cell": "E13"
+    },
+    {
+      "id": 7,
+      "requirement": "선택",
+      "input_type": "선택형",
+      "question": "첫 방문인가요, 재방문인가요?",
+      "guide": "예전 경험은 이번 방문과 구분합니다.",
+      "answer_cell": "E14"
+    },
+    {
+      "id": 8,
+      "requirement": "필수",
+      "input_type": "짧은 답변",
+      "question": "이 암장을 선택한 이유는 무엇인가요?",
+      "guide": "알게 된 계기·기대·방문 목적 중 핵심만. TMI에서 다시 적지 않아도 됩니다.",
+      "answer_cell": "E15"
+    },
+    {
+      "id": 9,
+      "requirement": "필수",
+      "input_type": "선택형",
+      "question": "결제·초대·협찬·제공 여부는?",
+      "guide": "일부 제공이나 기타의 상세 내용은 다음 칸에 적습니다.",
+      "answer_cell": "E16"
+    },
+    {
+      "id": 10,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "결제·제공 범위의 추가 설명이 있나요?",
+      "guide": "입장권만 제공 / 대여료는 직접 결제 등 해당할 때만.",
+      "answer_cell": "E17"
+    },
+    {
+      "id": 11,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "확인한 영업시간·휴무는?",
+      "guide": "방문 당시 확인한 정보인지 현재 공식 안내인지 구분해주세요.",
+      "answer_cell": "E18"
+    },
+    {
+      "id": 12,
+      "requirement": "선택",
+      "input_type": "링크",
+      "question": "지도·플레이스 링크가 있나요?",
+      "guide": "해당 지점의 실제 URL. 모르면 비워도 됩니다.",
+      "answer_cell": "E19"
+    },
+    {
+      "id": 13,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "전화번호·공식 SNS 또는 확인할 정보는?",
+      "guide": "알고 있는 공식 연락처/URL, 별도 확인을 원하는 항목만.",
+      "answer_cell": "E20"
+    },
+    {
+      "id": 14,
+      "requirement": "필수",
+      "input_type": "숫자(원)",
+      "question": "일일 이용권 가격은 얼마인가요?",
+      "guide": "숫자만 입력. 예: 25000. 모르면 빈칸. 다음 칸에 정가·할인 여부를 씁니다.",
+      "answer_cell": "E22"
+    },
+    {
+      "id": 15,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "가격의 기준과 실제 결제 조건은?",
+      "guide": "일일권 정가 / 할인 결제 / 이용권 종류·이용 제한. 미확인 사항도 여기에.",
+      "answer_cell": "E23"
+    },
+    {
+      "id": 16,
+      "requirement": "선택",
+      "input_type": "숫자(원)",
+      "question": "암벽화 대여료는?",
+      "guide": "숫자만 입력. 무료이면 0, 미확인이면 빈칸. 본인 장비 사용은 아래 추가 설명에.",
+      "answer_cell": "E24"
+    },
+    {
+      "id": 17,
+      "requirement": "선택",
+      "input_type": "숫자(원)",
+      "question": "초크 대여료는?",
+      "guide": "숫자만 입력. 무료이면 0, 미확인이면 빈칸.",
+      "answer_cell": "E25"
+    },
+    {
+      "id": 18,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "첫 방문 패키지·기타 대여 조건이 있나요?",
+      "guide": "가격 + 포함 품목. 별도 대여료와 중복 계산하지 않도록 구분합니다.",
+      "answer_cell": "E26"
+    },
+    {
+      "id": 19,
+      "requirement": "필수",
+      "input_type": "선택형",
+      "question": "체감상 암장 크기는 어느 정도인가요?",
+      "guide": "개인 체감 5단계. 면적의 공식 분류가 아닙니다. 판단이 어려우면 빈칸. 원고는 선택값 뒤 ✔️로 표시합니다.",
+      "answer_cell": "E28"
+    },
+    {
+      "id": 20,
+      "requirement": "필수",
+      "input_type": "짧은 답변",
+      "question": "암장 난이도 색상 순서를 쉬운 것부터 어려운 것까지 적어주세요.",
+      "guide": "예: 빨강 > 주황 > 노랑 > 초록 > 파랑 > 보라 > 검정. 해당 지점의 실제 순서·개수대로 입력. 원고에서 EASY → 색상 동그라미 → HARD로 변환합니다.",
+      "answer_cell": "E29"
+    },
+    {
+      "id": 21,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "암장 난이도 관련 메모가 있나요?",
+      "guide": "이벤트·제외 색상, 최고 단계, 공식표/제공 자료 등. 색상 외 체계라면 위 칸에 실제 단계 순서를, 여기에는 필요한 설명을 적습니다.",
+      "answer_cell": "E30"
+    },
+    {
+      "id": 22,
+      "requirement": "필수",
+      "input_type": "숫자(%)",
+      "question": "스태틱 비중은?",
+      "guide": "40처럼 0~100 숫자 입력. 주된 성향에 배분하며 없으면 0, 미확인이면 빈칸.",
+      "answer_cell": "E31"
+    },
+    {
+      "id": 23,
+      "requirement": "필수",
+      "input_type": "숫자(%)",
+      "question": "다이나믹 비중은?",
+      "guide": "60처럼 입력. 한 문제의 여러 성향을 중복 계산하지 않습니다.",
+      "answer_cell": "E32"
+    },
+    {
+      "id": 24,
+      "requirement": "필수",
+      "input_type": "숫자(%)",
+      "question": "밸런스 비중은?",
+      "guide": "없으면 0. 스태틱·다이나믹·밸런스 합계를 가급적 100으로 맞춥니다.",
+      "answer_cell": "E33"
+    },
+    {
+      "id": 25,
+      "requirement": "필수",
+      "input_type": "선택형",
+      "question": "수건이 제공되나요?",
+      "guide": "유 / 무 / 미확인 중 선택. 별도 요금·조건은 시설 항목에 적습니다. 원고 예: 유✔️ / 무.",
+      "answer_cell": "E36"
+    },
+    {
+      "id": 26,
+      "requirement": "필수",
+      "input_type": "선택형",
+      "question": "샤워실이 있나요?",
+      "guide": "유 / 무 / 미확인 중 선택. 사용감은 시설 항목에서 작성합니다. 원고 예: 유 / 무✔️.",
+      "answer_cell": "E37"
+    },
+    {
+      "id": 27,
+      "requirement": "필수",
+      "input_type": "짧은 답변",
+      "question": "주차 위치·무료 시간·요금·조건은?",
+      "guide": "자체/건물/인근 주차, 지원 시간 등. 직접 이용했는지도 구분. 모르면 미확인.",
+      "answer_cell": "E38"
+    },
+    {
+      "id": 28,
+      "requirement": "필수",
+      "input_type": "긴 답변",
+      "question": "벽 유형과 특징은 어땠나요?",
+      "guide": "슬랩·수직벽·오버행·강한 오버행·루프·높이·접근하기 쉬운 벽 중 경험한 것만.",
+      "answer_cell": "E39"
+    },
+    {
+      "id": 29,
+      "requirement": "필수",
+      "input_type": "별점",
+      "question": "개인적인 재미도는 5점 만점에 몇 점인가요?",
+      "guide": "0~5점, 0.5점 단위. 빈칸은 미평가이며 0점과 다릅니다.",
+      "answer_cell": "E40"
+    },
+    {
+      "id": 30,
+      "requirement": "필수",
+      "input_type": "짧은 답변",
+      "question": "그 별점을 준 이유와 짧은 총평은?",
+      "guide": "재미있었던 점과 아쉬웠던 점을 1~2문장. 마무리에서 반복 작성할 필요는 없습니다.",
+      "answer_cell": "E41"
+    },
+    {
+      "id": 31,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "이동수단과 실제 접근성은 어땠나요?",
+      "guide": "지하철역·출구·버스·도보 등 실제 이용한 경로. 주차 요금은 앞 답변 재사용.",
+      "answer_cell": "E43"
+    },
+    {
+      "id": 32,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "건물·입구 찾기와 첫 방문 팁은?",
+      "guide": "입구 방향·층수·엘리베이터·주차 진입 등 기억나는 팁만.",
+      "answer_cell": "E44"
+    },
+    {
+      "id": 33,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "첫 입장·등록·안내 과정에 특징이 있었나요?",
+      "guide": "예약·서약서·초보 안내·대여 절차 중 실제 경험하고 전할 만한 내용만.",
+      "answer_cell": "E45"
+    },
+    {
+      "id": 34,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "클라이밍 경력과 최근 운동 상태는?",
+      "guide": "시작한 지 얼마나 됐는지 / 쉬다 복귀 / 최근 도전 중인 문제 등.",
+      "answer_cell": "E47"
+    },
+    {
+      "id": 35,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "그날 컨디션과 목표는?",
+      "guide": "몸 상태·기분·그날 해보고 싶던 것. 완등 목표가 없어도 괜찮습니다.",
+      "answer_cell": "E48"
+    },
+    {
+      "id": 36,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "요즘 좋아하는 문제 스타일이나 무브는?",
+      "guide": "취향에 맞는 것, 자신 없지만 도전 중인 것. 방문 이유·동행은 앞 답변 재사용.",
+      "answer_cell": "E49"
+    },
+    {
+      "id": 37,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "공간의 첫인상은 어땠나요?",
+      "guide": "층고·밝기·동선·개방감. 크기 선택은 앞 답변을 사용하고 구체적인 느낌만.",
+      "answer_cell": "E51"
+    },
+    {
+      "id": 38,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "사람 수·음악·분위기는 어땠나요?",
+      "guide": "방문한 시간대의 혼잡·활기·문제 대기 등 직접 느낀 점.",
+      "answer_cell": "E52"
+    },
+    {
+      "id": 39,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "홀드·문제·난이도 표기에서 느낀 특징은?",
+      "guide": "암장 자체 색상표·세팅·취향과의 차이 등. 타 암장 등급과 임의로 같다고 보지 않기.",
+      "answer_cell": "E53"
+    },
+    {
+      "id": 40,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "초보·혼클·지인 방문에는 어떻게 느껴졌나요?",
+      "guide": "직접 관찰·경험한 분위기와 이유. 타인의 실력을 사진만으로 단정하지 않습니다.",
+      "answer_cell": "E54"
+    },
+    {
+      "id": 41,
+      "requirement": "선택",
+      "input_type": "긴 답변",
+      "question": "세족장·샤워실·수건·화장실은 어땠나요?",
+      "guide": "확인/사용한 시설별로 짧게. 유무 외에 위치·별도 요금·사용감이 있을 때만.",
+      "answer_cell": "E56"
+    },
+    {
+      "id": 42,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "탈의실·락커·신발장은 어땠나요?",
+      "guide": "잠금 방식·크기·이용 조건 등 확인한 내용만.",
+      "answer_cell": "E57"
+    },
+    {
+      "id": 43,
+      "requirement": "선택",
+      "input_type": "긴 답변",
+      "question": "휴게·스트레칭 공간, 음료·정수기 등은?",
+      "guide": "실제 사용감 또는 확인한 시설만. 사진의 내용을 일일이 다시 설명할 필요는 없습니다.",
+      "answer_cell": "E58"
+    },
+    {
+      "id": 44,
+      "requirement": "필수",
+      "input_type": "긴 답변",
+      "question": "가장 기억에 남는 문제와 에피소드는?",
+      "guide": "색상/암장 난이도 → 무브·막힌 점 → 실제 결과 → 느낌. 문제별기록을 쓰면 이 칸은 생략 가능.",
+      "answer_cell": "E60"
+    },
+    {
+      "id": 45,
+      "requirement": "선택",
+      "input_type": "긴 답변",
+      "question": "그날의 재미있는 일·의외의 특징이 있나요?",
+      "guide": "동행과 있었던 일·직접 들은 반응 등 실제 기억만. 위에서 쓴 내용은 반복하지 않습니다.",
+      "answer_cell": "E62"
+    },
+    {
+      "id": 46,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "다음에 다시 도전하거나 다르게 해보고 싶은 것은?",
+      "guide": "실패한 문제·다음 목표·재방문 때 해보고 싶은 것. 미래 계획임을 구분합니다.",
+      "answer_cell": "E63"
+    },
+    {
+      "id": 47,
+      "requirement": "선택",
+      "input_type": "선택형",
+      "question": "연결할 기존 맛집 글이 있나요?",
+      "guide": "기존 게시물 링크가 없으면 이 코너는 생략합니다.",
+      "answer_cell": "E65"
+    },
+    {
+      "id": 48,
+      "requirement": "조건부",
+      "input_type": "짧은 답변",
+      "question": "맛집 이름과 지점명은?",
+      "guide": "기존 맛집 글을 연결할 때만 작성합니다.",
+      "answer_cell": "E66"
+    },
+    {
+      "id": 49,
+      "requirement": "조건부",
+      "input_type": "짧은 답변",
+      "question": "소개 1~2문장과 대표 메뉴는?",
+      "guide": "어떤 곳인지·실제로 먹은 메뉴만 짧게. 상세 맛집 후기를 다시 쓰지 않습니다.",
+      "answer_cell": "E67"
+    },
+    {
+      "id": 50,
+      "requirement": "조건부",
+      "input_type": "링크",
+      "question": "연결할 BLOG LAB 맛집 게시물 URL은?",
+      "guide": "실제 발행한 본인 글 링크. 링크가 없으면 소개 코너 전체를 생략합니다.",
+      "answer_cell": "E68"
+    },
+    {
+      "id": 51,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "전체 방문 소감에 더하고 싶은 말은?",
+      "guide": "별점 이유와 같으면 비워도 됩니다. 가장 좋았거나 아쉬웠던 핵심만.",
+      "answer_cell": "E70"
+    },
+    {
+      "id": 52,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "어떤 취향의 사람에게 추천하거나 덜 추천하나요?",
+      "guide": "내 경험에 근거한 대상과 이유. 모두에게 추천할 필요는 없습니다.",
+      "answer_cell": "E71"
+    },
+    {
+      "id": 53,
+      "requirement": "선택",
+      "input_type": "선택형",
+      "question": "재방문 의사는?",
+      "guide": "이유·조건이 있으면 전체 소감에 함께 적습니다.",
+      "answer_cell": "E72"
+    },
+    {
+      "id": 54,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "이번 글의 메인 검색 키워드는 무엇인가요?",
+      "guide": "메인: 1개(예: 더클라임 강남점) 또는 추천받기. 추가 제목·썸네일 문구·한줄평은 별도로 기재(선택).",
+      "answer_cell": "E73"
+    },
+    {
+      "id": 55,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "마무리에 쓸 베스트 장면을 지정할까요?",
+      "guide": "원본 파일명만 적어도 충분합니다. 지정이 없으면 제공된 미디어에서 선정합니다.",
+      "answer_cell": "E74"
+    },
+    {
+      "id": 56,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "추천곡과 이유 또는 원하는 음악 분위기는?",
+      "guide": "가수 – 곡명 / 이유 1~2줄. 미정이면 추천받기 또는 직접 정할 예정.",
+      "answer_cell": "E75"
+    },
+    {
+      "id": 57,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "썸네일·대표 사진/GIF 지정 관련 추가 요청은?",
+      "guide": "대표 미디어는 별도 선택 UI 사용. 썸네일·제외·비율 관련 추가 요청만 입력. 같은 파일명 재입력 불필요.",
+      "answer_cell": "E77"
+    },
+    {
+      "id": 58,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "공개 제외·가림·피하고 싶은 표현은?",
+      "guide": "대상과 범위만. 썸네일 제외와 본문 제외를 구별해주세요.",
+      "answer_cell": "E78"
+    },
+    {
+      "id": 59,
+      "requirement": "선택",
+      "input_type": "긴 답변",
+      "question": "추가 요청·본문에서 강조할 내용이 있나요?",
+      "guide": "글 분량, 꼭 남길 경험, GIF 변환 요청 시 구간·길이 등 이번 글에 필요한 것만.",
+      "answer_cell": "E79"
+    }
+  ],
+  "problem_sheet": "문제별기록",
+  "problem_fields": [
+    {
+      "id": 1,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "어떤 문제인가요?",
+      "guide": "홀드/테이프 색상, 암장 자체 난이도, 벽 위치 등 구별되는 정보만.",
+      "answer_cell": "E9"
+    },
+    {
+      "id": 2,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "왜 이 문제를 골랐고 무엇이 기억에 남나요?",
+      "guide": "제일 재미있음 / 오래 걸림 / 예상보다 어려움 / 내 스타일 / 재도전하고 싶음 등.",
+      "answer_cell": "E10"
+    },
+    {
+      "id": 3,
+      "requirement": "선택",
+      "input_type": "긴 답변",
+      "question": "어떤 무브였고 어디서 막혔나요?",
+      "guide": "시작 → 어려웠던 동작 → 바꿔본 방법을 기억나는 범위에서만.",
+      "answer_cell": "E11"
+    },
+    {
+      "id": 4,
+      "requirement": "선택",
+      "input_type": "선택형",
+      "question": "실제 결과는?",
+      "guide": "완등 여부를 정확히 선택. 영상을 찍었다고 성공한 것으로 가정하지 않습니다.",
+      "answer_cell": "E12"
+    },
+    {
+      "id": 5,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "몇 번 시도했나요?",
+      "guide": "정확하면 숫자, 대략이면 약 5번처럼 작성. 영상 개수는 시도 횟수가 아닙니다.",
+      "answer_cell": "E13"
+    },
+    {
+      "id": 6,
+      "requirement": "선택",
+      "input_type": "긴 답변",
+      "question": "재미있던 이유·뿌듯함·아쉬움은?",
+      "guide": "완등했을 때 느낌, 실패했지만 남은 점, 동행의 실제 반응 등.",
+      "answer_cell": "E14"
+    },
+    {
+      "id": 7,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "다시 도전한다면 어떻게 해보고 싶나요?",
+      "guide": "다음 목표나 궁금한 방법. 아직 해보지 않은 경험은 계획으로만 씁니다.",
+      "answer_cell": "E15"
+    },
+    {
+      "id": 8,
+      "requirement": "선택",
+      "input_type": "짧은 답변",
+      "question": "연결할 영상이나 베스트 장면을 지정할까요?",
+      "guide": "지정할 때만 원본 파일명/필요한 구간. 비우면 파일명과 실제 장면을 보고 연결합니다.",
+      "answer_cell": "E16"
+    }
+  ],
+  "problem_blocks": {
+    "initial": 3,
+    "stride_rows": 10,
+    "repeatable": true
+  },
+  "computed_cells": [
+    "E34",
+    "E35"
+  ],
+  "keyword": {
+    "question_id": 54,
+    "mode": "user_or_ai_delegated",
+    "main_keyword": "one",
+    "extra_fields": [
+      "title_phrase",
+      "thumbnail_phrase",
+      "verdict_hint"
+    ]
+  },
+  "hero": {
+    "separate_ui": true,
+    "allowed": [
+      "photo",
+      "gif",
+      "video"
+    ],
+    "preserve_aspect_ratio": true
+  }
+}

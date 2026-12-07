@@ -1,0 +1,130 @@
+{
+  "name": "맛집",
+  "order": 3,
+  "icon": "🍽️",
+  "color": "#e0a526",
+  "description": "맛집 후기 · 붓글씨 콜라주 썸네일",
+  "references": {
+    "dir": "references/003_맛집",
+    "thumbnail_example": "맛집 블로그글 썸네일 예시.png",
+    "thumbnail_layout": "맛집 블로그글 썸네일 레이아웃.png"
+  },
+  "title_format": "[지역 맛집] 정확한 상호 – 대표 메뉴 또는 실제 경험",
+  "multi_part": false,
+  "review": {
+    "title_bracket": true,
+    "greeting_lines": 2,
+    "greeting_keyword": "아래입니다",
+    "intro_tags": 5,
+    "max_lines_after_media": 6,
+    "pick_heading": "🎧 오늘의 아래 PICK",
+    "bottom_tags_last": true,
+    "oneliner_heading": "🍽️ 아래의 한줄평",
+    "max_line_chars": null,
+    "require_bold": true,
+    "media_markers": [
+      "사진",
+      "GIF",
+      "영상"
+    ]
+  },
+  "thumbnail": {
+    "template": "restaurant",
+    "fonts": {
+      "title": {
+        "label": "상호·대표 메뉴 붓글씨",
+        "candidates": [
+          "Dokdo",
+          "East Sea Dokdo",
+          "Black Han Sans",
+          "Kirang Haerang",
+          "Do Hyeon"
+        ]
+      },
+      "sub": {
+        "label": "지역명·메뉴 캡션",
+        "candidates": [
+          "Jua",
+          "Do Hyeon",
+          "Black Han Sans",
+          "Gaegu"
+        ]
+      },
+      "sign": {
+        "label": "‘아래’ 서명",
+        "candidates": [
+          "Gaegu",
+          "Nanum Pen Script",
+          "Hi Melody"
+        ]
+      }
+    },
+    "fields": [
+      {
+        "key": "region_label",
+        "label": "지역명 (왼쪽 위)",
+        "hint": "예: 남양주 와부읍 맛집",
+        "max": 14
+      },
+      {
+        "key": "title_white",
+        "label": "상호 (흰색)",
+        "hint": "예: 진미",
+        "max": 8
+      },
+      {
+        "key": "title_yellow",
+        "label": "대표 메뉴·상호 강조 (노란색)",
+        "hint": "예: 오리숯불구이",
+        "max": 10
+      },
+      {
+        "key": "cap1",
+        "label": "왼쪽 칸 메뉴명",
+        "hint": "실제 먹은 메뉴만 · 줄바꿈 가능",
+        "max": 12
+      },
+      {
+        "key": "cap2",
+        "label": "가운데 칸 메뉴명 (대표)",
+        "hint": "",
+        "max": 12
+      },
+      {
+        "key": "cap3",
+        "label": "오른쪽 칸 메뉴명",
+        "hint": "두 줄이면 첫 줄은 흰색 보조문구",
+        "max": 12
+      }
+    ],
+    "slots": [
+      {
+        "key": "top",
+        "label": "상단 (가게 외관)"
+      },
+      {
+        "key": "bottom_left",
+        "label": "하단 왼쪽"
+      },
+      {
+        "key": "bottom_center",
+        "label": "하단 가운데 (대표 메뉴)"
+      },
+      {
+        "key": "bottom_right",
+        "label": "하단 오른쪽"
+      }
+    ],
+    "weight_boost": {
+      "title": 0.03
+    },
+    "weight_boost_note": "무료 대체 글꼴의 획 두께 보강 비율(글자 크기 대비). 0이면 보강 없음."
+  },
+  "id": "restaurant",
+  "status": "active",
+  "files": {
+    "questions": "questions.json",
+    "prompt": "prompt.txt",
+    "example": "example.txt"
+  }
+}

@@ -1,0 +1,723 @@
+{
+ "sheets": [
+  {
+   "name": "공통질문",
+   "title": "공통 질문",
+   "repeat_group": null,
+   "repeat_index": null,
+   "blocks": [
+    {
+     "type": "note",
+     "text": "게시물당 1회 입력"
+    },
+    {
+     "type": "question",
+     "cell": "E5",
+     "no": "1",
+     "kind": "필수",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "이번 글의 메인 검색 키워드는 무엇인가요?",
+     "help": "게시물당 1개. 미정이면 추천받기."
+    },
+    {
+     "type": "question",
+     "cell": "E6",
+     "no": "2",
+     "kind": "필수",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "이번 글에서 몇 개의 제품을 어떤 방식으로 소개하나요?",
+     "help": "단일 / 여러 제품 비교 / 관련 제품 묶음"
+    },
+    {
+     "type": "question",
+     "cell": "E7",
+     "no": "3",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "여러 제품을 함께 소개하는 이유나 비교 기준은?",
+     "help": "단일 제품이면 생략"
+    },
+    {
+     "type": "question",
+     "cell": "E8",
+     "no": "4",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "추가 제목·썸네일 문구·한줄평으로 넣고 싶은 내용은?",
+     "help": "각각 구분해서 입력. 메인 키워드와 별개."
+    },
+    {
+     "type": "question",
+     "cell": "E9",
+     "no": "5",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "오늘의 아래 PICK 곡과 이유는?",
+     "help": "가수 – 곡명 / 추천받기 / 직접 정할 예정"
+    },
+    {
+     "type": "question",
+     "cell": "E10",
+     "no": "6",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "사진·영상 사용 제한이나 기타 요청이 있나요?",
+     "help": "제외할 사진, 가림, 공개 제한 등"
+    }
+   ]
+  },
+  {
+   "name": "제품별질문",
+   "title": "제품별 질문",
+   "repeat_group": null,
+   "repeat_index": null,
+   "blocks": [
+    {
+     "type": "note",
+     "text": "제품마다 답변 열을 하나씩 사용 · 추가 제품은 열 복제"
+    },
+    {
+     "type": "section",
+     "title": "제품 1"
+    },
+    {
+     "type": "question",
+     "cell": "E5",
+     "no": "7",
+     "kind": "필수",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "정확한 제품명과 모델/옵션은?",
+     "help": "제품별 고유 이름"
+    },
+    {
+     "type": "question",
+     "cell": "E6",
+     "no": "8",
+     "kind": "선택",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "브랜드는 무엇인가요?",
+     "help": "제품 사진이나 공식 정보 확인 가능 시 생략"
+    },
+    {
+     "type": "question",
+     "cell": "E7",
+     "no": "9",
+     "kind": "선택",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "제품 유형은 무엇인가요?",
+     "help": "예: 생활용품, 전자제품, 의류"
+    },
+    {
+     "type": "question",
+     "cell": "E8",
+     "no": "10",
+     "kind": "선택",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "어디에서 구매했나요?",
+     "help": "판매처, 링크(있을 때)"
+    },
+    {
+     "type": "question",
+     "cell": "E9",
+     "no": "11",
+     "kind": "필수",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "실제 결제금액은 얼마인가요?",
+     "help": "할인/배송비/통화 구분, 미확인 또는 해당 없음 가능"
+    },
+    {
+     "type": "question",
+     "cell": "E10",
+     "no": "12",
+     "kind": "필수",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "직접 구매, 제공, 협찬, 제휴 등 어떤 방식인가요?",
+     "help": "경제적 이해관계 및 표시 필요 조건 포함. 모르면 확인 필요"
+    },
+    {
+     "type": "question",
+     "cell": "E11",
+     "no": "13",
+     "kind": "필수",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "이 제품을 구매하거나 사용한 이유는?",
+     "help": "필요했던 기능이나 불편함"
+    },
+    {
+     "type": "question",
+     "cell": "E12",
+     "no": "14",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "다른 제품과 비교하거나 선택한 이유는?",
+     "help": "실제로 비교한 경우만"
+    },
+    {
+     "type": "question",
+     "cell": "E13",
+     "no": "15",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "구성품·수량·용량·옵션은?",
+     "help": "확인 가능한 사진/공식 정보는 생략"
+    },
+    {
+     "type": "question",
+     "cell": "E14",
+     "no": "16",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "개봉·첫인상·디자인은 어땠나요?",
+     "help": "직접 본 내용만"
+    },
+    {
+     "type": "question",
+     "cell": "E15",
+     "no": "17",
+     "kind": "필수",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "언제부터 얼마나 사용했나요?",
+     "help": "미사용/개봉만/사용 중/사용 종료 명시"
+    },
+    {
+     "type": "question",
+     "cell": "E16",
+     "no": "18",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "어떤 상황에서 어떻게 사용했나요?",
+     "help": "실제 사용법 및 상황"
+    },
+    {
+     "type": "question",
+     "cell": "E17",
+     "no": "19",
+     "kind": "필수",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "실제로 사용하며 느낀 점은 무엇인가요?",
+     "help": "미사용이면 첫인상만. 효과·변화 미확인 가능"
+    },
+    {
+     "type": "question",
+     "cell": "E18",
+     "no": "20",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "사용 전후 차이나 기존 제품과 차이가 있었나요?",
+     "help": "실제 체감만, 없거나 미확인 가능"
+    },
+    {
+     "type": "question",
+     "cell": "E19",
+     "no": "21",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "좋았던 점은 무엇인가요?",
+     "help": "사실과 개인 체감 구분"
+    },
+    {
+     "type": "question",
+     "cell": "E20",
+     "no": "22",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "아쉬웠던 점이나 주의할 점은?",
+     "help": "없음/미확인 가능"
+    },
+    {
+     "type": "question",
+     "cell": "E21",
+     "no": "23",
+     "kind": "필수",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "가격 대비 만족도는 어떠했나요?",
+     "help": "별점 없이 실제 이유. 평가 불가 가능"
+    },
+    {
+     "type": "question",
+     "cell": "E22",
+     "no": "24",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "재사용·재구매 의향이 있나요?",
+     "help": "이유 포함, 미정 가능"
+    },
+    {
+     "type": "question",
+     "cell": "E23",
+     "no": "25",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "어떤 사람에게 적합하거나 맞지 않을까요?",
+     "help": "개인 판단임을 명시"
+    },
+    {
+     "type": "question",
+     "cell": "E24",
+     "no": "26",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "구매 전 궁금했던 점이나 추가 Q&A 팁이 있나요?",
+     "help": "기존 답변과 중복 불필요"
+    },
+    {
+     "type": "section",
+     "title": "제품 2 (여러 제품일 때만)"
+    },
+    {
+     "type": "question",
+     "cell": "F5",
+     "no": "7",
+     "kind": "조건부",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "정확한 제품명과 모델/옵션은?",
+     "help": "제품별 고유 이름"
+    },
+    {
+     "type": "question",
+     "cell": "F6",
+     "no": "8",
+     "kind": "선택",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "브랜드는 무엇인가요?",
+     "help": "제품 사진이나 공식 정보 확인 가능 시 생략"
+    },
+    {
+     "type": "question",
+     "cell": "F7",
+     "no": "9",
+     "kind": "선택",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "제품 유형은 무엇인가요?",
+     "help": "예: 생활용품, 전자제품, 의류"
+    },
+    {
+     "type": "question",
+     "cell": "F8",
+     "no": "10",
+     "kind": "선택",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "어디에서 구매했나요?",
+     "help": "판매처, 링크(있을 때)"
+    },
+    {
+     "type": "question",
+     "cell": "F9",
+     "no": "11",
+     "kind": "조건부",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "실제 결제금액은 얼마인가요?",
+     "help": "할인/배송비/통화 구분, 미확인 또는 해당 없음 가능"
+    },
+    {
+     "type": "question",
+     "cell": "F10",
+     "no": "12",
+     "kind": "조건부",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "직접 구매, 제공, 협찬, 제휴 등 어떤 방식인가요?",
+     "help": "경제적 이해관계 및 표시 필요 조건 포함. 모르면 확인 필요"
+    },
+    {
+     "type": "question",
+     "cell": "F11",
+     "no": "13",
+     "kind": "조건부",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "이 제품을 구매하거나 사용한 이유는?",
+     "help": "필요했던 기능이나 불편함"
+    },
+    {
+     "type": "question",
+     "cell": "F12",
+     "no": "14",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "다른 제품과 비교하거나 선택한 이유는?",
+     "help": "실제로 비교한 경우만"
+    },
+    {
+     "type": "question",
+     "cell": "F13",
+     "no": "15",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "구성품·수량·용량·옵션은?",
+     "help": "확인 가능한 사진/공식 정보는 생략"
+    },
+    {
+     "type": "question",
+     "cell": "F14",
+     "no": "16",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "개봉·첫인상·디자인은 어땠나요?",
+     "help": "직접 본 내용만"
+    },
+    {
+     "type": "question",
+     "cell": "F15",
+     "no": "17",
+     "kind": "조건부",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "언제부터 얼마나 사용했나요?",
+     "help": "미사용/개봉만/사용 중/사용 종료 명시"
+    },
+    {
+     "type": "question",
+     "cell": "F16",
+     "no": "18",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "어떤 상황에서 어떻게 사용했나요?",
+     "help": "실제 사용법 및 상황"
+    },
+    {
+     "type": "question",
+     "cell": "F17",
+     "no": "19",
+     "kind": "조건부",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "실제로 사용하며 느낀 점은 무엇인가요?",
+     "help": "미사용이면 첫인상만. 효과·변화 미확인 가능"
+    },
+    {
+     "type": "question",
+     "cell": "F18",
+     "no": "20",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "사용 전후 차이나 기존 제품과 차이가 있었나요?",
+     "help": "실제 체감만, 없거나 미확인 가능"
+    },
+    {
+     "type": "question",
+     "cell": "F19",
+     "no": "21",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "좋았던 점은 무엇인가요?",
+     "help": "사실과 개인 체감 구분"
+    },
+    {
+     "type": "question",
+     "cell": "F20",
+     "no": "22",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "아쉬웠던 점이나 주의할 점은?",
+     "help": "없음/미확인 가능"
+    },
+    {
+     "type": "question",
+     "cell": "F21",
+     "no": "23",
+     "kind": "조건부",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "가격 대비 만족도는 어떠했나요?",
+     "help": "별점 없이 실제 이유. 평가 불가 가능"
+    },
+    {
+     "type": "question",
+     "cell": "F22",
+     "no": "24",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "재사용·재구매 의향이 있나요?",
+     "help": "이유 포함, 미정 가능"
+    },
+    {
+     "type": "question",
+     "cell": "F23",
+     "no": "25",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "어떤 사람에게 적합하거나 맞지 않을까요?",
+     "help": "개인 판단임을 명시"
+    },
+    {
+     "type": "question",
+     "cell": "F24",
+     "no": "26",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "구매 전 궁금했던 점이나 추가 Q&A 팁이 있나요?",
+     "help": "기존 답변과 중복 불필요"
+    },
+    {
+     "type": "section",
+     "title": "제품 3 (여러 제품일 때만)"
+    },
+    {
+     "type": "question",
+     "cell": "G5",
+     "no": "7",
+     "kind": "조건부",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "정확한 제품명과 모델/옵션은?",
+     "help": "제품별 고유 이름"
+    },
+    {
+     "type": "question",
+     "cell": "G6",
+     "no": "8",
+     "kind": "선택",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "브랜드는 무엇인가요?",
+     "help": "제품 사진이나 공식 정보 확인 가능 시 생략"
+    },
+    {
+     "type": "question",
+     "cell": "G7",
+     "no": "9",
+     "kind": "선택",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "제품 유형은 무엇인가요?",
+     "help": "예: 생활용품, 전자제품, 의류"
+    },
+    {
+     "type": "question",
+     "cell": "G8",
+     "no": "10",
+     "kind": "선택",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "어디에서 구매했나요?",
+     "help": "판매처, 링크(있을 때)"
+    },
+    {
+     "type": "question",
+     "cell": "G9",
+     "no": "11",
+     "kind": "조건부",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "실제 결제금액은 얼마인가요?",
+     "help": "할인/배송비/통화 구분, 미확인 또는 해당 없음 가능"
+    },
+    {
+     "type": "question",
+     "cell": "G10",
+     "no": "12",
+     "kind": "조건부",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "직접 구매, 제공, 협찬, 제휴 등 어떤 방식인가요?",
+     "help": "경제적 이해관계 및 표시 필요 조건 포함. 모르면 확인 필요"
+    },
+    {
+     "type": "question",
+     "cell": "G11",
+     "no": "13",
+     "kind": "조건부",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "이 제품을 구매하거나 사용한 이유는?",
+     "help": "필요했던 기능이나 불편함"
+    },
+    {
+     "type": "question",
+     "cell": "G12",
+     "no": "14",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "다른 제품과 비교하거나 선택한 이유는?",
+     "help": "실제로 비교한 경우만"
+    },
+    {
+     "type": "question",
+     "cell": "G13",
+     "no": "15",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "구성품·수량·용량·옵션은?",
+     "help": "확인 가능한 사진/공식 정보는 생략"
+    },
+    {
+     "type": "question",
+     "cell": "G14",
+     "no": "16",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "개봉·첫인상·디자인은 어땠나요?",
+     "help": "직접 본 내용만"
+    },
+    {
+     "type": "question",
+     "cell": "G15",
+     "no": "17",
+     "kind": "조건부",
+     "input": "text",
+     "input_label": "짧은 답변",
+     "question": "언제부터 얼마나 사용했나요?",
+     "help": "미사용/개봉만/사용 중/사용 종료 명시"
+    },
+    {
+     "type": "question",
+     "cell": "G16",
+     "no": "18",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "어떤 상황에서 어떻게 사용했나요?",
+     "help": "실제 사용법 및 상황"
+    },
+    {
+     "type": "question",
+     "cell": "G17",
+     "no": "19",
+     "kind": "조건부",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "실제로 사용하며 느낀 점은 무엇인가요?",
+     "help": "미사용이면 첫인상만. 효과·변화 미확인 가능"
+    },
+    {
+     "type": "question",
+     "cell": "G18",
+     "no": "20",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "사용 전후 차이나 기존 제품과 차이가 있었나요?",
+     "help": "실제 체감만, 없거나 미확인 가능"
+    },
+    {
+     "type": "question",
+     "cell": "G19",
+     "no": "21",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "좋았던 점은 무엇인가요?",
+     "help": "사실과 개인 체감 구분"
+    },
+    {
+     "type": "question",
+     "cell": "G20",
+     "no": "22",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "아쉬웠던 점이나 주의할 점은?",
+     "help": "없음/미확인 가능"
+    },
+    {
+     "type": "question",
+     "cell": "G21",
+     "no": "23",
+     "kind": "조건부",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "가격 대비 만족도는 어떠했나요?",
+     "help": "별점 없이 실제 이유. 평가 불가 가능"
+    },
+    {
+     "type": "question",
+     "cell": "G22",
+     "no": "24",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "재사용·재구매 의향이 있나요?",
+     "help": "이유 포함, 미정 가능"
+    },
+    {
+     "type": "question",
+     "cell": "G23",
+     "no": "25",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "어떤 사람에게 적합하거나 맞지 않을까요?",
+     "help": "개인 판단임을 명시"
+    },
+    {
+     "type": "question",
+     "cell": "G24",
+     "no": "26",
+     "kind": "선택",
+     "input": "textarea",
+     "input_label": "긴 답변",
+     "question": "구매 전 궁금했던 점이나 추가 Q&A 팁이 있나요?",
+     "help": "기존 답변과 중복 불필요"
+    }
+   ]
+  }
+ ],
+ "guide": [
+  "아래 BLOG | 제품 리뷰 질문지 v0.1",
+  "공통 6문항 + 제품별 20문항 · 단일/복수 제품 리뷰 지원",
+  "구성 — 작성 방법",
+  "공통질문 — 게시물당 한 번 작성합니다. 메인 검색 키워드는 1개입니다.",
+  "제품별질문 — 제품마다 한 열을 사용합니다. 제품 2~3은 필요할 때만 입력하고 더 많으면 제품 열을 복제합니다.",
+  "필수 항목 — 필수는 확인이 필요한 입력입니다. 모르는 값은 미확인, 해당하지 않으면 해당 없음으로 적어주세요.",
+  "실제 경험 — 사용하지 않았다면 미사용/개봉만이라고 표시합니다. 효과나 사용 경험은 만들어내지 않습니다.",
+  "가격·구매 유형 — 실제 결제 금액과 할인·배송비를 구분합니다. 제공/협찬/제휴 등 이해관계는 확인 후 명시합니다.",
+  "사진 선택 — 대표사진과 썸네일 원본은 별도 UI에서 지정합니다. 정확한 원본 파일명을 유지합니다.",
+  "공식 정보 — 사진·공식 자료에서 확인 가능한 사항은 반복 입력하지 않아도 됩니다.",
+  "평가 방식 — 별점 없이 가격 대비 만족도와 솔직한 장단점을 적습니다.",
+  "미디어·출력 — 기존 A 복사 방식. 생성 원고는 사용자 검수 후 발행합니다.",
+  "버전 — v0.1 초안 · 26개 고유 질문(공통 2/6, 제품별 7/20 필수)"
+ ],
+ "source_xlsx": "app/production/specs/product_review/1.0/02_prompt/BLOG_LAB_제품리뷰_질의응답_v0.1.xlsx",
+ "spec_id": "product_review@1.0",
+ "compat": {
+  "base": null,
+  "missing": [],
+  "changed": [],
+  "added": []
+ }
+}

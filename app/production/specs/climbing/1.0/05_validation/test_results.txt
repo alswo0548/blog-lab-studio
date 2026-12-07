@@ -1,0 +1,40 @@
+PASS 6-row approved review table
+PASS 4 stories / 4 highlights
+PASS no FAQ
+PASS 아래의 한눈에 보기 no line
+PASS 🧗 아래의 한줄평 no line
+PASS 🎧 오늘의 아래 PICK no line
+PASS copy JS identical to food approved source
+PASS JavaScript syntax
+PASS reject missing keyword
+PASS reject intro missing
+PASS reject story keyword or highlight
+PASS reject invalid ratio
+PASS reject invalid rating
+PASS reject invalid highlight
+PASS reject title candidates
+PASS ratio edge {'static': 50, 'dynamic': 50, 'balance': 0}
+PASS ratio edge {'static': 0, 'dynamic': 0, 'balance': 0}
+PASS ratio edge {'static': None, 'dynamic': 50, 'balance': 50}
+PASS null versus zero
+PASS question schema
+PASS xl/worksheets/sheet1.xml f count 0
+PASS xl/worksheets/sheet1.xml mergeCell count 44
+PASS xl/worksheets/sheet1.xml dataValidation count 0
+PASS xl/worksheets/sheet1.xml conditionalFormatting count 0
+PASS xl/worksheets/sheet1.xml formulas exact
+PASS xl/worksheets/sheet2.xml f count 2
+PASS xl/worksheets/sheet2.xml mergeCell count 16
+PASS xl/worksheets/sheet2.xml dataValidation count 9
+PASS xl/worksheets/sheet2.xml conditionalFormatting count 4
+PASS xl/worksheets/sheet2.xml formulas exact
+PASS xl/worksheets/sheet3.xml f count 0
+PASS xl/worksheets/sheet3.xml mergeCell count 7
+PASS xl/worksheets/sheet3.xml dataValidation count 1
+PASS xl/worksheets/sheet3.xml conditionalFormatting count 0
+PASS xl/worksheets/sheet3.xml formulas exact
+PASS original byte identical BLOG_LAB_클라이밍_프롬프트.txt
+PASS original byte identical BLOG_LAB_클라이밍_질의응답.xlsx
+PASS approved HTML byte identical
+
+NOT TESTED: actual Naver clipboard/mobile/reopen, real visit assets/actual thumbnail comparison, app integration, SEO outcomes, visual workbook display after export. Synthetic examples only.

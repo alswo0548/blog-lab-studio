@@ -1,0 +1,43 @@
+{
+  "_comment": "공개용 설정 예시(app/config.py DEFAULT_SETTINGS 기준). 앱은 실행하면 data/settings.json 을 만들어 씁니다. 개인 블로그 주소·PC 경로 값은 비워 두었습니다: blog_url, desktop_links.blog",
+  "production_spec": true,
+  "production_mode": "codex",
+  "ai_image_max": 2048,
+  "strip_metadata": true,
+  "results_dir": "",
+  "ai_mode": "package",
+  "cli_enabled": false,
+  "cli_path": "",
+  "cli_extra_usage_confirmed": false,
+  "cli_timeout_sec": 900,
+  "codex_model": "",
+  "codex_effort": "",
+  "codex_revision_effort": "low",
+  "codex_search": true,
+  "codex_attach_images": true,
+  "codex_timeout_min": 60,
+  "codex_path": "",
+  "defaults_version": 4,
+  "music_auto": true,
+  "notify_browser": false,
+  "log_follow": true,
+  "user_name": "",
+  "blog_url": "",
+  "blog_root": "",
+  "blog_pending_dir": "",
+  "blog_uploaded_dir": "",
+  "gif_tool_dir": "",
+  "character_dir": "",
+  "desktop_links": {
+    "blog": "",
+    "instatoon": "",
+    "youtube": ""
+  },
+  "araetoon_dir": "",
+  "sf_profile_link": {
+    "youtube": false,
+    "instagram": false
+  },
+  "derive_auto": true,
+  "thread_warn_chars": 500
+}

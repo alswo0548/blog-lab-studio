@@ -1,0 +1,27 @@
+test_date (__main__.Daily.test_date) ... ok
+test_demo (__main__.Daily.test_demo) ... ok
+test_duplicate_media (__main__.Daily.test_duplicate_media) ... ok
+test_excluded (__main__.Daily.test_excluded) ... ok
+test_greeting (__main__.Daily.test_greeting) ... ok
+test_highlight (__main__.Daily.test_highlight) ... ok
+test_html_escape (__main__.Daily.test_html_escape) ... ok
+test_input_output (__main__.Daily.test_input_output) ... ok
+test_keyword (__main__.Daily.test_keyword) ... ok
+test_lines (__main__.Daily.test_lines) ... ok
+test_no_fake_production_media (__main__.Daily.test_no_fake_production_media) ... ok
+test_real_structure_variable_length (__main__.Daily.test_real_structure_variable_length) ... ok
+test_title_count (__main__.Daily.test_title_count) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.002s
+
+OK
+
+Python 3.13.5; Pillow 12.3.0; NumPy 2.3.5
+PASS: 승인 HTML v0.2 / 자동 렌더 HTML 본문 직접 자식 31개, 태그 순서 및 표시 텍스트 일치. 강조 4곳, 일반 소제목 구분선 3개.
+PASS: 제품 리뷰 06 원본 HTML, 일상 v0.2, 고정 shell의 A JS 문자열 완전 동일.
+PASS: 승인 B안 원본 사진 및 동일 폰트 렌더 픽셀 차이 없음 (1248x1248).
+UnPen.ttf SHA256 0fc0546ea1cbc27c0863b2bf35b995b50402fd93dcff30278144b811e8a87ac2
+UnPenheulim.ttf SHA256 ef96f689c51c243842f477c271d8be21a64c3a0c6d46df2ec19aaa1bad23d603
+미검증: 실제 Windows CTAN 다운로드/설치, 네이버 에디터 클립보드 붙여넣기/모바일/임시저장, 프로그램 통합/실제 일상 작성 및 검수.
+Notion: 이전 직접 조회 권한 오류로 최신 페이지 독립 확인 및 갱신 미완료.

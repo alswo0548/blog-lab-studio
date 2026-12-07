@@ -1,0 +1,261 @@
+{
+  "mode": "dynamic_missing_only",
+  "no_xlsx": true,
+  "common": [
+    {
+      "id": "main_keyword",
+      "question": "메인 검색 키워드를 지정하거나 추천받을까요?",
+      "when": "확정된 값 없음",
+      "required": true
+    },
+    {
+      "id": "missing_source",
+      "question": "확인된 항목이 부족합니다. 원본 추가 / 추가 답변 / 항목 수 변경 중 선택해주세요.",
+      "when": "목표 항목 수 부족",
+      "required": true
+    }
+  ],
+  "types": {
+    "01_food_top5": [
+      {
+        "id": "region",
+        "question": "대상 지역은 어디인가요?",
+        "when": "지역이 여러 개이거나 불명확할 때",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "places",
+        "question": "직접 방문한 맛집 중 추천할 곳을 확인해주세요. 순위는 정하지 않습니다.",
+        "when": "항상 사용자 최종 확인",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "criteria",
+        "question": "맛집을 선정한 기준은 무엇인가요?",
+        "when": "사용자 기준 미확인",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "reason",
+        "question": "이 맛집을 추천한 이유는 무엇인가요?",
+        "when": "후기에서 확인되지 않는 후보별 이유",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "experience",
+        "question": "추가로 꼭 넣고 싶은 실제 경험이 있나요?",
+        "when": "선택",
+        "required": false,
+        "prefill_from_sources": true,
+        "editable": true
+      }
+    ],
+    "02_time": [
+      {
+        "id": "region",
+        "question": "어느 지역을 소개할까요?",
+        "when": "지역 불명확",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "period",
+        "question": "오전 또는 오후 중 하나만 선택해주세요.",
+        "when": "사용자 단일 선택 필수",
+        "required": true,
+        "prefill_from_sources": false,
+        "editable": true,
+        "input_type": "radio",
+        "options": [
+          "오전",
+          "오후"
+        ],
+        "multiple": false
+      },
+      {
+        "id": "places",
+        "question": "추천할 장소를 확인해주세요.",
+        "when": "항상 후보 사용자 확인",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "reason",
+        "question": "해당 시간에 추천하는 이유가 있나요?",
+        "when": "근거 미확인",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "duration",
+        "question": "실제 체류 시간 또는 예상 체류 시간은 어느 정도인가요?",
+        "when": "미확인, 예상과 실제 구분",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "experience",
+        "question": "실제로 방문한 시간대와 기억에 남은 경험은 무엇인가요?",
+        "when": "필수 경험 불명확",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      }
+    ],
+    "03_rain": [
+      {
+        "id": "region",
+        "question": "어느 지역을 소개할까요?",
+        "when": "지역 불명확",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "places",
+        "question": "비 오는 날 추천할 장소를 확인해주세요.",
+        "when": "항상 후보 사용자 확인",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "reason",
+        "question": "비가 와도 추천하는 이유가 있나요?",
+        "when": "근거 미확인",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "rain_visit",
+        "question": "실제로 비가 오는 날 방문했나요?",
+        "when": "원본에서 불명확, 예/아니오/모름",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "indoor",
+        "question": "실내, 실외 또는 혼합 활동인가요?",
+        "when": "확인 불가",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "caution",
+        "question": "우천 시 주의할 점이 있나요?",
+        "when": "필수 안전/운영 정보 미확인",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      }
+    ],
+    "04_caution": [
+      {
+        "id": "region",
+        "question": "여행 국가와 도시는 어디인가요?",
+        "when": "지역 불명확",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "event",
+        "question": "직접 겪은 사건인지 일반 주의사항인지 확인해주세요.",
+        "when": "항상 출처 구분, 경험 여부 불명확",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "why",
+        "question": "왜 주의해야 하나요?",
+        "when": "이유 미확인",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "response",
+        "question": "당시 어떻게 대처했나요?",
+        "when": "직접 경험 있고 대처 미확인",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "prevention",
+        "question": "독자에게 알려주고 싶은 예방 방법은?",
+        "when": "사용자 경험 또는 공식 자료 근거 미확인",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      }
+    ],
+    "05_tips": [
+      {
+        "id": "region",
+        "question": "어느 지역을 소개할까요?",
+        "when": "지역 불명확",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "before",
+        "question": "가기 전에 알았으면 좋았을 정보는 무엇인가요?",
+        "when": "자료에 없는 팁",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "method",
+        "question": "실제 도움이 된 방법은 무엇인가요?",
+        "when": "경험/방법 미확인",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "detail",
+        "question": "교통·예약·결제·시간대 중 보충할 정보가 있나요?",
+        "when": "필수 실용 정보 미확인",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      },
+      {
+        "id": "reason",
+        "question": "이 방법을 추천하는 이유는 무엇인가요?",
+        "when": "근거 미확인",
+        "required": true,
+        "prefill_from_sources": true,
+        "editable": true
+      }
+    ]
+  },
+  "media_policy": {
+    "real_first": true,
+    "generated_explanation_allowed_types": [
+      "04_caution",
+      "05_tips"
+    ],
+    "caption": "※ 이 이미지는 AI로 제작되었습니다.",
+    "thumbnail_real_only": true
+  }
+}

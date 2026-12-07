@@ -1,0 +1,13 @@
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
+KST=ZoneInfo("Asia/Seoul")
+def slot(now):
+    if now.tzinfo is None: raise ValueError("timezone required")
+    t=now.astimezone(KST)
+    r=(t-timedelta(days=(t.weekday()-5)%7)).replace(hour=9,minute=0,second=0,microsecond=0)
+    if r>t:r-=timedelta(days=7)
+    return r.date().isoformat(),r-timedelta(days=7),r,r+timedelta(days=7)
+def available(now, statuses):
+    key,*_=slot(now)
+    return statuses.get(key) not in {"running","success","recovery_required"}
+# pure reference only: production must atomically claim unique key in existing DB.

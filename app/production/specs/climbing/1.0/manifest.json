@@ -1,0 +1,128 @@
+{
+ "category": "climbing",
+ "version": "1.0",
+ "zip": "ARAE_CLIMBING_04_v1.0_Claude_전달용.zip",
+ "zip_sha256": "9c88253939a99937ae84abed16c5c6ae690939523a11680df3754344ae356649",
+ "inner": "",
+ "files": [
+  {
+   "source": "01_design/ARAE_CLIMBING_B_v1.0_승인_디자인.html",
+   "path": "01_design/ARAE_CLIMBING_B_v1.0_승인_디자인.html",
+   "kind": "text",
+   "sha256": "ccd1569d34a2a88aebf2468108d0e5d0255e16f3c24fba891a64d4bc2d861dee",
+   "bytes": 31082
+  },
+  {
+   "source": "01_design/article_shell.html",
+   "path": "01_design/article_shell.html",
+   "kind": "text",
+   "sha256": "6bf812f38230c362558c4bc9fa29d31b30f66e12da6ad1c895ff1396c7e442e2",
+   "bytes": 4077
+  },
+  {
+   "source": "01_design/fragments.json",
+   "path": "01_design/fragments.json",
+   "kind": "text",
+   "sha256": "12157b01c1bd53b8a158bef5eabf9bad32d3292d1e8ebc918fc3b12f77590c0f",
+   "bytes": 8208
+  },
+  {
+   "source": "02_prompt/BLOG_LAB_클라이밍_질의응답_v1.0.xlsx",
+   "path": "02_prompt/BLOG_LAB_클라이밍_질의응답_v1.0.xlsx",
+   "kind": "template",
+   "sha256": "370d06899fbadf63a2fe6039f2852b9918bc4d1b65f37ded3f183ba3bbd928b6",
+   "bytes": 19055
+  },
+  {
+   "source": "02_prompt/BLOG_LAB_클라이밍_통합_제작프롬프트_v1.0.txt",
+   "path": "02_prompt/BLOG_LAB_클라이밍_통합_제작프롬프트_v1.0.txt",
+   "kind": "text",
+   "sha256": "6de1e3f0c5058a708023e64fcf41b8004d6e02c981c68a9cc22d73476b25e5de",
+   "bytes": 41823
+  },
+  {
+   "source": "02_prompt/input_and_data_spec.md",
+   "path": "02_prompt/input_and_data_spec.md",
+   "kind": "text",
+   "sha256": "7d30442e17419a7ec41c81a9303fd651edcf86e5dd745ab624b3ae5f0efe2ed8",
+   "bytes": 2308
+  },
+  {
+   "source": "02_prompt/production_prompt.txt",
+   "path": "02_prompt/production_prompt.txt",
+   "kind": "text",
+   "sha256": "1df29bc9faf61d8e4af2577ab3cb69276ef25448dbf9aa4762c848d485f78ba1",
+   "bytes": 4184
+  },
+  {
+   "source": "02_prompt/question_schema_59.json",
+   "path": "02_prompt/question_schema_59.json",
+   "kind": "text",
+   "sha256": "2ebab0fcd647464039fb8c71d7a8e0a4f1e94dc458abdf69f2d62a8fb5c88324",
+   "bytes": 21067
+  },
+  {
+   "source": "03_data/example_demo.json",
+   "path": "03_data/example_demo.json",
+   "kind": "text",
+   "sha256": "2086f3259358262e5cd2eba40c692247bc8dc4e57d32b345fbf02f73ef8d6f9b",
+   "bytes": 5070
+  },
+  {
+   "source": "03_data/render.py",
+   "path": "reference/render.py.txt",
+   "kind": "reference_code",
+   "sha256": "ee8a9f52b8f1edae55b5661c02284fb1965da8e93978c522df463be8f6563503",
+   "bytes": 8787
+  },
+  {
+   "source": "03_data/rendered_demo.html",
+   "path": "03_data/rendered_demo.html",
+   "kind": "text",
+   "sha256": "29b83650102b6583e3038cf734b6e0b9afab647fa23b41a4fc16c07a2127e2c0",
+   "bytes": 31357
+  },
+  {
+   "source": "04_reference/BLOG_LAB_클라이밍_질의응답.xlsx",
+   "path": "04_reference/BLOG_LAB_클라이밍_질의응답.xlsx",
+   "kind": "asset",
+   "sha256": "fbefba4cbbe3d9e2e2c86d442950a1d0d59680254dae40ce17e3c8fbd4b00e49",
+   "bytes": 18886
+  },
+  {
+   "source": "04_reference/BLOG_LAB_클라이밍_프롬프트.txt",
+   "path": "04_reference/BLOG_LAB_클라이밍_프롬프트.txt",
+   "kind": "text",
+   "sha256": "8e9b2c03bb4ebfaf21bfd8fde7015ea22d85667eab5a2c1140541d5299376799",
+   "bytes": 37574
+  },
+  {
+   "source": "04_reference/썸네일_유지_기준.md",
+   "path": "04_reference/썸네일_유지_기준.md",
+   "kind": "text",
+   "sha256": "49f9a9a8414182401098d402720f8722ffaed4cc31d569a5ad32663d7af36ca3",
+   "bytes": 432
+  },
+  {
+   "source": "05_validation/QA_and_integration.md",
+   "path": "05_validation/QA_and_integration.md",
+   "kind": "text",
+   "sha256": "9cbd918404f6360ae273e7c8a8000329f6f8de9a16443669a34fc65e7697b6c2",
+   "bytes": 1872
+  },
+  {
+   "source": "05_validation/test_results.txt",
+   "path": "05_validation/test_results.txt",
+   "kind": "text",
+   "sha256": "ed6d1cc9e603379c7e5cf29cb255857bdab5c77b4f3fff43b37c794a39939898",
+   "bytes": 1795
+  },
+  {
+   "source": "README.md",
+   "path": "README.md",
+   "kind": "text",
+   "sha256": "7390461cb675158ebbfe9b60416ba57a6faca6d9cde248e5d15c8d963ac20f86",
+   "bytes": 967
+  }
+ ]
+}

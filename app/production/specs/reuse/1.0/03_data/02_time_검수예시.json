@@ -1,0 +1,164 @@
+{
+  "is_demo": true,
+  "type": "02_time",
+  "title": "목포 여행 오전에 가볼 만한 곳 · 추천 포인트 한눈에 보기",
+  "main_keyword": "목포 여행",
+  "main_keyword_source": "demo",
+  "source_posts": [],
+  "target_count": 3,
+  "count_change_approved": false,
+  "candidate_review_approved": false,
+  "period": "오전",
+  "greeting": [
+    "안녕하세요!",
+    "아래입니다."
+  ],
+  "intro": [
+    "목포 여행 관련 기록을 바탕으로",
+    "이번에는 목적에 맞는 내용을",
+    "한눈에 비교할 수 있게 정리해요."
+  ],
+  "hero_filename": "[대표사진 선택 예정]",
+  "thumbnail_filename": "[재사용 썸네일 선택 예정]",
+  "title_candidates": [
+    {
+      "title": "목포 여행 오전에 가볼 만한 곳 · 추천 포인트 한눈에 보기",
+      "reason": "추천 목록의 핵심을 쉽게 전달"
+    },
+    {
+      "title": "목포 여행 오전에 가볼 만한 곳 · 놓치기 아쉬운 포인트",
+      "reason": "실제 추천 이유 중심"
+    },
+    {
+      "title": "목포 여행 오전에 가볼 만한 곳 · 방문 전에 보는 정리",
+      "reason": "방문 전 검색 의도"
+    },
+    {
+      "title": "목포 여행 오전에 가볼 만한 곳 · 기록으로 정리한 추천",
+      "reason": "원본 방문 기록 연결"
+    },
+    {
+      "title": "목포 여행 오전에 가볼 만한 곳 · 알아두면 좋은 정보",
+      "reason": "실용 정보 중심"
+    }
+  ],
+  "items": [
+    {
+      "id": "item_1",
+      "name": "첫 번째 추천 장소",
+      "summary": "오전 산책에 맞는 동선",
+      "basis": "demo",
+      "source_ids": [],
+      "evidence": [],
+      "media": [
+        {
+          "role": "실제 사진",
+          "filename": "[항목 1 사진 선택 예정]",
+          "source_id": null,
+          "kind": "real"
+        }
+      ],
+      "lines": [
+        "목포 여행 장소 후보를 소개해요.",
+        "오전 산책에 맞는 동선을 기준으로",
+        "어울리는 시간대를 정리해요.",
+        "실제 방문 시간과 체류 시간은",
+        "확인된 기록을 바탕으로 적어요."
+      ],
+      "highlight": "오전 산책에 맞는 동선",
+      "source_links": [],
+      "facts": {
+        "추천 시간대": "오전",
+        "체류 시간": "확인 예정"
+      }
+    },
+    {
+      "id": "item_2",
+      "name": "두 번째 추천 장소",
+      "summary": "여유 있게 둘러볼 시간",
+      "basis": "demo",
+      "source_ids": [],
+      "evidence": [],
+      "media": [
+        {
+          "role": "실제 사진",
+          "filename": "[항목 2 사진 선택 예정]",
+          "source_id": null,
+          "kind": "real"
+        }
+      ],
+      "lines": [
+        "다음 추천 장소를 살펴봐요.",
+        "여유 있게 둘러볼 시간을 기준으로",
+        "어울리는 시간대를 정리해요.",
+        "실제 방문 시간과 체류 시간은",
+        "확인된 기록을 바탕으로 적어요."
+      ],
+      "highlight": "여유 있게 둘러볼 시간",
+      "source_links": [],
+      "facts": {
+        "추천 시간대": "오전",
+        "체류 시간": "확인 예정"
+      }
+    },
+    {
+      "id": "item_3",
+      "name": "세 번째 추천 장소",
+      "summary": "다음 일정 전 쉬어가기",
+      "basis": "demo",
+      "source_ids": [],
+      "evidence": [],
+      "media": [
+        {
+          "role": "실제 사진",
+          "filename": "[항목 3 사진 선택 예정]",
+          "source_id": null,
+          "kind": "real"
+        }
+      ],
+      "lines": [
+        "다음 추천 장소를 살펴봐요.",
+        "다음 일정 전 쉬어가기을 기준으로",
+        "어울리는 시간대를 정리해요.",
+        "실제 방문 시간과 체류 시간은",
+        "확인된 기록을 바탕으로 적어요."
+      ],
+      "highlight": "다음 일정 전 쉬어가기",
+      "source_links": [],
+      "facts": {
+        "추천 시간대": "오전",
+        "체류 시간": "확인 예정"
+      }
+    }
+  ],
+  "closing": {
+    "lines": [
+      "추천 기준에 맞는 경험을 모아",
+      "한 번 더 정리해 보는 글이에요.",
+      "원본 후기에서 자세한 내용을",
+      "확인할 수 있도록 연결해요.",
+      "다음 일정에 도움이 되길 바라요."
+    ],
+    "highlight": "추천 기준에 맞는 경험",
+    "media": []
+  },
+  "verdict": [
+    "실제 경험을 모아 전하는 추천."
+  ],
+  "music": {
+    "track": "[실제 추천곡 선택 예정]",
+    "reason": "원고와 어울리는 곡을 고른 뒤 입력"
+  },
+  "tags": [
+    "#목포여행",
+    "#아래BLOG",
+    "#추천정보"
+  ],
+  "hero_media": {
+    "kind": "real",
+    "role": "실제 사진",
+    "filename": "[대표사진 선택 예정]",
+    "source_id": null
+  },
+  "thumbnail_subtitle": "오전에 가볼 만한 곳"
+}

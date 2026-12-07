@@ -1,0 +1,68 @@
+{
+  "name": "제품 리뷰",
+  "order": 6,
+  "icon": "📦",
+  "color": "#c75123",
+  "description": "제품 사용 후기 · 제품 사진 한 장 썸네일",
+  "references": {
+    "dir": "spec_assets/product_review/1.0/04_reference",
+    "thumbnail_example": "ARAE_PRODUCT_06_승인_썸네일.webp"
+  },
+  "title_format": "[제품 리뷰] 브랜드 제품명 – 실제 사용 경험",
+  "multi_part": false,
+  "engine": "spec_only",
+  "review": {
+    "greeting_lines": 2,
+    "pick_heading": "🎧 오늘의 아래 PICK",
+    "bottom_tags_last": true,
+    "require_bold": false,
+    "max_line_chars": null,
+    "media_markers": [
+      "사진",
+      "GIF",
+      "영상"
+    ]
+  },
+  "thumbnail": {
+    "template": "product_review",
+    "slots": [
+      {
+        "key": "photo",
+        "label": "제품 사진"
+      }
+    ],
+    "fields": [
+      {
+        "key": "reason",
+        "label": "사용 이유(크림 띠)",
+        "hint": "실제 답변만",
+        "max": 18
+      },
+      {
+        "key": "brand",
+        "label": "브랜드명",
+        "hint": "",
+        "max": 12
+      },
+      {
+        "key": "product",
+        "label": "제품명",
+        "hint": "",
+        "max": 14
+      },
+      {
+        "key": "subtitle",
+        "label": "부제",
+        "hint": "미사용이면 개봉/첫인상",
+        "max": 16
+      }
+    ]
+  },
+  "id": "product_review",
+  "status": "active",
+  "files": {
+    "questions": "questions.json",
+    "prompt": "prompt.txt",
+    "example": "example.txt"
+  }
+}

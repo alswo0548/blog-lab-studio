@@ -1,0 +1,149 @@
+{
+ "category": "product_review",
+ "version": "1.0",
+ "zip": "ARAE_PRODUCT_06_v1.0_Claude_전달용.zip",
+ "zip_sha256": "40c51d0badae0741a2ce828f207671a83db3928c46dca5bbe240478eb8575126",
+ "inner": "ARAE_PRODUCT_06_v1.0",
+ "files": [
+  {
+   "source": "01_design/ARAE_PRODUCT_06_v0.1_서식복사_테스트.html",
+   "path": "01_design/ARAE_PRODUCT_06_v0.1_서식복사_테스트.html",
+   "kind": "text",
+   "sha256": "835be6e9edfe3db65af4ea594f5c35b94e0fef51069a991f20a3b87c7d5d00e4",
+   "bytes": 28225
+  },
+  {
+   "source": "01_design/article_shell.html",
+   "path": "01_design/article_shell.html",
+   "kind": "text",
+   "sha256": "c338a87180d62c400911207d0abaa3e60f7a22f5ec6148e223f6c8c585a67f88",
+   "bytes": 3957
+  },
+  {
+   "source": "01_design/fragments.json",
+   "path": "01_design/fragments.json",
+   "kind": "text",
+   "sha256": "2c897ee3500727631c57e7afe8a3d03a70e73807eae65aa7510c0a90fe65ff17",
+   "bytes": 10811
+  },
+  {
+   "source": "02_prompt/BLOG_LAB_제품리뷰_질의응답_v0.1.xlsx",
+   "path": "02_prompt/BLOG_LAB_제품리뷰_질의응답_v0.1.xlsx",
+   "kind": "template",
+   "sha256": "4727f7db1b74df5de5382abe1a88197712bc3a0815ce2ea493e7a50a14b5b403",
+   "bytes": 8729
+  },
+  {
+   "source": "02_prompt/input_and_data_spec.md",
+   "path": "02_prompt/input_and_data_spec.md",
+   "kind": "text",
+   "sha256": "2f289e385e633cbba3f4350fad1efe6944ebd69f50547c4b6da1afc08d5e7604",
+   "bytes": 2105
+  },
+  {
+   "source": "02_prompt/production_prompt.txt",
+   "path": "02_prompt/production_prompt.txt",
+   "kind": "text",
+   "sha256": "4aaab91fe23ce5ec0f3b2a717774b418419819a220c78c4261840477806fdcdd",
+   "bytes": 7858
+  },
+  {
+   "source": "02_prompt/question_schema_26.json",
+   "path": "02_prompt/question_schema_26.json",
+   "kind": "text",
+   "sha256": "8825c99ee4da6d1c6cfdb9c2493c0bdb3f64981a2a2096d637563c3354dc9fd4",
+   "bytes": 6237
+  },
+  {
+   "source": "02_prompt/전체_10개_카테고리_공통_실제원고_제작기준.txt",
+   "path": "02_prompt/전체_10개_카테고리_공통_실제원고_제작기준.txt",
+   "kind": "text",
+   "sha256": "6a4eae6e63a35a4b52150585f6a3895118738e174826cfd47fc080703ed3ec93",
+   "bytes": 1606
+  },
+  {
+   "source": "02_prompt/제품리뷰_제작프롬프트_v0.1.txt",
+   "path": "02_prompt/제품리뷰_제작프롬프트_v0.1.txt",
+   "kind": "text",
+   "sha256": "ea606d9c49564e5d0eefbb9caad326c78a9dc824939a8424dd651901bf0d53b3",
+   "bytes": 6255
+  },
+  {
+   "source": "03_data/example_demo.json",
+   "path": "03_data/example_demo.json",
+   "kind": "text",
+   "sha256": "7fb0408239897e30f20c80d5218f00df7afb2074be49ac663d066735a195881b",
+   "bytes": 5319
+  },
+  {
+   "source": "03_data/render.py",
+   "path": "reference/render.py.txt",
+   "kind": "reference_code",
+   "sha256": "12fdac3b4be279938bf04eb5ea48bd35a0968c9552136e87b81ab0dbc85ebf41",
+   "bytes": 4992
+  },
+  {
+   "source": "03_data/rendered_demo.html",
+   "path": "03_data/rendered_demo.html",
+   "kind": "text",
+   "sha256": "4e2434b9b6dc56d2dbd2430910c7de9a0210c3c1ad31ccfe69e990ecb29551dd",
+   "bytes": 28550
+  },
+  {
+   "source": "03_data/rendered_demo.txt",
+   "path": "03_data/rendered_demo.txt",
+   "kind": "text",
+   "sha256": "50da40028de604605da0d2139e0a53464d54fac6ad6ff5e0059e82211b67d86e",
+   "bytes": 2350
+  },
+  {
+   "source": "04_reference/ARAE_PRODUCT_06_빈_레이아웃.svg",
+   "path": "04_reference/ARAE_PRODUCT_06_빈_레이아웃.svg",
+   "kind": "text",
+   "sha256": "54cc8b40263baf3c6a149dff24f9b2d38aae080af0c7184367e172c8e09152da",
+   "bytes": 2442
+  },
+  {
+   "source": "04_reference/ARAE_PRODUCT_06_승인_썸네일.webp",
+   "path": "04_reference/ARAE_PRODUCT_06_승인_썸네일.webp",
+   "kind": "asset",
+   "sha256": "2dbebce4bb2906f79eff65c7bc3e0d711f928fa5c25a307248ac70e408b12aa7",
+   "bytes": 161252
+  },
+  {
+   "source": "04_reference/KakaoTalk_20261007_000254856_04(1).webp",
+   "path": "04_reference/KakaoTalk_20261007_000254856_04(1).webp",
+   "kind": "asset",
+   "sha256": "ac7942741ac9971eb185a23b47615d2109752f886897d0c3cbdb38e934e7a0e7",
+   "bytes": 626018
+  },
+  {
+   "source": "04_reference/썸네일_제작_및_폰트_기준.md",
+   "path": "04_reference/썸네일_제작_및_폰트_기준.md",
+   "kind": "text",
+   "sha256": "59a64384063cbfc85e3b59493c690bda01c86b17c1ddfbbf2b666bd4c3fb41a5",
+   "bytes": 1650
+  },
+  {
+   "source": "05_validation/QA_and_integration.md",
+   "path": "05_validation/QA_and_integration.md",
+   "kind": "text",
+   "sha256": "8aac11b66437497fb0dd7146136ff38b106019c0c7b00073718c69cc3f23e958",
+   "bytes": 1095
+  },
+  {
+   "source": "05_validation/test_results.txt",
+   "path": "05_validation/test_results.txt",
+   "kind": "text",
+   "sha256": "d09d3925f72a78b70e83bbd78b2b2a16a5af05935ee6304142f997e3f69ee935",
+   "bytes": 1348
+  },
+  {
+   "source": "README.md",
+   "path": "README.md",
+   "kind": "text",
+   "sha256": "cc8a5c4cefd888ea85bebfdcfc0fecf31851b7f483d5969b288225ccb7d37695",
+   "bytes": 619
+  }
+ ]
+}

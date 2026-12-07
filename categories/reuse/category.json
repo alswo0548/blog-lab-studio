@@ -1,0 +1,39 @@
+{
+  "name": "재사용 콘텐츠",
+  "order": 99,
+  "icon": "♻️",
+  "color": "#5b6b4a",
+  "description": "작업보관함 전용 — 게시 완료 글을 다시 엮은 새 글(맛집 TOP·오전/오후·비 오는 날·해외 주의사항·여행 꿀팁)",
+  "references": {
+    "dir": "spec_assets/reuse/1.0/04_reference"
+  },
+  "title_format": "메인 키워드 + 목적(유형별)",
+  "multi_part": false,
+  "engine": "spec_only",
+  "hidden": true,
+  "archive_only": true,
+  "review": {
+    "greeting_lines": 2,
+    "pick_heading": "🎧 오늘의 아래 PICK",
+    "bottom_tags_last": true,
+    "require_bold": false,
+    "max_line_chars": null,
+    "media_markers": [
+      "사진",
+      "GIF",
+      "영상"
+    ]
+  },
+  "thumbnail": {
+    "template": "reuse",
+    "slots": [],
+    "fields": []
+  },
+  "id": "reuse",
+  "status": "active",
+  "files": {
+    "questions": "questions.json",
+    "prompt": "prompt.txt",
+    "example": "example.txt"
+  }
+}

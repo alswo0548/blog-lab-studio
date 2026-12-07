@@ -1,0 +1,39 @@
+{
+ "version": "travel-part-badge-v2-jeju",
+ "source": "제주 2편 썸네일(이미지 생성 완성본, 사용자 지정 모범 답안) — 1254 → 1536 LANCZOS 후 측정",
+ "source_sha256": "a977aca787bc7990fc2b21509f6fdaa1463b16747a253c14c24ffb5b48e2ee82",
+ "size": [
+  149,
+  86
+ ],
+ "pos": [
+  936,
+  815
+ ],
+ "gap_from_subtitle_right": 27,
+ "text_box": [
+  19,
+  11,
+  100,
+  54
+ ],
+ "approved_text_box": [
+  29,
+  14,
+  80,
+  48
+ ],
+ "text_color": "#F6F8FC",
+ "tape_color": "#295CC4",
+ "angle_deg": 3.21,
+ "approved_text": "2편",
+ "font": {
+  "set": "nanum_pen",
+  "file": "NanumPenScript-Regular.ttf",
+  "size_ref": "2",
+  "ref_height": 41,
+  "stroke_em": 0,
+  "stroke_ref_px": 4
+ },
+ "note": "테이프는 제주편 화소 그대로(글자만 메움). 글자 ‘N편’·‘N일차’는 나눔손글씨 펜(fonts/nanum_pen, 사용자 승인 글꼴)으로 그림 — 글자 ‘2’ 높이가 제주편 ‘2’ 높이(ref_height)와 같아지는 크기, 상자를 넘으면 줄이고 줄인 만큼 획 두께를 보충. 제주편 손글씨의 원본 글꼴은 없어 같은 글꼴이라고 보장하지 않음."
+}

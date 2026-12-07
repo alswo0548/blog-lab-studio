@@ -1,0 +1,62 @@
+"""Offline reference renderer; Python stdlib only."""
+import json, sys, html, re
+from pathlib import Path
+R=Path(__file__).resolve().parents[1]
+F=json.loads((R/'01_design/fragments.json').read_text(encoding='utf-8'))
+LABELS=['브랜드','제품명','제품 유형','구매처','실제 구매 가격','구성 / 수량','사용 목적','사용 기간']
+def esc(x): return html.escape(str(x),quote=True)
+def fill(t,**kw): return re.sub(r'\{\{(\w+)\}\}',lambda m:kw[m[1]],t)
+def f(key,**kw): return fill(F[key],**kw)
+def span(text): return f('span',text=esc(text))
+def lines(xs): return '<br/>'.join(span(x) for x in xs)
+def media(text): return f('media',text=esc('[삽입 · '+text+']'))
+def validate(d):
+    def require(ok,msg):
+        if not ok: raise ValueError(msg)
+    k=d['keyword']; require(isinstance(k,str) and k.strip() and '\n' not in k,'keyword')
+    require(isinstance(d['demo'],bool),'demo flag')
+    cs=d['title_candidates']; require(len(cs)==5 and len({c['title'] for c in cs})==5 and all(k in c['title'] and c['reason'].strip() for c in cs),'5 candidates + reasons')
+    require(d['title'] in [c['title'] for c in cs],'selected title')
+    require(len(d['greeting'])==2 and '아래입니다' in d['greeting'][1],'two-line greeting')
+    require(' '.join(d['intro']).count(k)==1,'intro keyword count')
+    ps=d['products']; require(bool(ps) and len({p['id'] for p in ps})==len(ps),'unique product IDs')
+    fs=set(d['media_files']); require(d['representative'] in fs and d['thumbnail'] in fs,'media')
+    ts=d['thumbnail_selection']; require(ts['photo'] in fs and re.fullmatch(r'#[0-9a-fA-F]{6}',ts['accent']),'thumbnail selection')
+    stories=[]
+    for p in ps:
+        require(p['name'].strip() and p['disclosure'].strip(),'product name/disclosure')
+        require([row[0] for row in p['info'][:8]]==LABELS and len({r[0] for r in p['info']})==len(p['info']) and all(len(r)==2 and all(isinstance(x,str) and x.strip() for x in r) for r in p['info']),'info rows')
+        require(bool(p['stories']),'product stories')
+        stories.extend(p['stories'])
+        if not d['demo']: require('미확인' not in p['disclosure'],'disclosure review required')
+    require(1<=sum(' '.join(s['lines']).count(k) for s in stories)<=2,'body keyword count')
+    for s in stories:
+        require(s['file'] in fs and s['kind'] in ('photo','gif','video'),'story media')
+        require(1<=len(s['lines'])<=6 and all(isinstance(x,str) and x.strip() and '\n' not in x for x in s['lines']),'story lines')
+        require(s['highlight'] and sum(x.count(s['highlight']) for x in s['lines'])==1,'one highlight')
+    require(all(q['q'].strip() and q['a'].strip() for q in d['faq']),'faq entries')
+    require(1<=len(d['song_reason'])<=2 and all(x.startswith('#') for x in d['tags']),'pick/tags')
+    require(not re.search(r'[★☆⭐]|\d+(?:\.\d+)?\s*/\s*5|\b[0-5](?:\.\d+)?점', ' '.join(x for s in stories for x in s['lines'])+' '+d['one_line']),'no rating')
+    if not d['demo']: require(not any('테스트' in p['disclosure'] for p in ps),'demo disclosure')
+def render(d):
+    validate(d); out=[f('greeting',lines=lines(d['greeting'])),f('intro',lines=lines(d['intro']))]
+    for p in d['products']:
+        out.append(f('intro',lines=lines([p['name']+' · '+p['disclosure']])))
+    out.append(media('사용자 지정 대표사진: '+d['representative']))
+    for p in d['products']:
+        if len(d['products'])>1: out.append(f('heading',label='P R O D U C T',heading=esc(p['name'])))
+        out += [F['info_header'],f('table',rows=''.join(f('row',label=esc(k),value=esc(v)) for k,v in p['info'])),f('date',text=esc(p['basis']))]
+        for s in p['stories']:
+            out += [f('heading',label=esc(s['label']),heading=esc(s['heading'])),media({'photo':'사진','gif':'GIF','video':'영상'}[s['kind']]+': '+s['file'])]
+            ls=[]
+            for x in s['lines']:
+                if s['highlight'] in x:
+                    a,b=x.split(s['highlight'],1); ls.append(span(a)+f('highlight',text=esc(s['highlight']))+span(b))
+                else: ls.append(span(x))
+            out.append(f('story',lines='<br/>'.join(ls)))
+    if d['faq']: out += [F['faq_header'],f('faq',items='<br/><br/>'.join(f('faq_question',text=esc('Q. '+q['q']))+'<br/>'+span('A. '+q['a']) for q in d['faq']))]
+    out += [F['quote_header'],f('quote',text=esc(d['one_line'])),F['signature'],media('브랜드 썸네일: '+d['thumbnail']),F['pick_header'],f('song',text=esc(d['song'])),f('song_reason',lines=lines(d['song_reason'])),f('tags',text=esc(' '.join(d['tags'])))]
+    shell=(R/'01_design/article_shell.html').read_text(encoding='utf-8')
+    return fill(shell,ARTICLE='\n'.join(out),TITLE=esc(d['title']),NOTICE='디자인 테스트 전용 · 게시 금지.' if d['demo'] else '발행 전 실제 미디어 삽입, 사실 및 모바일 검수 필요.')
+if __name__=='__main__':
+    d=json.loads(Path(sys.argv[1]).read_text(encoding='utf-8')); Path(sys.argv[2]).write_text(render(d),encoding='utf-8')

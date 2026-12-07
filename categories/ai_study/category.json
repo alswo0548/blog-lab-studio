@@ -1,0 +1,63 @@
+{
+  "name": "AI·개발 공부일지",
+  "order": 8,
+  "icon": "💻",
+  "color": "#2f8f5b",
+  "description": "학습 자료 기반 기술 연재 · 터미널 썸네일",
+  "references": {
+    "dir": "spec_assets/ai_study/1.0/04_reference/S10",
+    "thumbnail_example": "00.png"
+  },
+  "title_format": "AI·개발 공부일지｜메인 키워드, 핵심 질문",
+  "multi_part": false,
+  "engine": "spec_only",
+  "review": {
+    "greeting_lines": 2,
+    "pick_heading": "🎧 오늘의 아래 PICK",
+    "bottom_tags_last": true,
+    "require_bold": false,
+    "max_line_chars": null,
+    "media_markers": [
+      "사진",
+      "GIF",
+      "영상"
+    ]
+  },
+  "thumbnail": {
+    "template": "ai_study",
+    "slots": [],
+    "fields": [
+      {
+        "key": "series",
+        "label": "상단 시리즈명",
+        "hint": "AI·개발 공부일지(고정)",
+        "max": 10
+      },
+      {
+        "key": "code",
+        "label": "가운데 실제 핵심 코드",
+        "hint": "자료에 있는 코드 한 줄",
+        "max": 30
+      },
+      {
+        "key": "topic",
+        "label": "하단 주제",
+        "hint": "",
+        "max": 14
+      },
+      {
+        "key": "subtitle",
+        "label": "하단 부제",
+        "hint": "",
+        "max": 16
+      }
+    ]
+  },
+  "id": "ai_study",
+  "status": "active",
+  "files": {
+    "questions": "questions.json",
+    "prompt": "prompt.txt",
+    "example": "example.txt"
+  }
+}

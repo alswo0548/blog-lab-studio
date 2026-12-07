@@ -1,0 +1,126 @@
+{
+  "name": "국내여행",
+  "order": 1,
+  "icon": "🏞️",
+  "color": "#3aa688",
+  "description": "국내 여행기 · 1·2편 분할 · 3분할 썸네일",
+  "references": {
+    "dir": "references/001_국내여행",
+    "thumbnail_example": "여행 블로그글 썸네일 예시.png",
+    "thumbnail_layout": "여행 블로그글 썸네일 레이아웃.png"
+  },
+  "title_format": "[지역 여행] 지역·장소·핵심 주제 + 짧은 감성 (검색 80 / 감성 20)",
+  "multi_part": true,
+  "review": {
+    "title_bracket": true,
+    "greeting_lines": 2,
+    "greeting_keyword": "아래입니다",
+    "intro_tags": 5,
+    "max_lines_after_media": 6,
+    "pick_heading": "🎧 오늘의 아래 PICK",
+    "bottom_tags_last": true,
+    "oneliner_heading": "🌍 아래의 한줄평",
+    "max_line_chars": 23,
+    "require_bold": false,
+    "media_markers": [
+      "사진"
+    ]
+  },
+  "thumbnail": {
+    "template": "travel",
+    "fonts": {
+      "title": {
+        "label": "지역명 붓글씨",
+        "candidates": [
+          "Nanum Brush Script",
+          "East Sea Dokdo",
+          "Yeon Sung",
+          "Gamja Flower",
+          "Dokdo"
+        ]
+      },
+      "period": {
+        "label": "여행 기간 손글씨",
+        "candidates": [
+          "Nanum Pen Script",
+          "Nanum Brush Script",
+          "Gamja Flower",
+          "Hi Melody"
+        ]
+      },
+      "day": {
+        "label": "편수·일차 배지 글씨",
+        "candidates": [
+          "Nanum Pen Script",
+          "Nanum Brush Script",
+          "Gamja Flower",
+          "Hi Melody"
+        ]
+      },
+      "latin": {
+        "label": "영문 소문구",
+        "candidates": [
+          "Lato",
+          "Montserrat",
+          "Josefin Sans"
+        ]
+      }
+    },
+    "defaults": {
+      "category_word": "TRAVEL"
+    },
+    "fields": [
+      {
+        "key": "region",
+        "label": "지역명 (붓글씨 메인)",
+        "hint": "지역명만 · 예: 목포",
+        "max": 6
+      },
+      {
+        "key": "region_en",
+        "label": "지역 영문명",
+        "hint": "예: MOKPO",
+        "max": 14,
+        "upper": true
+      },
+      {
+        "key": "period",
+        "label": "여행 기간",
+        "hint": "실제 기간만 · 예: 1박 2일",
+        "max": 10
+      },
+      {
+        "key": "part_label",
+        "label": "편수 표시 (선택)",
+        "hint": "필요한 편에만 · 예: 2편",
+        "max": 5
+      }
+    ],
+    "slots": [
+      {
+        "key": "top_left",
+        "label": "상단 왼쪽"
+      },
+      {
+        "key": "top_right",
+        "label": "상단 오른쪽"
+      },
+      {
+        "key": "bottom",
+        "label": "하단 가로"
+      }
+    ],
+    "weight_boost": {
+      "title": 0.05,
+      "period": 0.035
+    },
+    "weight_boost_note": "무료 대체 글꼴의 획 두께 보강 비율(글자 크기 대비). 0이면 보강 없음."
+  },
+  "id": "domestic_travel",
+  "status": "active",
+  "files": {
+    "questions": "questions.json",
+    "prompt": "prompt.txt",
+    "example": "example.txt"
+  }
+}

@@ -1,0 +1,7 @@
+
+const sample=document.getElementById('sample'),status=document.getElementById('status'),sizeMode=document.getElementById('size-mode');
+function selectNode(node){const r=document.createRange();r.selectNodeContents(node);const s=window.getSelection();s.removeAllRanges();s.addRange(r)}
+sizeMode.addEventListener('change',()=>{sample.querySelectorAll('[data-font-size]').forEach(el=>el.style.fontSize=el.dataset.fontSize+sizeMode.value);sample.style.fontSize='13'+sizeMode.value;status.textContent='글자 크기 '+sizeMode.value+' 방식으로 변경했습니다. 다시 복사하세요.'});
+document.getElementById('select').onclick=()=>{selectNode(sample);status.textContent='본문 선택 완료. Ctrl+C 후 네이버 본문에 Ctrl+V 하세요.'};
+document.getElementById('copytitle').onclick=async()=>{const title=document.getElementById('post-title');try{await navigator.clipboard.writeText(title.textContent);status.textContent='제목 복사 완료.'}catch(e){selectNode(title);status.textContent='제목을 선택했습니다. Ctrl+C를 누르세요.'}};
+document.getElementById('copy').onclick=async()=>{try{const html='<html><body><!--StartFragment-->'+sample.innerHTML+'<!--EndFragment--></body></html>';await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([sample.innerText],{type:'text/plain'})})]);status.textContent='본문 HTML 및 일반 텍스트 복사 완료. 네이버 본문에 Ctrl+V 하세요.'}catch(e){selectNode(sample);status.textContent='자동 복사가 허용되지 않았습니다. 선택된 본문을 Ctrl+C로 복사하세요.'}};

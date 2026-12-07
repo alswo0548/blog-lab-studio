@@ -1,0 +1,6 @@
+# 06 제품 리뷰 입력 및 출력 데이터 명세 v1.0
+- question_schema_26.json 및 승인 XLSX는 원본 보존(v0.1 내부 라벨 유지). 공통 6개, 제품별 20개, 필수 9개(공통 2/제품별 7). 제품별 필수는 각 제품마다 적용. 미확인/미사용/해당 없음 명시 허용; 빈칸을 사실로 바꾸지 않는다. 제품 추가 시 ID 및 답변·미디어 매핑 독립. 대표사진/썸네일은 별도 선택 UI.
+- example_demo.json은 발행 금지인 서식 예제. demo boolean, keyword 1개, title_candidates 5개(title/reason), title 후보 중 선택, greeting 2줄, intro 문자열 배열(키워드 1회), representative 실제 파일명, products 배열(1개 이상, 각 id 고유, name, disclosure, info=[항목,값] 쌍, basis, stories 배열). 핵심 8행: 브랜드/제품명/제품 유형/구매처/실제 구매 가격/구성 / 수량/사용 목적/사용 기간. 확인된 사양 추가 가능. story: label/heading/kind(photo|gif|video)/file/lines(1~6)/highlight(한 줄에 정확히 1회 존재), section=review 선택. 제품별 story 개수 상한 없음.
+- faq 배열(q,a; 비면 생략), one_line, thumbnail, thumbnail_selection(photo, reason, brand, product, subtitle, accent HEX), song, song_reason 1~2줄, tags, media_files, sources, review_notes. 실제 자료에 연결되는 파일명만 허용. 실제 원고에서는 사용 상태·이해관계 명확히 기록하고 출처/확인일 관리. 필요하면 입력 답변 원본과 대조 후 사람이 승인.
+- 게시물당 키워드 본문 합계 1~2회(제품별이 아님), 도입 1회, 제목 포함. 제목/표/FAQ/태그/미디어명은 본문 집계 제외. 예시 데이터 구조에 맞춰 AI가 JSON을 만들고 고정 렌더러가 HTML/TXT를 출력. 실제 게시용 미디어 삽입과 사실 검수는 별도.
+- 렌더러는 표·본문 반복 및 구조 검사용 참조 구현. 실제 UI·썸네일 엔진·사진 접근·가격/효능 사실 검증을 대체하지 않음. 제목 검색의도, 서사 품질, 모바일 실측, 글꼴 및 사용감 검수는 사람 확인.

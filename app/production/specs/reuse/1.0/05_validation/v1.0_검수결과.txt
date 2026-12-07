@@ -1,0 +1,103 @@
+A 복사 JS 바이트 동일 PASS
+원본 보존 맛집_TOP5_승인_시안.png PASS
+원본 보존 기존_맛집_레이아웃.webp PASS
+원본 보존 기존_여행_레이아웃.webp PASS
+원본 보존 기존_여행_예시.webp PASS
+원본 보존 여행_공용_승인_시안.png PASS
+원본 보존 먹기 직전!.webp PASS
+원본 보존 뭉티기.webp PASS
+원본 보존 고기세팅_썸네일후보.webp PASS
+원본 보존 얼큰순대국.webp PASS
+원본 보존 고기 만두국_썸네일후보.webp PASS
+레이아웃 보존 맛집_TOP5_빈_레이아웃.png PASS
+레이아웃 보존 여행_공용_빈_레이아웃.png PASS
+레이아웃 보존 여행_공용_빈_레이아웃.svg PASS
+레이아웃 보존 맛집_TOP5_빈_레이아웃.svg PASS
+01_food_top5 렌더/표/강조 PASS
+01_food_top5 HTML 일치 PASS
+01_food_top5 링크 미확인 생성 금지 PASS
+01_food_top5 키워드 누락 PASS
+01_food_top5 후보 제목 부족 PASS
+01_food_top5 후보 중복 PASS
+01_food_top5 7줄 PASS
+01_food_top5 강조 누락 PASS
+01_food_top5 개수 불일치 PASS
+01_food_top5 미승인 PASS
+02_time 렌더/표/강조 PASS
+02_time HTML 일치 PASS
+02_time 링크 미확인 생성 금지 PASS
+02_time 키워드 누락 PASS
+02_time 후보 제목 부족 PASS
+02_time 후보 중복 PASS
+02_time 7줄 PASS
+02_time 강조 누락 PASS
+02_time 개수 불일치 PASS
+02_time 미승인 PASS
+03_rain 렌더/표/강조 PASS
+03_rain HTML 일치 PASS
+03_rain 링크 미확인 생성 금지 PASS
+03_rain 키워드 누락 PASS
+03_rain 후보 제목 부족 PASS
+03_rain 후보 중복 PASS
+03_rain 7줄 PASS
+03_rain 강조 누락 PASS
+03_rain 개수 불일치 PASS
+03_rain 미승인 PASS
+04_caution 렌더/표/강조 PASS
+04_caution HTML 일치 PASS
+04_caution 링크 미확인 생성 금지 PASS
+04_caution 키워드 누락 PASS
+04_caution 후보 제목 부족 PASS
+04_caution 후보 중복 PASS
+04_caution 7줄 PASS
+04_caution 강조 누락 PASS
+04_caution 개수 불일치 PASS
+04_caution 미승인 PASS
+05_tips 렌더/표/강조 PASS
+05_tips HTML 일치 PASS
+05_tips 링크 미확인 생성 금지 PASS
+05_tips 키워드 누락 PASS
+05_tips 후보 제목 부족 PASS
+05_tips 후보 중복 PASS
+05_tips 7줄 PASS
+05_tips 강조 누락 PASS
+05_tips 개수 불일치 PASS
+05_tips 미승인 PASS
+TOP5 순위 아님 필수 안내 PASS
+맛집 순위 필드 거부 PASS
+맛집 실제 순위 표현 거부 PASS
+오전 오후 동시 선택 거부 PASS
+오전 오후 제목/부제 불일치 거부 PASS
+항목 시간대 불일치 거부 PASS
+오후 단독 포스팅 정상 렌더 PASS
+04_caution 실사 및 AI 설명 표시 PASS
+04_caution AI 표시 누락 거부 PASS
+04_caution AI 원본 사칭 거부 PASS
+04_caution 합성 테스트 데이터 실사/AI 혼용 계약 정상 PASS
+05_tips 실사 및 AI 설명 표시 PASS
+05_tips AI 표시 누락 거부 PASS
+05_tips AI 원본 사칭 거부 PASS
+05_tips 합성 테스트 데이터 실사/AI 혼용 계약 정상 PASS
+비오는날 AI 설명 이미지 거부 PASS
+동적 질문 순위 제거/단일 시간대 PASS
+ARAE_REUSE_5종_통합_HTML_검수.html JS 문법 PASS
+05_tips_검수예시.html JS 문법 PASS
+02_time_검수예시.html JS 문법 PASS
+03_rain_검수예시.html JS 문법 PASS
+01_food_top5_검수예시.html JS 문법 PASS
+04_caution_검수예시.html JS 문법 PASS
+브라우저 유형 전환 01_food_top5 PASS
+수동 복사 선택 01_food_top5 PASS
+브라우저 유형 전환 02_time PASS
+수동 복사 선택 02_time PASS
+브라우저 유형 전환 03_rain PASS
+수동 복사 선택 03_rain PASS
+브라우저 유형 전환 04_caution PASS
+수동 복사 선택 04_caution PASS
+브라우저 유형 전환 05_tips PASS
+수동 복사 선택 05_tips PASS
+모바일 가로 넘침 및 런타임 오류 없음 PASS
+
+미검증: 실제 네이버 붙여넣기/저장 재열기, 정확한 기존 폰트 렌더링, 실제 AI 이미지 생성 및 실사 우선 선택, 실제 출처/DB/프로그램 통합. 합성 테스트 데이터 및 예시는 실제 게시 금지.
+
+브라우저 검증은 HTML 콘텐츠 주입 방식. 로컬 파일 URL은 환경 정책으로 차단되어 검증하지 못함.

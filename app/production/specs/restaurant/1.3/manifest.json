@@ -1,0 +1,142 @@
+{
+ "category": "restaurant",
+ "version": "1.3",
+ "zip": "ARAE_FOOD_01_v1.3_Claude_전달용.zip",
+ "zip_sha256": "0bd37319f2ab5d69c05ae529685f84b549c1cae995dacdef237989ce8794ed28",
+ "inner": "",
+ "files": [
+  {
+   "source": "01_design/ARAE_FOOD_A_v1.2_승인_디자인_예시.html",
+   "path": "01_design/ARAE_FOOD_A_v1.2_승인_디자인_예시.html",
+   "kind": "text",
+   "sha256": "63595f6e1b7bbb14d095780d8d7a38dd1ba20d91923c0e72afc8e9565f4d360f",
+   "bytes": 43802
+  },
+  {
+   "source": "01_design/article_shell.html",
+   "path": "01_design/article_shell.html",
+   "kind": "text",
+   "sha256": "079c6dceda9f1da1b092433a00336381e780054c83c722e5dba487cff8e0ebe8",
+   "bytes": 4055
+  },
+  {
+   "source": "01_design/fragments.json",
+   "path": "01_design/fragments.json",
+   "kind": "text",
+   "sha256": "d3407d53661b178cbab9909369c714615feb256a962749630caab57a5c2ad330",
+   "bytes": 8480
+  },
+  {
+   "source": "02_prompt/BLOG_LAB_맛집_공용_질의응답_v1.3.xlsx",
+   "path": "02_prompt/BLOG_LAB_맛집_공용_질의응답_v1.3.xlsx",
+   "kind": "template",
+   "sha256": "6c0440ce656d1a9d0f9d3b4c8c9e4c853c6f8cd881641016b03dba80360736ab",
+   "bytes": 18238
+  },
+  {
+   "source": "02_prompt/BLOG_LAB_맛집_통합_제작프롬프트_v1.3.txt",
+   "path": "02_prompt/BLOG_LAB_맛집_통합_제작프롬프트_v1.3.txt",
+   "kind": "text",
+   "sha256": "7242a2e660ba79df045fc0c1ed52a39f7f0cc136b1b1ba17c4a58f727f0044d0",
+   "bytes": 29800
+  },
+  {
+   "source": "02_prompt/input_and_data_spec.md",
+   "path": "02_prompt/input_and_data_spec.md",
+   "kind": "text",
+   "sha256": "29c6415bd1c4a08b465d9d2ffce61aa8cd4c742f916a34ac694156675ae54340",
+   "bytes": 5068
+  },
+  {
+   "source": "02_prompt/production_prompt.txt",
+   "path": "02_prompt/production_prompt.txt",
+   "kind": "text",
+   "sha256": "8a7898f9d66d79909e911f214a7e9683e2670ca19a92f5252c61bb1d5e3e83c5",
+   "bytes": 7831
+  },
+  {
+   "source": "02_prompt/question_schema_58.json",
+   "path": "02_prompt/question_schema_58.json",
+   "kind": "text",
+   "sha256": "938cbcfe2c3905263b70ed0fb86321f7b993effbe1b90817f5147e3d17e230c7",
+   "bytes": 18688
+  },
+  {
+   "source": "03_data/example_demo.json",
+   "path": "03_data/example_demo.json",
+   "kind": "text",
+   "sha256": "5c20af08a47282db9c3a6820a3369f8a8e6fd8d95bbedd855ae3e83459d21f24",
+   "bytes": 8159
+  },
+  {
+   "source": "03_data/render.py",
+   "path": "reference/render.py.txt",
+   "kind": "reference_code",
+   "sha256": "877d3ad10688cce6456c1591d6c4f25baed989ee4836cf4fceb8310c8c657bc1",
+   "bytes": 5376
+  },
+  {
+   "source": "03_data/rendered_demo.html",
+   "path": "03_data/rendered_demo.html",
+   "kind": "text",
+   "sha256": "cacbef758a3f96b32d1e7af9f52ee19f29079d63ceea951a8c56de578855b0a7",
+   "bytes": 42177
+  },
+  {
+   "source": "04_reference/ARAE_FOOD_A_v0.3_최종검수.html",
+   "path": "04_reference/ARAE_FOOD_A_v0.3_최종검수.html",
+   "kind": "text",
+   "sha256": "703a1d9021ed2b693eafd55f21889f5ea83772af00ad558d2e6dc2c178ac8162",
+   "bytes": 43871
+  },
+  {
+   "source": "04_reference/BLOG_LAB_맛집_공용_질의응답.xlsx",
+   "path": "04_reference/BLOG_LAB_맛집_공용_질의응답.xlsx",
+   "kind": "asset",
+   "sha256": "d1cab931d663d472fb1bf8d6da87055f956fa962687e84f62f23bee1c5081013",
+   "bytes": 22913
+  },
+  {
+   "source": "04_reference/BLOG_LAB_맛집_최종프롬프트(1).txt",
+   "path": "04_reference/BLOG_LAB_맛집_최종프롬프트(1).txt",
+   "kind": "text",
+   "sha256": "ff4902c27597e63c5e8e6500db74e6d70a7cd9d56d95d74ed5f94c60686536f2",
+   "bytes": 24400
+  },
+  {
+   "source": "04_reference/맛집 블로그글 썸네일 레이아웃.png",
+   "path": "04_reference/맛집 블로그글 썸네일 레이아웃.png",
+   "kind": "asset",
+   "sha256": "db37c20a5ecf876b56f1f45f18ad3d448c8d3e888e4fe0b0993fd168a9dfa2dd",
+   "bytes": 2263342
+  },
+  {
+   "source": "04_reference/맛집 블로그글 썸네일 예시.png",
+   "path": "04_reference/맛집 블로그글 썸네일 예시.png",
+   "kind": "asset",
+   "sha256": "d6cebf5f670cd62a9da4bc56d786b3bc0561848ac5e2d0d398b9f1a1ab9bf981",
+   "bytes": 3918772
+  },
+  {
+   "source": "05_validation/QA_and_integration.md",
+   "path": "05_validation/QA_and_integration.md",
+   "kind": "text",
+   "sha256": "3532bbde85e92bbc1887ec1253876bf9cdfe6f9d48cbd51a4436e997e0061ab2",
+   "bytes": 6668
+  },
+  {
+   "source": "05_validation/test_results.txt",
+   "path": "05_validation/test_results.txt",
+   "kind": "text",
+   "sha256": "78e7cb721de50e7e80bb2ee193c3c523e6a73da1cd91c63e7e9883ca257ee9b4",
+   "bytes": 1543
+  },
+  {
+   "source": "README.md",
+   "path": "README.md",
+   "kind": "text",
+   "sha256": "bf9f5ab7094d9678413cc5b20bb83fa360ad90a9a96ad1a95d94d854c172afa3",
+   "bytes": 2131
+  }
+ ]
+}

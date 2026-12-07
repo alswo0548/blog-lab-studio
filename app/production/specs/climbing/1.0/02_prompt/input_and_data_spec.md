@@ -1,0 +1,7 @@
+# 입력 및 구조화 데이터 명세
+질문 schema_59 JSON과 XLSX의 번호/답변 셀을 사용한다. 54번에서 메인 키워드 1개 또는 AI 추천 위임과 별도 추가 문구를 저장; 57번은 미디어 선택 UI의 추가 요청만. 문제별기록 8문항 반복, 44번과 중복 입력 금지. E34/E35 자동계산은 질문 아님. 빈칸 null, 명시 0은 숫자 0.
+
+출력 JSON의 필드 및 형태는 03_data/example_demo.json 기준. is_demo=false 실사용, main_keyword_source=user/ai_delegated. title_candidates 정확히 5개(title, reason), title은 최종 선택. greeting 2줄, intro 줄 배열, hero {kind: photo/gif/video, filename}, thumbnail_filename, available_filenames(실제 자산 manifest, 실사용 필수).
+review: fees {day,shoes,chalk} 원 단위 정수/null, fee_note는 정가/할인/패키지 설명, size 5단계/null, towel/shower 유/무/미확인/null, parking/walls 문자열, difficulty 실제 순서 문자열 배열(미확인 []), difficulty_note 예외, types {static,dynamic,balance} 0~100/null, fun_score 0~5 0.5 단위/null, fun_reason, visit_date. 고정 9항목 및 최대 비중 표시는 렌더러 담당. 합계 100이 아닌 양수 합계는 차단하고 사용자 확인, 전부 0은 체크 없이 표시 및 발행 전 재확인.
+map_name 정확한 지점, location [{label,value,basis:visit/verified/unknown,source?,checked_at?}]; verified는 출처+확인일 필수. 지도 실제 삽입은 사용자. stories [{kind:story/problem/food/best,label,heading,media:[{role,filename}],lines:[1~6줄],highlight,link?}]; 마지막 best 필수, food는 제공된 본인 실제 네이버 블로그 링크만. problem 색상·결과·시도 수는 사용자 기록에 따라 AI 작성, 원문과 대조 검수. verdict 한 문장, music {state:selected/pending,track,reason}, tags 배열. 미정 곡은 사용자 확정 필요. 독립 faq 없음.
+AI가 HTML이나 스타일을 생성하지 않도록 하고, 렌더러는 HTML 이스케이프 및 고정 fragments로 출력. 미디어 경로·실존 및 확인 가능한 경험/출처·검색 의도·모바일 줄폭·음악 사실·지역 태그는 별도 앱/사람 검수. 미디어 원본 비율은 대표 GIF/영상에서 유지, 실제 사진은 가로 우선(정확한 가로비 미확정).

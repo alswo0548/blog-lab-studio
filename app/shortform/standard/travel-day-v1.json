@@ -1,0 +1,349 @@
+{
+ "id": "travel-day-v1",
+ "standard_version": "1.0.0",
+ "name": "아래툰 여행 쇼츠(국내·해외 공통) — 담양 v5 최종 승인 기준",
+ "approval": {
+  "status": "approved",
+  "approved_by": "사용자",
+  "approved_on": "2026-12-06",
+  "basis": "사용자 최종 승인(2026-12-06 통합 개발 요청): 담양여행 v5 DAY 01·02 영상이 국내·해외여행 쇼츠의 최종 디자인·품질 모범답안. HANDOFF.txt의 ‘승인 전 검토’ 문구보다 사용자 승인 상태가 우선.",
+  "reference_videos": {
+   "DAY01": {
+    "path": "Travel_Damyang_v5/films/Damyang_DAY01.mp4",
+    "sha256": "4c67191fdc19fc7cb0685aa690ec10054a2f134495bde828ca36bbee51e51f2c",
+    "frames": 602
+   },
+   "DAY02": {
+    "path": "Travel_Damyang_v5/films/Damyang_DAY02.mp4",
+    "sha256": "4dcf511b489444956671645f5815d30c9f40b42d7a0e3b9e478369902f2811b9"
+   }
+  },
+  "reference_source": "Travel_Damyang_v5/source/travel.py·render_trip.py(읽기만 — BLOG LAB은 이 코드를 실행하지 않고 같은 수치로 옮김)"
+ },
+ "sources": {
+  "note": "수치는 담양 v5 render_trip.py·travel.py와 제작_및_인수인계.md(최종 편집 반영)에서 옮김. 말풍선은 맛집 HQ 원본과 같은 수치(기존 shortform.render.draw_balloon 재사용)."
+ },
+ "video": {
+  "canvas": [
+   1080,
+   1920
+  ],
+  "fps": 30,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "quality_profile": "hq-v1",
+  "quality_note": "2026-12-03 사용자 요청(게시 후 화질 저하): 파일 용량보다 화질 우선. 디자인·장면·대사·캐릭터·글꼴·말풍선·효과음·길이·템포는 그대로, 인코딩·크기 조정 품질만 올림. CRF는 001 비교(CRF 15·16·17, 평균 12·16·20Mbps)로 16 선택 — 같은 용량에서 평균 비트레이트 지정보다 장면 SSIM이 높음(CRF 16 10.25Mbps 최소 SSIM 0.972 > 평균 16Mbps 지정 14.78Mbps 0.966). 사진·정지 장면이 많으면 평균이 12Mbps보다 낮을 수 있음.",
+  "crf": 16,
+  "preset": "slow",
+  "profile": "high",
+  "level": "4.2",
+  "maxrate": "24M",
+  "bufsize": "48M",
+  "gop": 60,
+  "color": {
+   "matrix": "bt709",
+   "primaries": "bt709",
+   "trc": "bt709",
+   "range": "tv"
+  },
+  "sws_flags": "lanczos+accurate_rnd+full_chroma_int+full_chroma_inp",
+  "photo_resample": "lanczos",
+  "previous": {
+   "crf": 18,
+   "preset": "veryfast",
+   "photo_resample": "bilinear",
+   "note": "승인 ARAETOON_001_TEMPO.mp4(평균 약 5.74Mbps) 제작 설정"
+  },
+  "quality_check": {
+   "min_avg_mbps_warn": 8.0,
+   "max_avg_mbps_warn": 30.0,
+   "min_scene_psnr_db": 36.0,
+   "min_scene_ssim": 0.96,
+   "max_upscale": 1.05,
+   "min_source_video_mbps": 6.0,
+   "note": "경고 기준(등록을 막지 않음) — 규격(해상도·fps·코덱·프로파일·faststart) 불일치는 실패. 장면 기준(PSNR 36dB·SSIM 0.96)은 001 비교로 정함: 기존 5.74Mbps 영상은 9장면 중 5장면이 걸리고 고화질(CRF 16·17, slow)은 모두 통과"
+  },
+  "audio_codec": "aac",
+  "audio_rate": 48000,
+  "audio_bitrate": "160k",
+  "samples_per_frame": 1600,
+  "faststart": true
+ },
+ "fonts": {
+  "title": {
+   "path": "02_공용_제작_자산/Fonts/Cafe24Ohsquare-v2.0.ttf",
+   "size": 1733404,
+   "sha256": "873eda89c8b36e3b35fa21f16c20579ed61494eb75aadb7eb1929dac60454780",
+   "label": "제목(카페24 아네모네 일반 — ARAETOON 출처.md가 이 파일을 지정, 글꼴 내부 이름 ‘Cafe24 Ohsquare’)",
+   "used_for": "ARAE TOON·도입 제목·썸네일 제목"
+  },
+  "sub": {
+   "path": "04_숏폼_제작/ARAETOON_001_REMASTER/06_assets/Pretendard.ttf",
+   "size": 2671468,
+   "sha256": "5e1c548732af70873103066c16e1369b9a8a871f0b38c321a1d5bc73e43cea2d",
+   "label": "Pretendard SemiBold",
+   "used_for": "도입 크림 라벨·썸네일 가게 라벨"
+  },
+  "dialogue": {
+   "path": "04_숏폼_제작/ARAETOON_001_TEMPO/assets/Pretendard-SemiBold.ttf",
+   "size": 2671468,
+   "sha256": "5e1c548732af70873103066c16e1369b9a8a871f0b38c321a1d5bc73e43cea2d",
+   "label": "Pretendard SemiBold",
+   "used_for": "캐릭터 대사"
+  }
+ },
+ "sfx": {
+  "gain": 1.0,
+  "files": {
+   "info": {
+    "size": 8288,
+    "sha256": "ce283030632c394817b169fe883640dceb3196858df6ce785acf3e4c315308d0",
+    "role": "안내"
+   },
+   "happy": {
+    "size": 18440,
+    "sha256": "acd25b505034acb578bc24913fc3f6f2938feec632e484476a184d18c173f34a",
+    "role": "행복"
+   },
+   "discover": {
+    "size": 23618,
+    "sha256": "0341a80377bcf55c9e2c4dbc0de493fe185aaf7d0318c5126d30daac70d5599b",
+    "role": "발견"
+   },
+   "jump": {
+    "size": 32510,
+    "sha256": "19733a685fd0b60c1829577797b0c428f7df9ecd676c5104bf4146b28cabf62d",
+    "role": "점프"
+   }
+  },
+  "intro": {
+   "id": "info",
+   "at_ms": 3420,
+   "volume": 0.32
+  },
+  "ending": {
+   "id": "happy",
+   "frames_before_end": -6,
+   "volume": 0.3
+  },
+  "note": "담양 v5: 도입 3.42초 info(0.32) + 엔딩 시작 6프레임 뒤 happy(0.30). BGM·TTS·내레이션·원본 영상 소리 없음."
+ },
+ "assets": {
+  "character_index": "03_캐릭터_검색시스템/asset_catalog.json",
+  "sfx_dir": "04_숏폼_제작/ARAETOON_001_REMASTER/06_assets",
+  "sfx_index": "04_숏폼_제작/ARAETOON_001_REMASTER/06_assets/SFX_index.json",
+  "route_markers": {
+   "arrive": {
+    "path": "02_공용_제작_자산/Travel_Route_v1/arrive.png",
+    "sha256": "8e4995c8dacaffdb8087a09c61d031a0ba59a6933afa8281d7be46882ac86064"
+   },
+   "bounce": {
+    "path": "02_공용_제작_자산/Travel_Route_v1/bounce.png",
+    "sha256": "d35088912d3706e7a904fd49b50963b9aeb2f67225a57c21b3bd6b9bbb5b60aa"
+   },
+   "complete": {
+    "path": "02_공용_제작_자산/Travel_Route_v1/complete.png",
+    "sha256": "55cc45b10b38c807feb0fd63e75106e179dcc0872b493a5e5c45574eefbe07c6"
+   },
+   "discover": {
+    "path": "02_공용_제작_자산/Travel_Route_v1/discover.png",
+    "sha256": "436d2f170b4c1fa0ce88009908792713c48002ef808b1b4d112922b309d2e616"
+   },
+   "idle": {
+    "path": "02_공용_제작_자산/Travel_Route_v1/idle.png",
+    "sha256": "41cfe0a17a1608f4ff94125c0315fe14f2a5b2dcb74c0c655143df6b19fd1f74"
+   },
+   "move": {
+    "path": "02_공용_제작_자산/Travel_Route_v1/move.png",
+    "sha256": "243bdce76b1be8e2d4bf49d6af47e13bf77c062703bec1659618b69f99138fa2"
+   }
+  }
+ },
+ "layout": {
+  "colors": {
+   "cream": "#FFF8ED",
+   "beige": "#F0DEC4",
+   "brown": "#594333",
+   "active": "#FFC780",
+   "pending": "#AFABA5",
+   "future": "#D1CCC5"
+  },
+  "dialogue": {
+   "px": 43,
+   "line_step": 50,
+   "tracking_px": 2,
+   "padding_x": 58,
+   "padding_y": 36,
+   "max_lines": 2,
+   "max_line_px": 640,
+   "outline_shadow_rgba": [
+    64,
+    44,
+    34,
+    145
+   ],
+   "outline_shadow_width": 5,
+   "outline_width": 3,
+   "text_shadow_rgba": [
+    65,
+    43,
+    32,
+    180
+   ],
+   "text_shadow_stroke_rgba": [
+    65,
+    43,
+    32,
+    170
+   ],
+   "show_from_sec": 0.1,
+   "hide_before_end_sec": 0.06,
+   "font_note": "Pretendard SemiBold 43px · 자간 2px · 두 줄 기준선 간격 50px · 안쪽 여백 좌우 58px·상하 36px · 속이 투명한 가는 크림색 손그림 윤곽 + 화자 쪽 작은 점 두 개"
+  },
+  "safe": [
+   80,
+   215,
+   875,
+   1490
+  ]
+ },
+ "travel": {
+  "frames": {
+   "intro": 101,
+   "ending": 88,
+   "reveal_start": 85,
+   "reveal_len": 15,
+   "title_lift": 94,
+   "scene_min": 54,
+   "scene_max": 150,
+   "dialogue_fade": 7,
+   "travel_frames": 12,
+   "arrive_frames": 10,
+   "move_window": 23
+  },
+  "length_sec": {
+   "recommended": [
+    20,
+    25
+   ],
+   "hard": [
+    14,
+    40
+   ]
+  },
+  "zoom": {
+   "intro": 0.035,
+   "photo": 0.042,
+   "background_pad": [
+    1152,
+    2048
+   ]
+  },
+  "title": {
+   "band": [
+    365,
+    847
+   ],
+   "band_alpha": 105,
+   "left": 104,
+   "brand_y": 498,
+   "brand_px": 32,
+   "title_y": 592,
+   "title_px": 83,
+   "title_max_px": 830,
+   "hook_box_y": [
+    659,
+    722
+   ],
+   "hook_px": 37,
+   "hook_radius": 20
+  },
+  "day_badge": {
+   "from": [
+    745,
+    500
+   ],
+   "to": [
+    85,
+    113
+   ],
+   "px_from": 36,
+   "px_to": 41
+  },
+  "route": {
+   "canvas": [
+    1080,
+    480
+   ],
+   "x_left": 152,
+   "x_span": 646,
+   "x_single": 475,
+   "y_top": 205,
+   "row_gap": 107,
+   "lead": 38,
+   "line_width": 6,
+   "label_px": 36,
+   "label_active_px": 39,
+   "label_min_px": 20,
+   "label_max_w": 250,
+   "dot_r": 6,
+   "dot_active_r": 10,
+   "marker_px": 70,
+   "shade_alpha": 175,
+   "shade_fade": 70,
+   "max_places": 9,
+   "rows_rule": "1~3곳 1줄 · 4~6곳 2줄(U자) · 7~9곳 3줄 · 10곳 이상은 주요 장소 선별·묶음 확인"
+  },
+  "speaker": {
+   "actor_box": [
+    293,
+    286
+   ],
+   "overlay_h": 510,
+   "balloon_y": 110,
+   "actor_y": 205,
+   "centers": {
+    "left": 349,
+    "center": 510,
+    "right": 651
+   },
+   "x_min": 72,
+   "x_max": 915,
+   "actor_x_min": 64,
+   "actor_x_max": 890,
+   "slide": {
+    "left": -54,
+    "center": 0,
+    "right": 54
+   },
+   "position_y": [
+    880,
+    1120
+   ]
+  },
+  "ending": {
+   "actor": "arae_wave",
+   "position_y": 1000,
+   "reappear_frames": 6,
+   "fade_route_frames": 12
+  },
+  "covers": {
+   "count": 3,
+   "keys": [
+    "recommended",
+    "B",
+    "C"
+   ],
+   "quality": 95
+  },
+  "actor_roles": {
+   "아래": "여행 정보·안내",
+   "요래": "재미·장난스러운 리액션",
+   "그래": "풍경·감성·공감",
+   "몰래": "음식·먹거리 리액션"
+  }
+ },
+ "prompts": {
+  "plan": "prompt_travel_v1.txt"
+ }
+}

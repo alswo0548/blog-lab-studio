@@ -1,0 +1,53 @@
+"""Offline reference renderer. Python standard library; no API calls."""
+import json, html, re, sys, datetime
+from pathlib import Path
+R=Path(__file__).resolve().parents[1]
+F=json.loads((R/'01_design/fragments.json').read_text(encoding='utf-8'))
+def esc(x):return html.escape(x,quote=True)
+def fill(t,**kw):return re.sub(r'\{\{(\w+)\}\}',lambda m:kw[m[1]],t)
+def f(k,**kw):return fill(F[k],**kw)
+def span(s):return f('span',text=esc(s))
+def lines(xs):return '<br/>'.join(span(s) for s in xs)
+def media(s):return f('media',text=esc('[삽입 · '+s+']'))
+def require(ok,msg):
+ if not ok:raise ValueError(msg)
+def string(s):return isinstance(s,str) and bool(s.strip()) and '\n' not in s and '\r' not in s
+def ls(xs):return isinstance(xs,list) and bool(xs) and all(string(s) for s in xs)
+def date(s):return datetime.date.fromisoformat(s).isoformat()==s
+def filename(s):return string(s) and '/' not in s and '\\' not in s and s not in ('.','..')
+def validate_input(i):
+ require(isinstance(i['demo'],bool),'demo flag');require(isinstance(i['diary_text'],str) and i['diary_text'].strip(),'diary text');require(date(i['diary_date']),'date');require(i['keyword_mode'] in ('auto','manual'),'keyword mode');require(i['keyword_mode']!='manual' or string(i['keyword']),'manual keyword');fs=i['media_files'];require(ls(fs) and all(filename(s) for s in fs) and len(set(fs))==len(fs),'media file names');require(all(i[k] in fs for k in ('representative','thumbnail_photo')),'selected media');require(all(Path(i[k]).suffix.lower() in ('.jpg','.jpeg','.png','.webp','.heic','.heif','.avif','.bmp') for k in ('representative','thumbnail_photo')),'photo selection');require(all(k in fs and isinstance(v,str) for k,v in i.get('optional_media_notes',{}).items()),'media notes')
+def validate(d,i=None):
+ require(isinstance(d['demo'],bool),'demo flag'); require(date(d['diary_date']),'date'); k=d['keyword']; require(string(k),'keyword');c=d['title_candidates'];require(len(c)==5 and len({x['title'] for x in c})==5 and all(string(x['title']) and k in x['title'] and string(x['reason']) for x in c),'five distinct titles and reasons');require(d['title'] in [x['title'] for x in c],'selected title');require(ls(d['greeting']) and len(d['greeting'])==2 and d['greeting'][1]=='안녕하세요, 아래입니다.','two-line greeting');require(ls(d['intro']) and ' '.join(d['intro']).count(k)==1,'intro keyword count');fs=d['media_files'];require(ls(fs) and all(filename(s) for s in fs) and len(set(fs))==len(fs),'media file names');require(d['representative'] in fs,'representative');ts=d['thumbnail_selection'];require(ts['photo'] in fs and ts['date']==d['diary_date'] and string(ts['title']) and (ts['subtitle']=='' or string(ts['subtitle'])),'thumbnail selection');require(all(Path(x).suffix.lower() in ('.jpg','.jpeg','.png','.webp','.heic','.heif','.avif','.bmp') for x in (d['representative'],ts['photo'])),'photo selection');require(filename(d['thumbnail']) and d['thumbnail'] not in fs,'generated thumbnail filename');ss=d['stories'];require(bool(ss) and ss[0]['kind']=='representative' and ss[0]['file']==d['representative'],'first representative story');require(1<=sum(' '.join(s['lines']).count(k) for s in ss if s['kind']!='text')<=2,'body keyword count');used=set()
+ for n,s in enumerate(ss):
+  t=s['kind'];file=s['file'];require(t in ('representative','photo','gif','video','text') or (d['demo'] and t=='placeholder'),'story kind');require((s['heading']=='' and s['label']=='') or (string(s['heading']) and string(s['label'])),'paired heading/label');require(n==0 or t!='representative','representative repeated');require(n!=0 or s['heading']==s['label']=='','representative no heading');require(n!=1 or string(s['heading']),'first episode heading')
+  if t in ('representative','photo','gif','video'):
+   require(file in fs and file not in used,'unknown or repeated media');used.add(file)
+   ext=Path(file).suffix.lower();require(t!='gif' or ext=='.gif','GIF extension');require(t!='video' or ext in ('.mp4','.mov','.avi','.mkv','.webm','.m4v'),'video extension');require(t!='photo' or ext in ('.jpg','.jpeg','.png','.webp','.heic','.heif','.avif','.bmp'),'photo extension')
+  elif t=='text':require(file=='','text file empty')
+  else:require(re.fullmatch(r'\d{2}',file),'demo placeholder')
+  require(ls(s['lines']) and len(s['lines'])<=6,'story line count');h=s['highlight'];require(string(h) and sum(x.count(h) for x in s['lines'])==1,'one highlight')
+ require(ls(d['closing']) and string(d['one_line']) and string(d['song']) and ls(d['song_reason']) and len(d['song_reason'])<=2,'closing/quote/PICK');require(ls(d['tags']) and all(re.fullmatch(r'#[^\s#]+',x) for x in d['tags']),'tags');require(isinstance(d['sources'],list) and isinstance(d['review_notes'],list),'metadata');require(not any(x in d for x in ('faq','rating','info_table')),'excluded fields')
+ if i is not None:
+  validate_input(i);require(d['demo']==i['demo'] and d['diary_date']==i['diary_date'] and set(fs)==set(i['media_files']) and d['representative']==i['representative'] and ts['photo']==i['thumbnail_photo'],'input-output selections');require(i['keyword_mode']!='manual' or k==i['keyword'],'manual keyword preserved')
+def story_html(s):
+ out=[]
+ for x in s['lines']:
+  if s['highlight'] in x:
+   a,b=x.split(s['highlight'],1);out.append((span(a) if a else '')+f('highlight',text=esc(s['highlight']))+(span(b) if b else ''))
+  else:out.append(span(x))
+ return f('story',lines='<br/>'.join(out))
+def marker(s):
+ if s['kind']=='placeholder':return '사진 '+s['file']+': 추가 사진 미제공 / 검수용 자리'
+ return {'photo':'사진','gif':'GIF','video':'영상'}[s['kind']]+': '+s['file']
+def render(d,i=None):
+ validate(d,i);out=[f('greeting',lines=lines(d['greeting'])),f('intro',lines=lines(d['intro'])),media('사용자 지정 대표사진: '+d['representative'])];txt=[d['title'],'','\n'.join(d['greeting']),'\n'.join(d['intro']),'[삽입 · 사용자 지정 대표사진: '+d['representative']+']']
+ for s in d['stories']:
+  if s['heading']:out.append(f('heading',label=esc(s['label']),heading=esc(s['heading'])));txt.extend([s['label'],s['heading']])
+  if s['kind'] not in ('text','representative'):m=marker(s);out.append(media(m));txt.append('[삽입 · '+m+']')
+  out.append(story_html(s));txt.append('\n'.join(s['lines']))
+ out.extend([f('intro',lines=lines(d['closing'])),F['quote_header'],f('quote',text=esc(d['one_line'])),F['signature'],media('브랜드 썸네일: '+d['thumbnail']),F['pick_header'],f('song',text=esc(d['song'])),f('song_reason',lines=lines(d['song_reason'])),f('tags',text=esc(' '.join(d['tags'])))])
+ txt.extend(['\n'.join(d['closing']),"A R A E ' S  R E V I E W\n아래의 한줄평",d['one_line'],'— ARAE','[삽입 · 브랜드 썸네일: '+d['thumbnail']+']',"A R A E ' S  P I C K\n🎧 오늘의 아래 PICK",d['song'],'\n'.join(d['song_reason']),' '.join(d['tags'])]);notice='디자인 및 A 방식 복사 검수 전용 · 실제 일상 경험 미입력 · 추가 사진 01~03은 배치 확인용 자리이며 실제 파일이 아닙니다. 게시 금지.' if d['demo'] else '발행 전 실제 미디어 삽입, 사실 및 모바일 검수 필요.'
+ shell=(R/'01_design/article_shell.html').read_text(encoding='utf-8');return fill(shell,ARTICLE='\n'.join(out),TITLE=esc(d['title']),NOTICE=esc(notice)),('디자인 검수용 · 게시 금지\n\n' if d['demo'] else '')+'\n\n'.join(txt)+'\n'
+if __name__=='__main__':
+ d=json.loads(Path(sys.argv[1]).read_text(encoding='utf-8'));i=json.loads(Path(sys.argv[4]).read_text(encoding='utf-8')) if len(sys.argv)>4 else None;h,t=render(d,i);Path(sys.argv[2]).write_text(h,encoding='utf-8');Path(sys.argv[3]).write_text(t,encoding='utf-8')
