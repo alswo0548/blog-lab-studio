@@ -10,15 +10,19 @@
 
 </div>
 
-## 주요 화면
+## 주요 화면 · 기능 시연
 
 | 경험 및 자료 입력 | 블로그 원고·썸네일 |
 |:---:|:---:|
-| ![카테고리별 질의응답](https://raw.githubusercontent.com/alswo0548/minjae-portfolio/main/studio-062/form.webp) | ![원고와 제작 결과](https://raw.githubusercontent.com/alswo0548/minjae-portfolio/main/studio-062/result.webp) |
+| [![경험 및 자료 입력 시연](https://raw.githubusercontent.com/alswo0548/minjae-portfolio/main/studio-portfolio/demo_01_input.jpg)](https://alswo0548.github.io/minjae-portfolio/blog-lab-studio.html#form) | [![블로그 원고·썸네일 시연](https://raw.githubusercontent.com/alswo0548/minjae-portfolio/main/studio-portfolio/demo_02_blog_production.jpg)](https://alswo0548.github.io/minjae-portfolio/blog-lab-studio.html#media) |
 | **게시물 재사용·파생 소재 추천** | **인스타툰 제작·부분 편집** |
-| ![게시물 파생 소재 추천](https://raw.githubusercontent.com/alswo0548/minjae-portfolio/main/studio-portfolio/derive.webp) | ![인스타툰 편집기](https://raw.githubusercontent.com/alswo0548/minjae-portfolio/main/studio-portfolio/toon.webp) |
+| [![게시물 재사용 시연](https://raw.githubusercontent.com/alswo0548/minjae-portfolio/main/studio-portfolio/demo_03_reuse.jpg)](https://alswo0548.github.io/minjae-portfolio/blog-lab-studio.html#reuse) | [![인스타툰 부분 편집 시연](https://raw.githubusercontent.com/alswo0548/minjae-portfolio/main/studio-portfolio/demo_05_instatoon.jpg)](https://alswo0548.github.io/minjae-portfolio/blog-lab-studio.html#toon) |
 
-쇼츠·스레드·작업보관함 화면과 실제 구현 코드는 [**웹 포트폴리오**](https://alswo0548.github.io/minjae-portfolio/blog-lab-studio.html)에서 확인할 수 있습니다.
+각 화면을 클릭하면 해당 기능의 영상이 자동 재생되는 웹 포트폴리오로 이동합니다.
+
+[맛집·여행 쇼츠 시연](https://alswo0548.github.io/minjae-portfolio/blog-lab-studio.html#shorts) · [스레드 제작·편집 시연](https://alswo0548.github.io/minjae-portfolio/blog-lab-studio.html#threads) · [작업보관함·내보내기 시연](https://alswo0548.github.io/minjae-portfolio/blog-lab-studio.html#archive)
+
+실제 프로그램 화면을 녹화한 데모이며 일부 AI 응답은 시연용 데이터로 대체했습니다.
 
 ## 주요 기능
 
